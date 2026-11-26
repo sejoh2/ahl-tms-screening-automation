@@ -22,13 +22,14 @@ import uuid
 from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
 from engine import __version__, auth, config, gemini, pipeline
 from engine.extraction import STATEMENTS, build_financials
 
 WEB = Path(__file__).parent / "web"
+DIST = Path(__file__).parent / "app_dist"   # built by frontend/ (npm run build)
 N8N_URL = os.environ.get("N8N_URL", "http://n8n:5678")
 N8N_WEBHOOK = os.environ.get("N8N_WEBHOOK_URL", N8N_URL + "/webhook/ahl-screening")
 _resuming: set[str] = set()
@@ -62,14 +63,28 @@ def _summary(meta: dict) -> dict:
 
 def mount(app: FastAPI) -> None:
     auth.install(app)
-    app.mount("/static", StaticFiles(directory=WEB), name="static")
+    app.mount("/static", StaticFiles(directory=WEB), name="static")          # login page assets
+    if (DIST / "assets").exists():
+        app.mount("/assets", StaticFiles(directory=DIST / "assets"), name="assets")   # React build
 
-    @app.get("/", include_in_schema=False)
-    def index():
-        return FileResponse(WEB / "index.html")
+    def spa():
+        # The React app handles its own routes; serve its shell for each of them.
+        if (DIST / "index.html").exists():
+            return FileResponse(DIST / "index.html")
+        return HTMLResponse("<p>The web app is not built. Run <code>cd frontend && npm ci && npm run build</code>, or use Docker.</p>", 503)
+
+    for path in ("/", "/new", "/system"):
+        app.add_api_route(path, spa, include_in_schema=False)
+    app.add_api_route("/runs/{run_id}", spa, include_in_schema=False, methods=["GET"])
+
+    @app.get("/favicon.svg", include_in_schema=False)
+    def favicon():
+        return FileResponse(WEB / "favicon.svg")
 
     @app.get("/login", include_in_schema=False)
     def login_page():
+        if not auth.enabled():
+            return RedirectResponse("/")
         return FileResponse(WEB / "login.html")
 
     @app.get("/api/health")

@@ -1,4 +1,5 @@
-"""Login for the web app.
+"""Optional login for the web app. OFF by default (the case study runs on fictitious data);
+set AUTH_ENABLED=1 to require a login, for example before using it on real deal data.
 
 - One account, set by environment: APP_USERNAME, APP_PASSWORD (and APP_SECRET to sign sessions).
 - Session = signed cookie (HMAC-SHA256), HttpOnly, SameSite=Lax, 8 hours. Secure flag when served over HTTPS.
@@ -29,6 +30,10 @@ def _secret() -> bytes:
     if not s:  # no secret configured: generate one per process (sessions end on restart)
         s = os.environ.setdefault("APP_SECRET", secrets.token_urlsafe(32))
     return s.encode()
+
+
+def enabled() -> bool:
+    return os.environ.get("AUTH_ENABLED", "").lower() in ("1", "true", "yes")
 
 
 def demo_mode() -> bool:
@@ -74,7 +79,7 @@ def rate_limited(ip: str, limit: int = 10, window: int = 600) -> bool:
     return False
 
 
-PUBLIC = ("/login", "/static/login.css", "/static/login.js", "/static/favicon.svg", "/api/login", "/health", "/docs", "/openapi.json")
+PUBLIC = ("/login", "/static/login.css", "/static/login.js", "/static/favicon.svg", "/favicon.svg", "/api/login", "/health", "/docs", "/openapi.json")
 N8N_ROUTES = ("/runs",)  # engine API called by n8n inside Docker
 
 
@@ -83,8 +88,10 @@ def _protected(path: str) -> bool:
         return False
     if path.startswith("/runs/") and (path.endswith("/file") or path.endswith("/exceptions")):
         return True  # downloads need a session
+    if path.startswith("/assets/"):
+        return False
     if path == "/runs" or path.startswith("/runs/"):
-        return False  # n8n engine routes
+        return False  # n8n engine routes (and the React page /runs/{id}, which has no data of its own)
     return True
 
 
@@ -94,7 +101,7 @@ def install(app: FastAPI) -> None:
         path = request.url.path
         if demo_mode() and request.method == "POST" and (path == "/runs" or path.startswith("/runs/")):
             return JSONResponse({"detail": "Demo mode: the engine is read-only."}, status_code=403)
-        if _protected(path) and not check_token(request.cookies.get(COOKIE)):
+        if enabled() and _protected(path) and not check_token(request.cookies.get(COOKIE)):
             if path.startswith("/api/") or path.startswith("/runs/"):
                 return JSONResponse({"detail": "Login required"}, status_code=401)
             return RedirectResponse("/login")
@@ -121,4 +128,4 @@ def install(app: FastAPI) -> None:
 
     @app.get("/api/me")
     def me(request: Request):
-        return {"user": check_token(request.cookies.get(COOKIE)), "demo_mode": demo_mode()}
+        return {"auth": enabled(), "user": check_token(request.cookies.get(COOKIE)) if enabled() else None, "demo_mode": demo_mode()}

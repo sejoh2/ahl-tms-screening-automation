@@ -11,3 +11,7 @@ __pycache__/
 ~$*.xlsx
 output/
 !deliverables/
+
+# frontend build output and dependencies
+frontend/node_modules/
+engine/app_dist/

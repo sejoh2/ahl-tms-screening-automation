@@ -79,3 +79,11 @@ def test_demo_mode_is_read_only(monkeypatch, memo_pdf, fs_pdf):
     login(c)
     assert c.post("/runs", files={"memo": ("m.pdf", memo_pdf), "financials": ("f.pdf", fs_pdf)}).status_code == 403
     assert c.post("/api/screenings", files={"memo": ("m.pdf", memo_pdf), "financials": ("f.pdf", fs_pdf)}).status_code == 403
+
+
+def test_auth_is_off_by_default(monkeypatch):
+    monkeypatch.delenv("AUTH_ENABLED", raising=False)
+    c = TestClient(app)
+    assert c.get("/api/runs").status_code == 200
+    assert c.get("/api/me").json() == {"auth": False, "user": None, "demo_mode": False}
+    assert c.get("/login", follow_redirects=False).status_code in (302, 307)

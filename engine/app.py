@@ -39,10 +39,11 @@ async def create_run(memo: UploadFile = File(...), financials: UploadFile = File
         raise HTTPException(400, "Both uploads must be PDF files")
     meta = pipeline.intake(m, f, n8n_execution_id)
     reqs = pipeline.extraction_requests(meta["run_id"])
-    model, probes = gemini.pick_model()
-    pipeline.note(meta["run_id"], "model_probe", probes)
+    # No health probe here: on the free tier each probe costs a request per model (up to 4 per run).
+    # The first model in the chain is used; failures go to the engine fallback, which skips exhausted models.
+    model = gemini.models()[0]
     return {"run_id": meta["run_id"], "inputs": meta["inputs"], "warnings": meta.get("warnings", []),
-            "model": model, "model_probe": probes, "requests": reqs}
+            "model": model, "requests": reqs}
 
 
 def _parse(resp: dict, call: str) -> tuple[dict, dict]:

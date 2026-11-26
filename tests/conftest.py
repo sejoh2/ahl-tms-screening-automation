@@ -9,6 +9,7 @@ from pathlib import Path
 _TMP = Path(tempfile.mkdtemp(prefix="tms-tests-"))
 os.environ["TMS_OUTPUT"] = str(_TMP / "output")
 os.environ["TMS_LOGS"] = str(_TMP / "logs")
+os.environ["AUTH_ENABLED"] = "1"   # auth tests need it on; the app default is off
 os.environ["APP_USERNAME"] = "tester"
 os.environ["APP_PASSWORD"] = "test-password"
 os.environ["APP_SECRET"] = "test-secret"
