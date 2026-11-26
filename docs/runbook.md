@@ -7,15 +7,15 @@
 | 1 | Install Docker Desktop and Python 3.12 | `docker version`, `python --version` |
 | 2 | `cp .env.example .env` and set `GEMINI_API_KEY` (paid project for real data, see [data-handling](data-handling.md)) | — |
 | 3 | `docker compose up -d --build` | `curl localhost:8000/health` returns `"ok": true` |
-| 4 | `python scripts/setup_n8n.py` | Prints the n8n URL and the form URL. The local login is in `.env` (`N8N_OWNER_EMAIL`, `N8N_OWNER_PASSWORD`) |
+| 4 | `python scripts/setup_n8n.py` | Prints the n8n and web app URLs. The local login is in `.env` (`N8N_OWNER_EMAIL`, `N8N_OWNER_PASSWORD`) |
 | 5 | Open http://localhost:5678, log in, open "AHL TMS screening" | 14 nodes; the workflow shows as published |
 
 ## 2. Screening a deal
 
-1. Open **http://localhost:5678/form/ahl-screening**.
-2. Upload the memo PDF and the financial statements PDF, then press **Screen this deal**.
-3. Wait 2–4 minutes. The page shows the score, verification counts and the number of exceptions, and downloads the workbook.
-4. Open the workbook at the **Exceptions & Sources** sheet. Work through the High items first. Each one names the source page and the next step.
+1. Open **http://localhost:8000** and sign in (`APP_USERNAME` / `APP_PASSWORD` in `.env`).
+2. Choose **New screening**, add the memo PDF and the financial statements PDF, then press **Start screening**.
+3. The run page shows each stage as it happens (2–4 minutes; longer when Gemini is busy). If a stage fails, press **Resume run**: it continues from the last saved step.
+4. Read the **Exceptions** tab first (High items), then **Risk matrix**, **Sources** and **DD areas**. Download the workbook from the run page; the same exceptions are on its **Exceptions & Sources** sheet. Work through the High items first. Each one names the source page and the next step.
 5. Confirm or change every score marked `DRAFT` in TMS Assessment column E. Rule-based scores change only if the inputs are wrong.
 6. Hold the management call, update B2 and the judgement rows, then share the workbook for the Deal Team meeting (User Guide, step 5).
 
@@ -23,11 +23,11 @@
 
 | What | Where | Healthy |
 |---|---|---|
-| Run history and quality | `python -m engine.cli runs` or `GET localhost:8000/runs` | Quotes and numbers verified = total; template intact |
+| Run history and quality | Web app → Screenings (or `python -m engine.cli runs`) | Quotes and numbers verified = total; template intact |
 | One run in detail | `output/runs/<run_id>/run.json` | `status` READY or NEEDS_REVIEW; `timings_ms`; `model_probe` |
 | Failed runs | Same log, status `FAILED`, run id `n8n-exec-<n>` | Written by the n8n error workflow, with the failed node and error |
 | n8n executions | n8n → Executions | Green; a red one has a matching FAILED line in the run log |
-| Engine | `curl localhost:8000/health` | `"ok": true` |
+| Engine, n8n, Gemini | Web app → System (press "Check Gemini models" to test the model chain) | All up |
 
 **Alert conditions** (from the `tms-screening` skill): quotes verified below 90%, fact-key coverage below 95%, template integrity false, or any `FAILED` run.
 
@@ -35,7 +35,7 @@
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Form returns 404 | Workflow not published, or n8n restarted before publish | `docker compose exec n8n n8n publish:workflow --id=ahlTmsScreening1`, then `docker compose restart n8n` |
+| Web app says "n8n returned HTTP 404/500" or "not reachable" | Workflow not published, n8n restarted before publish, or n8n down | `docker compose exec n8n n8n publish:workflow --id=ahlTmsScreening1`, then `docker compose restart n8n` |
 | Run hangs on a Gemini node | Model overloaded (HTTP 503 or no response) | The engine probes models when a run starts and uses the first healthy one. Check `model_probe` in `run.json`; resubmit, or reorder `GEMINI_FALLBACK_MODELS` in `.env` |
 | `HTTP 400 ... too many states` | Schema made too complex after an edit | Keep facts as the flat key list; split new tables into their own call |
 | `Template differs from the version field_map.yaml was built for` | AHL changed the template | See section 5 |

@@ -18,7 +18,7 @@ Built for the AHL Data & Automation Analyst case study (AgriWave Ltd, fictitious
 
 ```mermaid
 flowchart LR
-  A[n8n form<br/>memo + financials PDF] --> B[Engine: intake<br/>hash, page text]
+  W[Web app with login<br/>upload memo + financials] --> N[n8n webhook] --> B[Engine: intake<br/>hash, page text]
   B --> C1[Gemini: facts<br/>value + page + quote]
   B --> C2[Gemini: financial tables]
   C1 --> D[Engine: verify<br/>citations, 142 checks,<br/>rule-based scores]
@@ -45,7 +45,7 @@ docker compose up -d --build         # engine :8000, n8n :5678
 python scripts/setup_n8n.py          # owner login, Gemini credential, imports and publishes workflows
 ```
 
-Open **http://localhost:5678/form/ahl-screening**, upload the two PDFs and wait about 3 minutes. The completed workbook downloads when the run finishes.
+Open **http://localhost:8000**, sign in (`APP_USERNAME` / `APP_PASSWORD` from `.env`), choose **New screening** and upload the two PDFs. The run page shows each stage live; when it finishes you get the score, exceptions, risk matrix, financials, sources and the workbook download. n8n (http://localhost:5678) does the orchestration behind the web app.
 
 Without n8n:
 
@@ -76,6 +76,7 @@ pytest                                                     # 30 tests
 
 ## Documentation
 
+- [Project overview](docs/overview.md): the task, how the parts connect, the tech stack and why each piece was chosen, hosting
 - [Handover note](docs/Handover_Note.pdf): two pages for the AHL team
 - [Architecture](docs/architecture.md): components, data contracts, design choices
 - [Runbook](docs/runbook.md): setup, running, monitoring, troubleshooting, changing the template

@@ -67,7 +67,7 @@ def main():
         print(compose("exec", "-T", "n8n", "n8n", "publish:workflow", f"--id={wid}").strip()[-200:])
     compose("restart", "n8n")
     print("\nn8n:  http://localhost:5678   (login in .env: N8N_OWNER_EMAIL / N8N_OWNER_PASSWORD)")
-    print("form: http://localhost:5678/form/ahl-screening")
+    print("web app: http://localhost:8000   (login in .env: APP_USERNAME / APP_PASSWORD)")
 
 
 if __name__ == "__main__":

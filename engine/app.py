@@ -9,12 +9,14 @@ verifies the answers and writes the workbook.
   GET  /runs/{id}/exceptions           exceptions.csv
   POST /runs/{id}/fail                 record a failed run (n8n error workflow)
   GET  /runs                           recent runs (monitoring)
+
+Web app (engine/web, served at /) uses the /api routes in engine/webapi.py.
 """
 from __future__ import annotations
 
 import json
 
-from fastapi import Body, FastAPI, File, HTTPException, UploadFile
+from fastapi import Body, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 
 from engine import __version__, config, gemini, pipeline
@@ -30,11 +32,12 @@ def health():
 
 
 @app.post("/runs")
-async def create_run(memo: UploadFile = File(...), financials: UploadFile = File(...)):
+async def create_run(memo: UploadFile = File(...), financials: UploadFile = File(...),
+                     n8n_execution_id: str | None = Form(None)):
     m, f = await memo.read(), await financials.read()
     if not m.startswith(b"%PDF") or not f.startswith(b"%PDF"):
         raise HTTPException(400, "Both uploads must be PDF files")
-    meta = pipeline.intake(m, f)
+    meta = pipeline.intake(m, f, n8n_execution_id)
     reqs = pipeline.extraction_requests(meta["run_id"])
     model, probes = gemini.pick_model()
     pipeline.note(meta["run_id"], "model_probe", probes)
@@ -116,3 +119,8 @@ def runs(limit: int = 20):
     log = config.LOGS / "runs.jsonl"
     lines = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
     return [json.loads(x) for x in lines[-limit:]][::-1]
+
+
+from engine import webapi  # noqa: E402  (web app routes and static files)
+
+webapi.mount(app)

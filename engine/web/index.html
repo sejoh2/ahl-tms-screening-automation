@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TMS Screening</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><img src="/static/favicon.svg" alt="" width="26" height="26"><span>TMS Screening</span></a>
+    <nav>
+      <a href="#/" data-nav="runs">Screenings</a>
+      <a href="#/new" data-nav="new">New screening</a>
+      <a href="#/system" data-nav="system">System</a>
+    </nav>
+    <div class="who"><span id="user"></span><button id="logout" class="link">Sign out</button></div>
+  </header>
+  <div id="demo" class="banner" hidden>Read-only demo: results from the AgriWave run. New screenings run on the full system.</div>
+  <main id="view" aria-live="polite"></main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

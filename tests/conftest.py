@@ -9,6 +9,10 @@ from pathlib import Path
 _TMP = Path(tempfile.mkdtemp(prefix="tms-tests-"))
 os.environ["TMS_OUTPUT"] = str(_TMP / "output")
 os.environ["TMS_LOGS"] = str(_TMP / "logs")
+os.environ["APP_USERNAME"] = "tester"
+os.environ["APP_PASSWORD"] = "test-password"
+os.environ["APP_SECRET"] = "test-secret"
+os.environ.pop("DEMO_MODE", None)
 
 import pytest  # noqa: E402
 

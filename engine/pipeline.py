@@ -33,7 +33,18 @@ def _load(run_id: str, name: str):
 
 
 # ---- stage 1: intake ---------------------------------------------------------------------------------------------
-def intake(memo: bytes, fs: bytes) -> dict:
+STAGES = ["uploaded", "extracting", "verifying", "drafting_scores", "writing", "done"]
+
+
+def stage(run_id: str, name: str) -> None:
+    """Record the current stage and when it started (read by the web app for live progress)."""
+    m = _load(run_id, "run.json")
+    m["stage"] = name
+    m.setdefault("stage_log", []).append({"stage": name, "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
+    _save(run_id, "run.json", m)
+
+
+def intake(memo: bytes, fs: bytes, n8n_execution_id: str | None = None) -> dict:
     h = pdftext.sha256(memo)
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + h[:8]
     texts = {"MEMO": pdftext.page_texts(memo), "FS": pdftext.page_texts(fs)}
@@ -45,7 +56,9 @@ def intake(memo: bytes, fs: bytes) -> dict:
             "inputs": {"memo_sha256": h, "fs_sha256": pdftext.sha256(fs),
                        "memo_pages": len(texts["MEMO"]), "fs_pages": len(texts["FS"]),
                        "text_layer_ok": pdftext.is_text_pdf(texts["MEMO"]) and pdftext.is_text_pdf(texts["FS"])},
-            "timings_ms": {}, "llm_calls": []}
+            "timings_ms": {}, "llm_calls": [], "n8n_execution_id": n8n_execution_id,
+            "stage": "extracting", "stage_log": [{"stage": "uploaded", "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")},
+                                                 {"stage": "extracting", "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}]}
     if not meta["inputs"]["text_layer_ok"]:
         meta["warnings"] = ["A PDF has pages with almost no text layer (scanned?). Quote checks will fail; OCR first."]
     _save(run_id, "texts.json", texts)
@@ -66,6 +79,7 @@ def save_extraction(run_id: str, facts_part: dict, fin_part: dict, metas: list[d
     meta = _load(run_id, "run.json")
     meta["llm_calls"] += metas or []
     _save(run_id, "run.json", meta)
+    stage(run_id, "verifying")
     return ex
 
 
@@ -101,6 +115,7 @@ def verify(run_id: str) -> dict:
         checks["results"].append({"id": "MAP-01", "year": "", "status": "INFO", "severity": "Low", "sources": [], "expected": None, "actual": None, "diff": None,
                                   "message": f"Statement lines not mapped to the template: {fin.unmatched}"})
     _timing(run_id, "verify", t)
+    stage(run_id, "drafting_scores")
     return {"checks": checks["summary"], "citations": cit["summary"], "rule_scores": rules}
 
 
@@ -116,6 +131,7 @@ def judgement_request(run_id: str) -> dict:
 # ---- stage 4: judgement --------------------------------------------------------------------------------------------
 def save_judgement(run_id: str, judgement: dict, meta: dict | None = None) -> dict:
     _save(run_id, "judgement.json", judgement)
+    stage(run_id, "writing")
     if meta:
         m = _load(run_id, "run.json")
         m["llm_calls"].append(dict(meta, call="judgement"))
@@ -176,6 +192,10 @@ def finish(run_id: str) -> dict:
     (run_dir(run_id) / name).write_bytes(xlsx)
     _write_exceptions_csv(run_id, checks)
     _save(run_id, "populate_report.json", {k: v for k, v in report.items() if k != "changes"})
+    _save(run_id, "scores.json", {str(k): v for k, v in sorted(scores.items())})
+    _save(run_id, "header.json", header)
+    _save(run_id, "dd.json", dd)
+    _save(run_id, "sensitivity.json", sens)
     _save(run_id, "cell_changes.json", report["changes"])
     _timing(run_id, "populate", t)
 
@@ -185,6 +205,7 @@ def finish(run_id: str) -> dict:
     found_keys = {f["key"] for f in ex["facts"]}
     meta.update({
         "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "status": status, "output": name,
+        "stage": "done", "company": facts.text("company.name"),
         "metrics": {
             "fact_key_coverage": round(len(found_keys & set(schema.fact_keys())) / expected, 3),
             "quotes_verified": f"{cs['quotes_verified']}/{cs['quotes_total']}",
@@ -230,8 +251,23 @@ def _append_log(meta: dict) -> None:
         f.write(json.dumps(line, default=str) + "\n")
 
 
+def run_for_execution(execution_id: str) -> str | None:
+    """Find the run created by an n8n execution (the error workflow only knows the execution id)."""
+    for d in sorted(RUNS.glob("*"), reverse=True):
+        f = d / "run.json"
+        if f.exists():
+            try:
+                if str(json.loads(f.read_text(encoding="utf-8")).get("n8n_execution_id")) == str(execution_id):
+                    return d.name
+            except json.JSONDecodeError:
+                continue
+    return None
+
+
 def fail(run_id: str, stage: str, error: str) -> None:
     """Record a failed run (called by the n8n error workflow and the CLI)."""
+    if run_id.startswith("n8n-exec-"):
+        run_id = run_for_execution(run_id.removeprefix("n8n-exec-")) or run_id
     try:
         meta = _load(run_id, "run.json")
     except FileNotFoundError:

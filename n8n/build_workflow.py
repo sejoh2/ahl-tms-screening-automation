@@ -61,22 +61,20 @@ summary = ("={{ 'Score ' + (" + POP + ".metrics.overall_score * 100).toFixed(1) 
            " + ', Low ' + " + POP + ".metrics.checks.fail_by_severity.Low + '. See the Exceptions & Sources sheet. Run ' + " + POP + ".run_id }}")
 
 nodes = [
-    node("Upload memo and financials", "n8n-nodes-base.formTrigger", 2.6, [0, 300], {
-        "formTitle": "AHL deal screening",
-        "formDescription": "Upload the investment memo and the financial statements (PDF). The workflow extracts the data, checks it against the audited figures and returns the completed TMS screening template.",
-        "formFields": {"values": [
-            {"fieldLabel": "Investment memo (PDF)", "fieldName": "memo", "fieldType": "file", "multipleFiles": False, "acceptFileTypes": ".pdf", "requiredField": True},
-            {"fieldLabel": "Financial statements and budget (PDF)", "fieldName": "financials", "fieldType": "file", "multipleFiles": False, "acceptFileTypes": ".pdf", "requiredField": True},
-        ]},
-        "options": {"path": "ahl-screening", "buttonLabel": "Screen this deal"},
-    }, webhookId="5c1f6a52-9e1d-4c4e-a7f0-a41b7c7e2b10"),
+    node("Web app: new screening", "n8n-nodes-base.webhook", 2.2, [0, 300], {
+        "httpMethod": "POST", "path": "ahl-screening", "responseMode": "responseNode", "options": {},
+    }, webhookId="5c1f6a52-9e1d-4c4e-a7f0-a41b7c7e2b10",
+        notes="Called by the web app (POST /api/screenings) with the memo and financials PDFs", notesInFlow=True),
     node("Create run (engine)", "n8n-nodes-base.httpRequest", 4.5, [240, 300], {
         "method": "POST", "url": ENGINE + "/runs", "sendBody": True, "contentType": "multipart-form-data",
         "bodyParameters": {"parameters": [
-            {"parameterType": "formBinaryData", "name": "memo", "inputDataFieldName": "memo"},
-            {"parameterType": "formBinaryData", "name": "financials", "inputDataFieldName": "financials"},
+            {"parameterType": "formBinaryData", "name": "memo",
+             "inputDataFieldName": "={{ Object.keys($binary).find(k => k.toLowerCase().startsWith('memo')) || Object.keys($binary)[0] }}"},
+            {"parameterType": "formBinaryData", "name": "financials",
+             "inputDataFieldName": "={{ Object.keys($binary).find(k => k.toLowerCase().startsWith('financials')) || Object.keys($binary)[1] }}"},
+            {"parameterType": "formData", "name": "n8n_execution_id", "value": "={{ $execution.id }}"},
         ]},
-        "options": {"timeout": 60000},
+        "options": {"timeout": 120000},
     }, notes="Hashes the PDFs, reads page text, builds the two Gemini requests", notesInFlow=True),
     gemini("Gemini: extract facts", [500, 160], RUN + ".requests.facts", "Facts and claims, each with page + quote"),
     gemini("Gemini: extract financials", [500, 440], RUN + ".requests.financials", "P&L, balance sheet, cash flow, memo table"),
@@ -92,19 +90,18 @@ nodes = [
     fallback("Engine fallback: judgement", [1500, 480], "judgement", "$('Verify (engine)').item.json.judgement_request"),
     engine_post("Populate template (engine)", [1620, 300], "/runs/{{ " + RUN + ".run_id }}/judgement",
                 "{ response: $json, model: $json.modelVersion || " + RUN + ".model }", "Writes AHL's template + Exceptions sheet; logs the run"),
-    node("Download workbook", "n8n-nodes-base.httpRequest", 4.5, [1840, 300], {
-        "method": "GET", "url": ENGINE + "{{ $json.download }}",
-        "options": {"response": {"response": {"responseFormat": "file", "outputPropertyName": "workbook"}}},
-    }),
-    node("Ready or needs review?", "n8n-nodes-base.if", 2.4, [2060, 300], {
+    node("Ready or needs review?", "n8n-nodes-base.if", 2.4, [1840, 300], {
         "conditions": {"options": {"caseSensitive": True, "typeValidation": "strict", "version": 2},
                        "conditions": [{"id": "status-ready", "leftValue": "={{ " + POP + ".status }}", "rightValue": "READY",
                                        "operator": {"type": "string", "operation": "equals"}}],
                        "combinator": "and"},
         "options": {},
     }),
-    completion("Show result: ready", [2300, 180], "Screening complete", summary),
-    completion("Show result: needs review", [2300, 420], "Screening complete - analyst review needed", summary),
+    node("Respond: run started", "n8n-nodes-base.respondToWebhook", 1.5, [380, -140], {
+        "respondWith": "json", "responseBody": "={{ JSON.stringify({ run_id: $json.run_id }) }}", "options": {},
+    }, notes="Returns the run id to the web app, which then follows progress", notesInFlow=True),
+    node("Ready", "n8n-nodes-base.noOp", 1, [2060, 180], {}, notes="No High exceptions", notesInFlow=True),
+    node("Needs analyst review", "n8n-nodes-base.noOp", 1, [2060, 420], {}, notes="High exceptions open", notesInFlow=True),
 ]
 
 
@@ -113,7 +110,8 @@ def link(a, b, out=0, inp=0):
 
 
 links = [
-    link("Upload memo and financials", "Create run (engine)"),
+    link("Web app: new screening", "Create run (engine)"),
+    link("Create run (engine)", "Respond: run started"),
     link("Create run (engine)", "Gemini: extract facts"),
     link("Create run (engine)", "Gemini: extract financials"),
     link("Gemini: extract facts", "Tag facts"),
@@ -129,10 +127,9 @@ links = [
     link("Gemini: draft judgement scores", "Populate template (engine)"),
     link("Gemini: draft judgement scores", "Engine fallback: judgement", 1),
     link("Engine fallback: judgement", "Populate template (engine)"),
-    link("Populate template (engine)", "Download workbook"),
-    link("Download workbook", "Ready or needs review?"),
-    link("Ready or needs review?", "Show result: ready", 0),
-    link("Ready or needs review?", "Show result: needs review", 1),
+    link("Populate template (engine)", "Ready or needs review?"),
+    link("Ready or needs review?", "Ready", 0),
+    link("Ready or needs review?", "Needs analyst review", 1),
 ]
 connections: dict = {}
 for a, b, out, inp in links:

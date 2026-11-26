@@ -5,6 +5,8 @@ services:
     build: {context: ., dockerfile: engine/Dockerfile}
     image: ahl-tms-engine:1.0.0
     env_file: .env
+    environment:
+      - N8N_URL=http://n8n:5678          # web app starts screenings through the n8n webhook
     ports: ["127.0.0.1:8000:8000"]
     volumes:
       - ./output:/app/output      # run artefacts and workbooks

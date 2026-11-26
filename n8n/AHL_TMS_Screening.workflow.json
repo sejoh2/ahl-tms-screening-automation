@@ -4,43 +4,23 @@
   "active": false,
   "nodes": [
     {
-      "id": "upload-memo-and-financials",
-      "name": "Upload memo and financials",
-      "type": "n8n-nodes-base.formTrigger",
-      "typeVersion": 2.6,
+      "id": "web-app-new-screening",
+      "name": "Web app: new screening",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
       "position": [
         0,
         300
       ],
       "parameters": {
-        "formTitle": "AHL deal screening",
-        "formDescription": "Upload the investment memo and the financial statements (PDF). The workflow extracts the data, checks it against the audited figures and returns the completed TMS screening template.",
-        "formFields": {
-          "values": [
-            {
-              "fieldLabel": "Investment memo (PDF)",
-              "fieldName": "memo",
-              "fieldType": "file",
-              "multipleFiles": false,
-              "acceptFileTypes": ".pdf",
-              "requiredField": true
-            },
-            {
-              "fieldLabel": "Financial statements and budget (PDF)",
-              "fieldName": "financials",
-              "fieldType": "file",
-              "multipleFiles": false,
-              "acceptFileTypes": ".pdf",
-              "requiredField": true
-            }
-          ]
-        },
-        "options": {
-          "path": "ahl-screening",
-          "buttonLabel": "Screen this deal"
-        }
+        "httpMethod": "POST",
+        "path": "ahl-screening",
+        "responseMode": "responseNode",
+        "options": {}
       },
-      "webhookId": "5c1f6a52-9e1d-4c4e-a7f0-a41b7c7e2b10"
+      "webhookId": "5c1f6a52-9e1d-4c4e-a7f0-a41b7c7e2b10",
+      "notes": "Called by the web app (POST /api/screenings) with the memo and financials PDFs",
+      "notesInFlow": true
     },
     {
       "id": "create-run-engine",
@@ -61,17 +41,22 @@
             {
               "parameterType": "formBinaryData",
               "name": "memo",
-              "inputDataFieldName": "memo"
+              "inputDataFieldName": "={{ Object.keys($binary).find(k => k.toLowerCase().startsWith('memo')) || Object.keys($binary)[0] }}"
             },
             {
               "parameterType": "formBinaryData",
               "name": "financials",
-              "inputDataFieldName": "financials"
+              "inputDataFieldName": "={{ Object.keys($binary).find(k => k.toLowerCase().startsWith('financials')) || Object.keys($binary)[1] }}"
+            },
+            {
+              "parameterType": "formData",
+              "name": "n8n_execution_id",
+              "value": "={{ $execution.id }}"
             }
           ]
         },
         "options": {
-          "timeout": 60000
+          "timeout": 120000
         }
       },
       "notes": "Hashes the PDFs, reads page text, builds the two Gemini requests",
@@ -335,34 +320,12 @@
       "notesInFlow": true
     },
     {
-      "id": "download-workbook",
-      "name": "Download workbook",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.5,
-      "position": [
-        1840,
-        300
-      ],
-      "parameters": {
-        "method": "GET",
-        "url": "={{ $env.TMS_ENGINE_URL }}{{ $json.download }}",
-        "options": {
-          "response": {
-            "response": {
-              "responseFormat": "file",
-              "outputPropertyName": "workbook"
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "ready-or-needs-review?",
       "name": "Ready or needs review?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        2060,
+        1840,
         300
       ],
       "parameters": {
@@ -389,42 +352,51 @@
       }
     },
     {
-      "id": "show-result-ready",
-      "name": "Show result: ready",
-      "type": "n8n-nodes-base.form",
-      "typeVersion": 2.5,
+      "id": "respond-run-started",
+      "name": "Respond: run started",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
       "position": [
-        2300,
-        180
+        380,
+        -140
       ],
       "parameters": {
-        "operation": "completion",
-        "respondWith": "returnBinary",
-        "inputDataFieldName": "workbook",
-        "completionTitle": "Screening complete",
-        "completionMessage": "={{ 'Score ' + ($('Populate template (engine)').item.json.metrics.overall_score * 100).toFixed(1) + '% (' + $('Populate template (engine)').item.json.metrics.band + '). ' + 'Quotes verified ' + $('Populate template (engine)').item.json.metrics.quotes_verified + ', numbers ' + $('Populate template (engine)').item.json.metrics.numbers_verified + '. ' + 'Failed checks: High ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.High + ', Medium ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Medium + ', Low ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Low + '. See the Exceptions & Sources sheet. Run ' + $('Populate template (engine)').item.json.run_id }}"
-      }
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ run_id: $json.run_id }) }}",
+        "options": {}
+      },
+      "notes": "Returns the run id to the web app, which then follows progress",
+      "notesInFlow": true
     },
     {
-      "id": "show-result-needs-review",
-      "name": "Show result: needs review",
-      "type": "n8n-nodes-base.form",
-      "typeVersion": 2.5,
+      "id": "ready",
+      "name": "Ready",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
       "position": [
-        2300,
+        2060,
+        180
+      ],
+      "parameters": {},
+      "notes": "No High exceptions",
+      "notesInFlow": true
+    },
+    {
+      "id": "needs-analyst-review",
+      "name": "Needs analyst review",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2060,
         420
       ],
-      "parameters": {
-        "operation": "completion",
-        "respondWith": "returnBinary",
-        "inputDataFieldName": "workbook",
-        "completionTitle": "Screening complete - analyst review needed",
-        "completionMessage": "={{ 'Score ' + ($('Populate template (engine)').item.json.metrics.overall_score * 100).toFixed(1) + '% (' + $('Populate template (engine)').item.json.metrics.band + '). ' + 'Quotes verified ' + $('Populate template (engine)').item.json.metrics.quotes_verified + ', numbers ' + $('Populate template (engine)').item.json.metrics.numbers_verified + '. ' + 'Failed checks: High ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.High + ', Medium ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Medium + ', Low ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Low + '. See the Exceptions & Sources sheet. Run ' + $('Populate template (engine)').item.json.run_id }}"
-      }
+      "parameters": {},
+      "notes": "High exceptions open",
+      "notesInFlow": true
     }
   ],
   "connections": {
-    "Upload memo and financials": {
+    "Web app: new screening": {
       "main": [
         [
           {
@@ -438,6 +410,11 @@
     "Create run (engine)": {
       "main": [
         [
+          {
+            "node": "Respond: run started",
+            "type": "main",
+            "index": 0
+          },
           {
             "node": "Gemini: extract facts",
             "type": "main",
@@ -586,17 +563,6 @@
       "main": [
         [
           {
-            "node": "Download workbook",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Download workbook": {
-      "main": [
-        [
-          {
             "node": "Ready or needs review?",
             "type": "main",
             "index": 0
@@ -608,14 +574,14 @@
       "main": [
         [
           {
-            "node": "Show result: ready",
+            "node": "Ready",
             "type": "main",
             "index": 0
           }
         ],
         [
           {
-            "node": "Show result: needs review",
+            "node": "Needs analyst review",
             "type": "main",
             "index": 0
           }

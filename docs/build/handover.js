@@ -40,65 +40,39 @@ function table(widths, rows, header = true) {
   });
 }
 
+const plain = (text) => new Paragraph({ spacing: { after: 30 }, numbering: { reference: "bul", level: 0 }, children: [run(text)] });
 const children = [
-  new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Handover note: automated TMS screening", font: FONT, size: 32, bold: true, color: ACCENT })] }),
-  new Paragraph({ spacing: { after: 120 }, border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: ACCENT, space: 4 } },
-    children: [run("Joseph Kyalo  |  AHL Data & Automation Analyst case study  |  26 November 2026  |  Repository: ", { size: 18, color: "595959" }),
-      new ExternalHyperlink({ link: F.repo_url, children: [new TextRun({ text: "github.com/sejoh2/ahl-tms-screening-automation", font: FONT, size: 18, style: "Hyperlink" })] }),
-      run(" (private; access on request)", { size: 18, color: "595959" })] }),
+  new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "AgriWave screening automation: handover note", font: FONT, size: 30, bold: true, color: ACCENT })] }),
+  new Paragraph({ spacing: { after: 140 }, children: [run("Joseph Kyalo, 26 November 2026. Code and documentation: ", { size: 19, color: "595959" }),
+    new ExternalHyperlink({ link: F.repo_url, children: [new TextRun({ text: "github.com/sejoh2/ahl-tms-screening-automation", font: FONT, size: 19, style: "Hyperlink" })] }),
+    run(" (private; I can share access).", { size: 19, color: "595959" })] }),
 
-  h("1. Purpose"),
-  p("Fill AHL's TMS screening template from an investment memo and financial statements, and show the analyst which figures can be trusted and which need follow-up. The output is a draft for the deal team: every value links to its source page, and nothing reaches the IC without an analyst's sign-off."),
+  h("What I built and why"),
+  p("The brief asked for an automation that reads the AgriWave memo and financial statements and fills in the TMS screening template. I built that, but most of my time went into a second question: how does the analyst know which numbers in the filled template they can rely on? The memo and the audited accounts disagree in several places, so copying figures across would have produced a confident-looking template with wrong inputs."),
+  p("The workflow runs in n8n, self-hosted in Docker. I didn't have a Microsoft 365 licence or Excel on my machine, so Power Automate wasn't an option, and n8n exports cleanly as JSON. Gemini reads the PDFs. A small Python service does everything that involves a number: it checks the model's answers against the PDFs, runs the tie-outs, scores the rows that AHL defines numerically and writes the template. Analysts use a web app with a login to upload deals, follow each run, read the results and download the workbook; they never need n8n or a terminal. The prompts, the list of checks, AHL's scoring guide and my writing rules sit in five skill files in the repository, so they can be changed without touching code."),
 
-  h("2. What was built and the tools used"),
-  table([2000, 2300, 5446], [
-    ["Component", "Tool", "Role"],
-    ["Workflow", "n8n 2.46.6 (self-hosted, Docker)", "Upload form, Gemini calls with retries, fallback branch, review gate, returns the workbook; error workflow logs failures"],
-    ["Extraction", "Gemini API (gemini-3.8-flash; 3 fallbacks)", "Reads both PDFs; returns each fact with page and verbatim quote; returns every statement row"],
-    ["Verification engine", "Python 3.12, FastAPI (Docker)", "Checks quotes and numbers against the PDF text, runs " + F.checks_total + " tie-out and claim checks, scores rule-based rows, writes the template"],
-    ["Skills", "5 Markdown skills in the repo", "Single source for the procedure, prompts, check catalogue, AHL rubric and writing rules"],
-    ["Quality", "pytest, LibreOffice", F.tests + " tests on recorded model output; recalculation proves the template formulas resolve"],
-  ]),
+  h("How a run works"),
+  p("The analyst uploads the two PDFs in the web app, which starts the n8n workflow. n8n asks Gemini twice in parallel, once for facts and claims and once for the financial tables, and every value has to come back with its page number and a verbatim quote. If Gemini fails after three retries, the engine tries three other models before giving up. The engine then confirms that each quote really is on the cited page and each number is printed there. On AgriWave all " + F.quotes.split("/")[0] + " quotes and " + F.numbers.split("/")[0] + " numbers checked out."),
+  p("Next come " + F.checks_total + " checks: whether the statements add up, whether the memo's claims match the audited figures and AHL's own country list, and whether some figures are plausible at all. Code scores the six risk-matrix rows that have numeric thresholds. Gemini drafts the other twelve against AHL's guide text and must cite pages; those are marked DRAFT, and code caps any score the documents don't support (for example, a 3 on funding requirement needs a plan to absorb $20m of debt). The engine writes into AHL's template without touching its formulas, comments or dropdowns, adds an Exceptions & Sources sheet, and flags the run NEEDS_REVIEW while any High item is open."),
 
-  h("3. How the automation works"),
-  num([["Upload. ", { bold: true }], "The analyst opens the n8n form and uploads the memo and the financial statements."]),
-  num([["Extract. ", { bold: true }], "Two Gemini calls run in parallel: facts and claims, and the financial tables. A call that fails after three retries goes to the engine, which tries each fallback model."]),
-  num([["Verify. ", { bold: true }], "Code confirms every quote is on its cited page and every number is printed there, then runs the checks: statement arithmetic, memo claims against audited figures and AHL's own reference sheets, and plausibility tests."]),
-  num([["Score. ", { bold: true }], "Code scores the six rows AHL defines with numbers (growth, PBT, capital efficiency, NIM, leverage, team tenure). Gemini drafts the judgement rows against AHL's guide text, citing pages; these are marked DRAFT."]),
-  num([["Write. ", { bold: true }], "The engine fills AHL's template by editing its XML, so the image, comments and dropdowns stay intact, and adds an Exceptions & Sources sheet and a Source Extract sheet."]),
-  num([["Gate. ", { bold: true }], "Any High exception sets the status to NEEDS_REVIEW. The form returns the workbook either way."]),
+  h("What it found on AgriWave"),
+  p("The draft score is " + F.score_pct + " (actively cultivate). It falls to " + F.down_pct + " if every judgement call is one notch lower, so I wouldn't take it to IC before the review. " + F.fail + " of the " + F.checks_total + " checks failed, " + F.high + " of them High. These are the ones I'd raise with management first:", { after: 40 }),
+  plain("Capital efficiency is 21.8% on the audited 2024 figures, not the 32% in the memo. That moves the score from 3 to 2."),
+  plain("Interest and fees at 65% of revenue would mean a 271% yield on the 2024 loan book. Most revenue is probably input sales, so NIM can't be worked out and I left that row blank."),
+  plain("Reported EBITDA leaves out other operating income in 2023 to 2025, and the cash-flow statement doesn't reconcile to cash in any year."),
+  plain("The 2025 budget has a subtotal error, a $600k gap in retained earnings, and only $1.0m of new debt against a $6m request."),
+  plain("The memo asks for $10m of senior debt on page 1 and $6m of debt plus $4m of equity on page 3. I entered $6m in Funding Requested, since AHL lends."),
+  plain("The memo calls Ghana Tier 2; AHL's Country Gating Screen has it as Tier 1."),
+  plain("For 2X, 60% of clients are women, which meets the Products & Services criterion for lenders. The memo doesn't state the managers' gender, and I didn't guess it from names."),
 
-  h("4. Results on AgriWave"),
-  table([3600, 6146], [
-    ["Measure", "Result"],
-    ["Citations", F.quotes + " quotes and " + F.numbers + " numbers verified on the cited page"],
-    ["Checks", F.checks_line],
-    ["Repeatability", F.repeat],
-    ["Draft score", F.score_line],
-    ["Funding requested (B8)", "$6.0m senior secured debt. The memo says $10m senior debt (p.1) and $6m debt plus $4m equity (p.3)"],
-    ["Run time", F.runtime],
-  ]),
-  p([run("Findings for the deal team (detail and next steps on the Exceptions sheet):", { bold: true })], { before: 80, after: 30 }),
-  bullet("Capital efficiency is 21.8% on audited 2024 figures, not the 32% the memo claims. This moves the score from 3 to 2."),
-  bullet("Interest and fees at 65% of revenue imply a 271% yield on the 2024 loan book. Most revenue is likely input sales, so NIM can't be verified; that row is left blank."),
-  bullet("Reported EBITDA leaves out other operating income in 2023 to 2025; the cash-flow statement does not reconcile to cash in any year; the 2025 budget has a subtotal error, a $600k retained-earnings gap and only $1.0m of new debt against a $6m request."),
-  bullet("The memo calls Ghana Tier 2; AHL's Country Gating Screen lists it as Tier 1. 2X alignment rests on 60% women clients (Criterion 5); manager gender is not stated, so leadership is not assessed."),
+  h("Controls and monitoring"),
+  p("Every run saves its inputs, the model's answers, each check result and every cell it changed, and adds a line to a run log that the web app and the command line both read. The web app also shows the health of the engine, n8n and Gemini, and resumes a failed run with one button. When a run fails, an n8n error workflow records where and why. That happened for real this morning when Gemini was overloaded; the run was picked up again later from its last saved step, without re-reading the PDFs. A second live run answered by a different model gave the same " + F.checks_total + " check results. There are " + F.tests + " automated tests on recorded model output."),
 
-  h("5. Controls and monitoring"),
-  bullet("Every run writes inputs, model output, check results, every cell changed and its reason to output/runs/<run_id>, and one line of metrics to logs/runs.jsonl. `python -m engine.cli runs` lists run history, status and quality metrics."),
-  bullet("The n8n error workflow records failed runs with the failed node and the error. During the build it logged real Gemini outages (timeouts, HTTP 503, free-tier quota)."),
-  bullet("A template guard refuses an unknown template version; an integrity check fails the run if any template part is lost."),
+  h("Limitations"),
+  p("I used a free Gemini key because the data is fictitious. Google can use free-tier inputs to improve its products and allows 20 requests a day per model, so real deals need a paid project that compliance has approved. Judgement scores are drafts: deal origination, background checks and the management call still need an analyst. A few template choices are mine and are listed in the workbook: columns cover 2022 to the 2025 budget (2021 is on a separate sheet), row 38 holds the full loan book, row 14 holds the EBITDA reconciling item, and the AHL loan sits in L99. I also fixed three small template issues (the 2025 FX lookup, the formula in F7 and the score dropdown). Customer acquisition cost is blank because marketing spend isn't disclosed."),
 
-  h("6. Limitations and assumptions"),
-  bullet("The build used a free Gemini key. Google may use free-tier inputs to improve its products and caps each model at 20 requests per day. Real deal data needs a paid project approved by compliance (docs/data-handling.md)."),
-  bullet("Judgement scores are model drafts. Deal origination, reputation checks and management-call items need an analyst."),
-  bullet("Template choices: columns are 2022 to 2025 budget (2021 is on Source Extract); full loan book in row 38; row 14 holds the EBITDA reconciling item; AHL loan in L99. Template fixes (2025 FX lookup, F7, score dropdown) are applied and listed. CAC is blank because marketing spend is not disclosed."),
-  bullet("Power Automate was not used: no Microsoft 365 licence or Excel on the build machine. The engine's HTTP API would work the same from Power Automate."),
-
-  h("7. Next steps"),
-  bullet("Run on two or three past AHL deals and compare with the analysts' screens; tune prompts and policy settings."),
-  bullet("Connect a shared inbox or SharePoint folder as the trigger; move to a paid Gemini project or Vertex AI."),
-  bullet("Add a second model provider (for example OpenRouter) to the fallback chain, so a full Google outage does not stop a run."),
+  h("Next steps"),
+  p("I'd test it on two or three past AHL deals and compare the results with the analysts' own screens. After that: trigger it from a shared inbox or SharePoint folder, move to a paid Gemini project, and add a second model provider, such as OpenRouter, so an outage at Google doesn't stop a run."),
 ];
 
 const doc = new Document({
@@ -108,7 +82,7 @@ const doc = new Document({
     paragraphStyles: [
       { id: "Heading1", name: "Heading 1", basedOn: "Normal", next: "Normal", quickFormat: true,
         run: { font: FONT, size: 24, bold: true, color: ACCENT },
-        paragraph: { spacing: { before: 140, after: 50 }, keepNext: true, outlineLevel: 0 } },
+        paragraph: { spacing: { before: 160, after: 60 }, keepNext: true, outlineLevel: 0 } },
     ],
   },
   numbering: { config: [

@@ -1,6 +1,6 @@
 # Checks and findings
 
-Generated from run `20261126T060009Z-14e1636a` by `scripts/findings_doc.py`. The check catalogue, tolerances and severity rules are in [`.claude/skills/financial-tieout/SKILL.md`](../.claude/skills/financial-tieout/SKILL.md).
+Generated from run `20261126T082426Z-14e1636a` by `scripts/findings_doc.py`. The check catalogue, tolerances and severity rules are in [`.claude/skills/financial-tieout/SKILL.md`](../.claude/skills/financial-tieout/SKILL.md).
 
 **142 checks:** 94 passed, 37 failed (High 17, Medium 14, Low 6), 11 for information, 0 skipped.
 

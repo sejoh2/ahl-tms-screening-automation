@@ -39,7 +39,7 @@ def models() -> list[str]:
 _PICK: dict = {"model": None, "at": 0.0, "probes": []}
 
 
-def pick_model(ttl: int = 300, probe_timeout: int = 15) -> tuple[str, list[str]]:
+def pick_model(ttl: int = 300, probe_timeout: int = 8) -> tuple[str, list[str]]:
     """First model in the chain that answers a tiny request within `probe_timeout` seconds.
 
     Added after a live run on 2026-11-26 where gemini-3.8-flash hung while gemini-3.6-flash answered in 2 s.
@@ -50,21 +50,29 @@ def pick_model(ttl: int = 300, probe_timeout: int = 15) -> tuple[str, list[str]]
     if _PICK["model"] and time.time() - _PICK["at"] < ttl:
         return _PICK["model"], _PICK["probes"]
     key = os.environ.get("GEMINI_API_KEY", "")
-    probes = []
     body = json.dumps({"contents": [{"parts": [{"text": "Reply OK"}]}], "generationConfig": {"maxOutputTokens": 5}}).encode()
-    for model in models():
+
+    def probe(model: str) -> tuple[str, bool, str]:
         t0 = time.time()
         req = urllib.request.Request(ENDPOINT.format(model=model), data=body,
                                      headers={"Content-Type": "application/json", "x-goog-api-key": key})
         try:
             with urllib.request.urlopen(req, timeout=probe_timeout):
-                probes.append(f"{model} ok {time.time() - t0:.1f}s")
-                _PICK.update(model=model, at=time.time(), probes=probes)
-                return model, probes
+                return model, True, f"{model} ok {time.time() - t0:.1f}s"
         except urllib.error.HTTPError as e:
-            probes.append(f"{model} HTTP {e.code}")
+            return model, False, f"{model} HTTP {e.code}"
         except Exception as e:  # timeout, network
-            probes.append(f"{model} {type(e).__name__}")
+            return model, False, f"{model} {type(e).__name__}"
+
+    # Probe all models at once (max wait = probe_timeout), then take the first healthy one in chain order.
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(len(models())) as pool:
+        results = list(pool.map(probe, models()))
+    probes = [r[2] for r in results]
+    for model, ok, _ in results:
+        if ok:
+            _PICK.update(model=model, at=time.time(), probes=probes)
+            return model, probes
     return models()[0], probes  # nothing healthy: let the caller's retries handle it
 
 

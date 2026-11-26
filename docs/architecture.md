@@ -4,7 +4,8 @@
 
 | Component | Runs as | Responsibility |
 |---|---|---|
-| n8n 2.46.6 | Docker, `localhost:5678` | Upload form, calls to Gemini (visible, with retries), routing on status, returns the workbook, error workflow |
+| Web app | Served by the engine, `localhost:8000` | Login, upload, live progress, results (score, exceptions, risk matrix, TMS fields, DD areas, financials, sources, run log), downloads, resume, system health |
+| n8n 2.46.6 | Docker, `localhost:5678` | Webhook started by the web app, calls to Gemini (visible, with retries and an engine fallback branch), routing on status, error workflow |
 | tms-engine 1.0.0 | Docker (Python 3.12, FastAPI), `localhost:8000` | Builds Gemini requests, verifies answers, runs checks and rule-based scores, writes the template, logs runs |
 | Gemini API | Google | `gemini-3.8-flash` (fallbacks: `gemini-3.6-flash`, `gemini-flash-latest`, `gemini-3.5-flash`) |
 | tms-recalc | Docker (LibreOffice, on demand) | Recalculates the workbook and renders a PDF, to prove the formulas resolve |
@@ -13,16 +14,17 @@
 
 | # | Node | Calls | Output |
 |---|---|---|---|
-| 1 | Upload memo and financials | Form trigger | Two PDFs as binary |
-| 2 | Create run (engine) | `POST /runs` | `run_id`, page counts, the two Gemini request bodies |
-| 3a | Gemini: extract facts | `models/{model}:generateContent` | ~95 facts, each `{key, value, page, quote}` |
-| 3b | Gemini: extract financials | same, in parallel | Every statement row, in printed order, with page |
-| 4 | Tag + Merge | n8n Set / Merge | `{facts, financials}` |
-| 5 | Verify (engine) | `POST /runs/{id}/extraction` | Citation and tie-out results, rule scores, the judgement request |
-| 6 | Gemini: draft judgement scores | `generateContent` | 12 rows: score or null, basis, evidence, what would change it |
-| 7 | Populate template (engine) | `POST /runs/{id}/judgement` | Workbook written, status, metrics |
-| 8 | Download workbook | `GET /runs/{id}/file` | .xlsx binary |
-| 9 | Ready or needs review? | If on `status` | Two completion pages; both return the workbook |
+| 1 | Web app: new screening | Webhook, called by the web app (`POST /api/screenings`) | Two PDFs as binary |
+| 2 | Create run (engine) | `POST /runs` (with the n8n execution id) | `run_id`, page counts, the two Gemini request bodies |
+| 3 | Respond: run started | Respond to Webhook | Returns `run_id` to the web app at once; the run page then follows progress |
+| 4a | Gemini: extract facts | `models/{model}:generateContent` | ~95 facts, each `{key, value, page, quote}` |
+| 4b | Gemini: extract financials | same, in parallel | Every statement row, in printed order, with page |
+| 4c | Engine fallback: facts / financials | Error branch → `POST /runs/{id}/gemini/{part}` | Same response, from the first model in the chain that answers |
+| 5 | Tag + Merge | n8n Set / Merge | `{facts, financials}` |
+| 6 | Verify (engine) | `POST /runs/{id}/extraction` | Citation and tie-out results, rule scores, the judgement request |
+| 7 | Gemini: draft judgement scores (+ fallback) | `generateContent` | 12 rows: score or null, basis, evidence, what would change it |
+| 8 | Populate template (engine) | `POST /runs/{id}/judgement` | Caps applied, workbook written, status, metrics |
+| 9 | Ready or needs review? | If on `status` | Ends on "Ready" or "Needs analyst review" |
 
 The Gemini nodes retry 3 times, 5 s apart. Any node failure triggers "AHL TMS screening - error handler", which posts the failed node and error to `POST /runs/{id}/fail`. That writes a `FAILED` line to the run log.
 
