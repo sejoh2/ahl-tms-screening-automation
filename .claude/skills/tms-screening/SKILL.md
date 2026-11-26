@@ -39,8 +39,10 @@ This skill is the contract for every screening run. The other skills hold the de
 ```bash
 # Full stack (n8n + engine)
 docker compose up -d                 # n8n on http://localhost:5678, engine on :8000
-# Engine only, from a saved extraction (no API call)
-python -m engine.cli run --extraction output/<run_id>/extraction.json
+# Engine only, live Gemini calls (no n8n)
+python -m engine.cli run --memo input/memo.pdf --fs input/financials.pdf
+# Replay saved model output (no API call)
+python -m engine.cli run --extraction output/runs/<run_id>/extraction.json --judgement output/runs/<run_id>/judgement.json
 # Run-history summary (monitoring)
 python -m engine.cli runs
 # Tests

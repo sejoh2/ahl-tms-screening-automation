@@ -80,3 +80,4 @@ pytest                                                     # 29 tests
 - [Checks and findings](docs/checks-and-findings.md): every check, and what it found in AgriWave
 - [Decision log](docs/decisions.md): why each design choice was made
 - [Data handling](docs/data-handling.md): what leaves the machine and the rules for confidential data
+- [Recording script](docs/recording_script.md): the 3-minute demo, timed

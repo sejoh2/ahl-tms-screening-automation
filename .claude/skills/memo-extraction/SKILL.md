@@ -7,15 +7,16 @@ description: Field catalogue, citation rules and the exact LLM prompt for extrac
 
 ## Contract
 
-- Input: memo PDF and financial-statements PDF, sent to the model as two inline documents labelled `MEMO` and `FS`.
-- Output: one JSON object that validates against `config/extraction_schema.json` (schema version in `$id`).
-- Every leaf fact is an **evidence object**:
-
-```json
-{"value": "...", "doc": "MEMO|FS", "page": 3, "quote": "verbatim text from that page", "found": true}
-```
-
-`found: false` with `value: null` when the document doesn't state the fact. **Never infer, compute or fill from general knowledge.**
+- Input: memo PDF and financial-statements PDF, sent inline and labelled `MEMO` and `FS`.
+- **Two calls, run in parallel.** One schema covering everything exceeded Gemini's schema-complexity limit (HTTP 400 "too many states", 26 Nov 2026).
+  - **Facts call** → `config/extraction_schema.json`: a flat list, one entry per fact:
+    ```json
+    {"key": "funding.amount_claims", "item": 0, "value_text": "$10 million in senior debt",
+     "value_number": null, "doc": "MEMO", "page": 1, "quote": "verbatim text from that page"}
+    ```
+    Keys are `<group>.<field>` from the catalogue below (the exact list is `FACT_KEYS` in `engine/schema.py`). Repeated facts and list items repeat the key with `item` 0, 1, 2… Fields of one record (e.g. a person's name and role) share an `item`. Keys not found go in `not_found`.
+  - **Financials call** → `config/financials_schema.json`: `financials` (units, years, the three statements, revenue mix) and `memo_selected_financials`.
+- **Never infer, compute or fill from general knowledge.** A fact that isn't stated goes in `not_found`.
 
 ## Citation rules
 
