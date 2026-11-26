@@ -73,6 +73,7 @@ const children = [
     ["Measure", "Result"],
     ["Citations", F.quotes + " quotes and " + F.numbers + " numbers verified on the cited page"],
     ["Checks", F.checks_line],
+    ["Repeatability", F.repeat],
     ["Draft score", F.score_line],
     ["Funding requested (B8)", "$6.0m senior secured debt. The memo says $10m senior debt (p.1) and $6m debt plus $4m equity (p.3)"],
     ["Run time", F.runtime],
@@ -97,6 +98,7 @@ const children = [
   h("7. Next steps"),
   bullet("Run on two or three past AHL deals and compare with the analysts' screens; tune prompts and policy settings."),
   bullet("Connect a shared inbox or SharePoint folder as the trigger; move to a paid Gemini project or Vertex AI."),
+  bullet("Add a second model provider (for example OpenRouter) to the fallback chain, so a full Google outage does not stop a run."),
 ];
 
 const doc = new Document({

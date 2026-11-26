@@ -1,10 +1,11 @@
 {
  "repo_url": "https://github.com/sejoh2/ahl-tms-screening-automation",
  "checks_total": "142",
- "tests": "29",
+ "tests": "30",
  "quotes": "94/94",
  "numbers": "360/360",
  "checks_line": "142 checks: 94 passed, 37 failed (High 17, Medium 14, Low 6), 11 for information",
  "score_line": "81.7%, 'Actively cultivate relationship'. With every judgement row one notch lower: 59.9% ('Monitor passively'). Status NEEDS_REVIEW",
- "runtime": "About 2.5 minutes per deal (extraction calls run in parallel); engine checks and template writing under 1 second"
+ "runtime": "About 2.5 minutes per deal (extraction calls run in parallel); engine checks and template writing under 1 second",
+ "repeat": "A second live run, answered by a different model (gemini-3.6-flash via the fallback), produced the same 142 check results and verified 93/93 quotes and 360/360 numbers"
 }

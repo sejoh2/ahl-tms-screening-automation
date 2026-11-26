@@ -36,3 +36,13 @@ def test_two_x_uses_stated_client_share_not_names(fin, facts, checks, judgement)
     assert h["B11"]["value"] == "Yes" and "60% of clients are women" in h["B11"]["comment"]
     assert "not assessable" in h["B11"]["comment"]
     assert h["B8"]["value"] == 6_000_000 and h["B12"]["value"] == "Nigeria"
+
+
+def test_evidence_caps_hold_scores_the_documents_cannot_support(facts):
+    caps = scoring.evidence_caps(facts)
+    assert caps[42][0] == 2 and "$6m" in caps[42][1]       # $6m debt, not a $20m plan
+    assert caps[32][0] == 2 and caps[37][0] == 2 and caps[29][0] == 2 and caps[41][0] == 2 and caps[38][0] == 2
+    scores = {42: {"score": 3, "type": "Judgement", "comment": "x"}, 33: {"score": 3, "type": "Rule", "comment": "y"}}
+    out = scoring.apply_caps(scores, caps)
+    assert out[42]["score"] == 2 and out[42]["capped_from"] == 3 and out[42]["comment"].startswith("Capped 3 -> 2")
+    assert out[33]["score"] == 3                             # rule-based rows are never capped

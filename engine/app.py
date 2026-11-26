@@ -55,7 +55,8 @@ def post_extraction(run_id: str, payload: dict = Body(...)):
     f_data, f_meta = _parse(payload["facts"], "extract_facts")
     n_data, n_meta = _parse(payload["financials"], "extract_financials")
     for m in (f_meta, n_meta):
-        m["model"] = payload.get("model", m.get("model_version"))
+        # Gemini reports the model that actually answered; prefer it (the engine fallback may have switched model)
+        m["model"] = m.get("model_version") or payload.get("model")
     pipeline.save_extraction(run_id, f_data, n_data, [f_meta, n_meta])
     summary = pipeline.verify(run_id)
     return {"run_id": run_id, "summary": summary, "judgement_request": pipeline.judgement_request(run_id)}
@@ -64,7 +65,7 @@ def post_extraction(run_id: str, payload: dict = Body(...)):
 @app.post("/runs/{run_id}/judgement")
 def post_judgement(run_id: str, payload: dict = Body(...)):
     data, meta = _parse(payload["response"], "judgement")
-    meta["model"] = payload.get("model", meta.get("model_version"))
+    meta["model"] = meta.get("model_version") or payload.get("model")
     pipeline.save_judgement(run_id, data, meta)
     try:
         result = pipeline.finish(run_id)

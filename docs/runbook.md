@@ -41,6 +41,7 @@
 | `Template differs from the version field_map.yaml was built for` | AHL changed the template | See section 5 |
 | Quote checks fail on every field | Scanned PDF (no text layer) | `run.json` shows `text_layer_ok: false`. OCR the PDF first |
 | `NEEDS_REVIEW` on every run | Expected while any High finding exists | Clear the High items; the status is a review gate, not an error |
+| Run `FAILED` at a Gemini step (all models 503 or quota) | Google-side outage or daily free-tier quota | `python -m engine.cli resume <run_id>` later. It reuses the saved extraction and checks, so no quota is spent twice. Set `GEMINI_ATTEMPTS_PER_MODEL=1` to cut retries during an outage |
 
 ## 5. When AHL changes the template
 

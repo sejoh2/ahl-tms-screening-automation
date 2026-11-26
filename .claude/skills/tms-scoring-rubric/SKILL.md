@@ -68,6 +68,21 @@ The gender of managers counts only when the documents state it. Names are never 
 | 43 | Use of leverage | **Rule** | 1 loss-making, weak cap table; 3 profitable and can absorb more debt (D:E within ~3x) | PAT > 0 and D:E < 3.0 → 3 |
 | 44 | Market size | Judgement | 1 non-essential, single country; 3 essential, multi-country/export | Essential sector + number of countries |
 
+## Evidence caps (code)
+
+The model proposes judgement scores; `engine/scoring.py: evidence_caps` holds the parts of AHL's guide that code can test. A score above the cap is lowered and the comment starts `Capped 3 -> 2: <reason>`.
+
+| Row | Level 3 needs (AHL guide) | Cap when the documents don't show it |
+|---|---|---|
+| 42 Funding requirement | Credible plan to absorb $20m of debt over 3 years | 2 (1 if the debt request is under $5m) |
+| 32 Customer LTV | Multi-year repeat use or long-term contracts | 2 if retention is not quantified |
+| 37 Customer focus | Management tracks customer satisfaction | 2 if no tracking is stated |
+| 29 Stakeholders | Large PE fund with significant dry powder | 2 if no fund size or dry powder is stated |
+| 41 New markets | Fast-growing market with barriers | 2 if no market growth rate is stated |
+| 38 Competitive moat | High barriers | 2 while barriers are memo claims only |
+
+Why: on 26 Nov 2026 a smaller fallback model (gemini-3.5-flash-lite) scored these rows 3 and lifted the total from 81.7% to 92.5%. With caps it gives 79.7%; the stronger model's draft is unchanged at 81.7%.
+
 ## Judgement prompt (sent verbatim; edit only here and bump `prompt_version`)
 
 ```

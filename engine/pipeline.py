@@ -161,7 +161,7 @@ def finish(run_id: str) -> dict:
     judgement = _load(run_id, "judgement.json")
     fin, facts = build_financials(ex), Facts(ex)
     rules = {int(k): v for k, v in _load(run_id, "rule_scores.json").items()}
-    scores = {**merge_judgement(judgement, texts), **rules}
+    scores = {**scoring.apply_caps(merge_judgement(judgement, texts), scoring.evidence_caps(facts)), **rules}
     header = scoring.header_fields(fin, facts, checks, judgement)
     dd = scoring.dd_items(checks, [{"row": r, **s} for r, s in scores.items() if s["type"] == "Judgement"])
     sens = scoring.sensitivity(scores)
@@ -241,6 +241,34 @@ def fail(run_id: str, stage: str, error: str) -> None:
     if run_id:
         _save(run_id, "run.json", meta)
     _append_log(meta)
+
+
+def resume(run_id: str) -> dict:
+    """Continue a run from its last completed stage (e.g. after a Gemini outage). Re-uses saved artefacts,
+    so no extraction quota is spent twice."""
+    d = run_dir(run_id)
+    if not (d / "memo.pdf").exists():
+        raise FileNotFoundError(f"no intake for run {run_id}")
+    meta = _load(run_id, "run.json")
+    meta.pop("failed_stage", None), meta.pop("error", None)
+    meta["status"] = "RESUMED"
+    meta.setdefault("resumed_utc", []).append(dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"))
+    _save(run_id, "run.json", meta)
+    stage = "extract"
+    try:
+        if not (d / "extraction.json").exists():
+            extract(run_id)
+        stage = "verify"
+        if not (d / "checks.json").exists():
+            verify(run_id)
+        stage = "judge"
+        if not (d / "judgement.json").exists():
+            judge(run_id)
+        stage = "populate"
+        return finish(run_id)
+    except Exception as e:
+        fail(run_id, stage, f"{type(e).__name__}: {e}")
+        raise
 
 
 def run_all(memo: bytes, fs: bytes, extraction: dict | None = None, judgement: dict | None = None) -> dict:

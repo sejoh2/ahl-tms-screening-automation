@@ -63,3 +63,16 @@ def test_key_values_written(run):
 def test_template_guard_rejects_unknown_template(fin, facts, checks):
     with pytest.raises(ValueError):
         populate.fill(b"not the template", fin, facts, checks, {}, {}, [], {}, {}, {})
+
+
+def test_resume_continues_from_saved_stages(memo_pdf, fs_pdf, extraction, judgement):
+    """A run that stopped after extraction (e.g. Gemini outage at the judgement step) resumes without
+    calling Gemini again when the judgement is supplied, and finishes with the same result."""
+    meta = pipeline.intake(memo_pdf, fs_pdf)
+    rid = meta["run_id"]
+    pipeline.save_extraction(rid, extraction, {}, [{"call": "extract", "model": "recorded"}])
+    pipeline.verify(rid)
+    pipeline.fail(rid, "judge", "simulated outage")
+    pipeline.save_judgement(rid, judgement, {"call": "judgement", "model": "recorded"})
+    out = pipeline.resume(rid)
+    assert out["status"] == "NEEDS_REVIEW" and out["resumed_utc"]

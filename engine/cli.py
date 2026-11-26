@@ -2,6 +2,7 @@
 
   python -m engine.cli run --memo input/memo.pdf --fs input/financials.pdf      live run (calls Gemini)
   python -m engine.cli run ... --extraction X.json --judgement Y.json             replay saved model output
+  python -m engine.cli resume <run_id>                                            continue a failed run from its last good stage
   python -m engine.cli runs                                                       run history (monitoring)
   python -m engine.cli discover-template                                          list template input cells + hash
   python -m engine.cli lint-text <file>                                           banned-word check (analyst-writing skill)
@@ -26,6 +27,12 @@ def cmd_run(a):
     print(f"  score {m['overall_score']:.1%} ({m['band']}); judgement rows -1: {m['score_judgement_down_one']:.1%}")
     print(f"  quotes {m['quotes_verified']}  numbers {m['numbers_verified']}  checks failed {m['checks']['fail']} {m['checks']['fail_by_severity']}")
     print(f"  template intact: {m['template_integrity']}  cells written: {m['cells_written']}  timings ms: {meta['timings_ms']}")
+
+
+def cmd_resume(a):
+    meta = pipeline.resume(a.run_id)
+    m = meta["metrics"]
+    print(f"{meta['run_id']}  {meta['status']}  {meta['output']}  score {m['overall_score']:.1%} ({m['band']})")
 
 
 def cmd_runs(a):
@@ -83,6 +90,9 @@ def main():
     r.add_argument("--extraction")
     r.add_argument("--judgement")
     r.set_defaults(func=cmd_run)
+    rs = sub.add_parser("resume")
+    rs.add_argument("run_id")
+    rs.set_defaults(func=cmd_resume)
     h = sub.add_parser("runs")
     h.add_argument("--limit", type=int, default=20)
     h.set_defaults(func=cmd_runs)

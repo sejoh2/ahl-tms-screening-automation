@@ -121,7 +121,7 @@ def parse_response(resp: dict) -> tuple[dict, dict]:
     return json.loads(text), meta
 
 
-def call_raw(body: dict, timeout: int = 240, attempts: int = 3) -> tuple[dict, dict]:
+def call_raw(body: dict, timeout: int = 240, attempts: int | None = None) -> tuple[dict, dict]:
     """Call Gemini with exponential backoff, then each fallback model in turn.
 
     Returns (raw response, meta). The response is checked to be parseable before it is returned, so a
@@ -131,6 +131,7 @@ def call_raw(body: dict, timeout: int = 240, attempts: int = 3) -> tuple[dict, d
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY not set (see .env.example)")
+    attempts = attempts or int(os.environ.get("GEMINI_ATTEMPTS_PER_MODEL", "3"))
     errors = []
     for model in models():
         for i in range(attempts):
@@ -151,6 +152,9 @@ def call_raw(body: dict, timeout: int = 240, attempts: int = 3) -> tuple[dict, d
                 if e.code == 429 and "quota" in detail.lower():
                     errors[-1] += " quota exhausted"
                     break  # daily/plan quota is per model: retrying the same model cannot succeed
+                if e.code == 404:
+                    errors[-1] += " model not available"
+                    break  # model retired or not offered to this key: try the next one
                 if e.code not in RETRY_STATUS:
                     raise RuntimeError(f"Gemini {model} HTTP {e.code}: {detail[:300]}") from e
             except (urllib.error.URLError, TimeoutError, ValueError) as e:
@@ -159,7 +163,7 @@ def call_raw(body: dict, timeout: int = 240, attempts: int = 3) -> tuple[dict, d
     raise RuntimeError(f"Gemini failed on all models: {errors}")
 
 
-def call(body: dict, timeout: int = 240, attempts: int = 3) -> tuple[dict, dict]:
+def call(body: dict, timeout: int = 240, attempts: int | None = None) -> tuple[dict, dict]:
     """As call_raw, but returns the parsed JSON answer. Returns (parsed, meta)."""
     raw, meta = call_raw(body, timeout, attempts)
     parsed, _ = parse_response(raw)

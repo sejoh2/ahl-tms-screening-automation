@@ -19,3 +19,5 @@
 | 15 | **Model health probe** at run start | Fixed model | In a live run gemini-3.8-flash hung while gemini-3.6-flash answered in 2 s. n8n now receives a model that has just answered |
 | 16 | **Prompts live in the skills** | Prompts in code | One source of truth for analysts and the engine; `prompt_version` is recorded per run |
 | 17 | **Thresholds split into sourced vs policy** | Mixed | Sourced values carry a citation (tax rates, 2X, AHL products). Policy values sit in `config/policy.yaml` for AHL to set |
+| 18 | **Resumable runs** | Start again from upload | On 26 Nov every Gemini model returned 503 at the judgement step after extraction had succeeded. `engine.cli resume` continues from the last saved stage |
+| 19 | **Evidence caps on judgement scores** | Trust the model draft | A smaller fallback model scored five rows at level 3 without the evidence AHL's guide requires (92.5% vs 81.7%). Code now caps those rows; with caps the two models land at 79.7% and 81.7% |

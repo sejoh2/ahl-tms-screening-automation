@@ -75,6 +75,49 @@ def rule_scores(fin: Financials, facts: Facts, checks: dict) -> dict[int, dict]:
     return out
 
 
+def _texts(facts: Facts, prefix: str = "") -> list[str]:
+    return [((f.get("value_text") or "") + " " + (f.get("quote") or "")).lower()
+            for f in facts.raw if f["key"].startswith(prefix)]
+
+
+def evidence_caps(facts: Facts) -> dict[int, tuple[int, str]]:
+    """Maximum judgement score per row when the evidence AHL's guide asks for is not in the documents.
+
+    Added after a smaller fallback model scored rows 32, 37, 38, 41 and 42 at level 3 without that evidence
+    (26 Nov 2026). The model proposes; these checks hold the parts of the guide that code can test.
+    """
+    caps: dict[int, tuple[int, str]] = {}
+    debt = sum((r.get("amount") or {}).get("value_number") or 0 for r in facts.records("funding.use_of_proceeds")
+               if "debt" in ((r.get("instrument") or {}).get("value_text") or "").lower())
+    plans = " ".join(_texts(facts, "market.") + _texts(facts, "funding."))
+    if debt and debt < 20_000_000 and "20 million" not in plans and "$20m" not in plans:
+        caps[42] = (1 if debt < 5_000_000 else 2,
+                    f"level 3 needs a credible plan to absorb $20m of debt over 3 years; the documents show a ${debt / 1e6:.0f}m debt request")
+    retention = " ".join(_texts(facts, "model.retention"))
+    if not any(ch.isdigit() for ch in retention):
+        caps[32] = (2, "level 3 needs multi-year repeat use or long-term contracts; retention is claimed but not quantified")
+    if not any(w in t for t in _texts(facts) for w in ("satisfaction", "nps", "net promoter")):
+        caps[37] = (2, "level 3 needs management to track customer satisfaction; no such tracking is stated")
+    holders = " ".join(_texts(facts, "capital.shareholders"))
+    if not (("private equity" in holders or " fund" in holders) and "dry powder" in " ".join(_texts(facts, "capital."))):
+        caps[29] = (2, "level 3 needs a large PE fund with significant dry powder; no investor's fund size or dry powder is stated")
+    market = " ".join(_texts(facts, "market."))
+    if "%" not in market and "growth rate" not in market and "cagr" not in market:
+        caps[41] = (2, "level 3 needs a fast-growing market; no market growth rate is stated")
+    caps[38] = (2, "barriers (exclusive contracts, proprietary scoring) are memo claims, not verified (rubric: unverified -> max 2)")
+    return caps
+
+
+def apply_caps(scores: dict[int, dict], caps: dict[int, tuple[int, str]]) -> dict[int, dict]:
+    for row, (cap, why) in caps.items():
+        s = scores.get(row)
+        if s and s["type"] == "Judgement" and s["score"] is not None and s["score"] > cap:
+            s["comment"] = f"Capped {s['score']} -> {cap}: {why}. Model draft: " + s["comment"]
+            s["capped_from"] = s["score"]
+            s["score"] = cap
+    return scores
+
+
 def overall(scores: dict[int, int | None]) -> dict:
     """Mirror of the template formula D47 (section %, weights 35/50/15). Blank rows are left out of the denominator."""
     parts = {}
