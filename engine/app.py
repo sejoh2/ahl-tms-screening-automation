@@ -15,6 +15,8 @@ Web app (engine/web, served at /) uses the /api routes in engine/webapi.py.
 from __future__ import annotations
 
 import json
+import os
+import shutil
 
 from fastapi import Body, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
@@ -23,6 +25,21 @@ from engine import __version__, config, gemini, pipeline
 
 app = FastAPI(title="AHL TMS screening engine", version=__version__)
 config.load_env()
+
+
+def _seed_runs():
+    """On a host without a persistent disk (Render free), start with the AgriWave results instead of an empty list."""
+    if os.environ.get("SEED_RUNS", "").lower() not in ("1", "true", "yes"):
+        return
+    seed = config.ROOT / "seed" / "runs"
+    runs = config.OUTPUT / "runs"
+    if seed.is_dir() and not (runs.is_dir() and any(runs.iterdir())):
+        runs.mkdir(parents=True, exist_ok=True)
+        for run in seed.iterdir():
+            shutil.copytree(run, runs / run.name, dirs_exist_ok=True)
+
+
+_seed_runs()
 
 
 @app.get("/health")

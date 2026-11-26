@@ -1,0 +1,1950 @@
+{
+ "facts": [
+  {
+   "key": "company.name",
+   "item": null,
+   "value_text": "AgriWave Ltd",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "AgriWave Ltd is a technology-enabled agricultural finance company providing short-term input loans and market access solutions"
+  },
+  {
+   "key": "company.legal_form",
+   "item": null,
+   "value_text": "private limited company",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave is structured as a private limited company, with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "company.founded_year",
+   "item": null,
+   "value_text": null,
+   "value_number": 2017,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Founded in Lagos in 2017, the company now serves more than 350,000 farmers across Nigeria and Ghana"
+  },
+  {
+   "key": "company.hq_city",
+   "item": null,
+   "value_text": "Lagos",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Founded in Lagos in 2017, the company now serves more than 350,000 farmers across Nigeria and Ghana"
+  },
+  {
+   "key": "company.description",
+   "item": null,
+   "value_text": "technology-enabled agricultural finance company providing short-term input loans and market access solutions to smallholder farmers and agri-SMEs in West Africa",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "AgriWave Ltd is a technology-enabled agricultural finance company providing short-term input loans and market access solutions to smallholder farmers and agri-SMEs in West Africa."
+  },
+  {
+   "key": "company.countries_operating",
+   "item": 0,
+   "value_text": "Nigeria",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "serves more than 350,000 farmers across Nigeria and Ghana through a model that integrates digital credit, agronomic advisory, and produce offtake."
+  },
+  {
+   "key": "company.countries_operating",
+   "item": 1,
+   "value_text": "Ghana",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "serves more than 350,000 farmers across Nigeria and Ghana through a model that integrates digital credit, agronomic advisory, and produce offtake."
+  },
+  {
+   "key": "company.countries_planned",
+   "item": 0,
+   "value_text": "Côte d’Ivoire",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "support entry into Côte d’Ivoire."
+  },
+  {
+   "key": "company.farmers_served",
+   "item": null,
+   "value_text": null,
+   "value_number": 350000,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "the company now serves more than 350,000 farmers across Nigeria and Ghana"
+  },
+  {
+   "key": "company.field_officers",
+   "item": null,
+   "value_text": null,
+   "value_number": 1200,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "The business is supported by an agent network of 1,200 field officers who originate loans, perform due diligence, and assist with produce collection."
+  },
+  {
+   "key": "funding.amount_claims",
+   "item": 0,
+   "value_text": "$10 million in senior debt",
+   "value_number": 10000000,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "AgriWave is seeking to raise $10 million in senior debt to expand its short-term agricultural loan book"
+  },
+  {
+   "key": "funding.amount_claims",
+   "item": 1,
+   "value_text": "$10 million in equity and senior secured debt",
+   "value_number": 10000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave is seeking $10 million in equity and senior secured debt, primarily to expand its short-term agricultural loan book."
+  },
+  {
+   "key": "funding.debt_amount",
+   "item": null,
+   "value_text": null,
+   "value_number": 6000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural credit)"
+  },
+  {
+   "key": "funding.equity_amount",
+   "item": null,
+   "value_text": null,
+   "value_number": 4000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Equity \no $2 million for technology upgrades (AI-driven credit scoring, loan management systems)\no $1 million for Côte d’Ivoire market entry\no $1 million for general working capital"
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 0,
+   "value_text": "loan book expansion (seasonal agricultural credit)",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural credit)"
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 0,
+   "value_text": null,
+   "value_number": 6000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural credit)"
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 0,
+   "value_text": "Senior secured debt",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural credit)"
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 1,
+   "value_text": "technology upgrades (AI-driven credit scoring, loan management systems)",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$2 million for technology upgrades (AI-driven credit scoring, loan management systems)"
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 1,
+   "value_text": null,
+   "value_number": 2000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$2 million for technology upgrades (AI-driven credit scoring, loan management systems)"
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 1,
+   "value_text": "Equity",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "• Equity \no $2 million for technology upgrades (AI-driven credit scoring, loan management systems)"
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 2,
+   "value_text": "Côte d’Ivoire market entry",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$1 million for Côte d’Ivoire market entry"
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 2,
+   "value_text": null,
+   "value_number": 1000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$1 million for Côte d’Ivoire market entry"
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 2,
+   "value_text": "Equity",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "• Equity \no $2 million for technology upgrades (AI-driven credit scoring, loan management systems)\no $1 million for Côte d’Ivoire market entry"
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 3,
+   "value_text": "general working capital",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$1 million for general working capital"
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 3,
+   "value_text": null,
+   "value_number": 1000000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "$1 million for general working capital"
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 3,
+   "value_text": "Equity",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "• Equity \no $2 million for technology upgrades (AI-driven credit scoring, loan management systems)\no $1 million for Côte d’Ivoire market entry\no $1 million for general working capital"
+  },
+  {
+   "key": "funding.security_offered",
+   "item": null,
+   "value_text": "pledge over loan receivables and produce inventory",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Security will include a pledge over loan receivables and produce inventory, consistent with seasonal agricultural financing."
+  },
+  {
+   "key": "funding.collateral_liquidation_months",
+   "item": null,
+   "value_text": null,
+   "value_number": 9,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "Collateral can be liquidated within nine months if required."
+  },
+  {
+   "key": "team.people.name",
+   "item": 0,
+   "value_text": "Amina Njoroge",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "AgriWave is led by CEO Amina Njoroge, whose 15 years in agri-finance (including a decade at Equity Bank) have shaped the company’s strategic direction."
+  },
+  {
+   "key": "team.people.role",
+   "item": 0,
+   "value_text": "CEO",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "AgriWave is led by CEO Amina Njoroge, whose 15 years in agri-finance (including a decade at Equity Bank) have shaped the company’s strategic direction."
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 0,
+   "value_text": null,
+   "value_number": 15,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "whose 15 years in agri-finance (including a decade at Equity Bank) have shaped the company’s strategic direction."
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 0,
+   "value_text": "Equity Bank",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "whose 15 years in agri-finance (including a decade at Equity Bank) have shaped the company’s strategic direction."
+  },
+  {
+   "key": "team.people.name",
+   "item": 1,
+   "value_text": "Samuel Otieno",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "COO Samuel Otieno brings 12 years of agri-tech experience, while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.role",
+   "item": 1,
+   "value_text": "COO",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "COO Samuel Otieno brings 12 years of agri-tech experience, while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 1,
+   "value_text": null,
+   "value_number": 12,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "COO Samuel Otieno brings 12 years of agri-tech experience, while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 1,
+   "value_text": null,
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "COO Samuel Otieno brings 12 years of agri-tech experience, while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.name",
+   "item": 2,
+   "value_text": "Fatima Said",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.role",
+   "item": 2,
+   "value_text": "CFO",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 2,
+   "value_text": null,
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 2,
+   "value_text": "KPMG",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+  },
+  {
+   "key": "team.team_tenure_years",
+   "item": null,
+   "value_text": null,
+   "value_number": 3,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "The senior leadership team has worked together for over three years, fostering a culture of stability and innovation."
+  },
+  {
+   "key": "team.in_market_statement",
+   "item": null,
+   "value_text": "The management team is fully in-market, and the business model is designed for multi-country scalability.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "The management team is fully in-market, and the business model is designed for multi-country scalability."
+  },
+  {
+   "key": "governance.board_composition",
+   "item": null,
+   "value_text": "two independent directors, an investor representative from GreenFields Capital, and the founders",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "with a board comprising two independent directors, an investor representative from GreenFields Capital, and the founders."
+  },
+  {
+   "key": "governance.independent_directors",
+   "item": null,
+   "value_text": null,
+   "value_number": 2,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "with a board comprising two independent directors, an investor representative from GreenFields Capital, and the founders."
+  },
+  {
+   "key": "governance.investor_representatives",
+   "item": null,
+   "value_text": null,
+   "value_number": 1,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "with a board comprising two independent directors, an investor representative from GreenFields Capital, and the founders."
+  },
+  {
+   "key": "governance.board_meeting_frequency",
+   "item": null,
+   "value_text": "Quarterly",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "Quarterly board meetings are held, and the company maintains a formal charter and documented responsibilities for the senior team."
+  },
+  {
+   "key": "governance.charter_documented",
+   "item": null,
+   "value_text": "the company maintains a formal charter and documented responsibilities for the senior team",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "Quarterly board meetings are held, and the company maintains a formal charter and documented responsibilities for the senior team."
+  },
+  {
+   "key": "governance.reputation_statement",
+   "item": null,
+   "value_text": "AgriWave’s reputation is strong, with no adverse findings in recent media or stakeholder reviews.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "AgriWave’s reputation is strong, with no adverse findings in recent media or stakeholder reviews."
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 0,
+   "value_text": "founding team",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 0,
+   "value_text": null,
+   "value_number": 60,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 0,
+   "value_text": "founding team",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 1,
+   "value_text": "GreenFields Capital",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 1,
+   "value_text": null,
+   "value_number": 25,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 1,
+   "value_text": "Series B",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 2,
+   "value_text": "staff/ESOP",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 2,
+   "value_text": null,
+   "value_number": 15,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 2,
+   "value_text": "staff/ESOP",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+  },
+  {
+   "key": "capital.other_lenders_statement",
+   "item": null,
+   "value_text": "maintains relationships with reputable local banks",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company has no overdue debt and maintains relationships with reputable local banks."
+  },
+  {
+   "key": "capital.overdue_debt_statement",
+   "item": null,
+   "value_text": "The company has no overdue debt",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company has no overdue debt and maintains relationships with reputable local banks."
+  },
+  {
+   "key": "capital.auditor",
+   "item": null,
+   "value_text": "KPMG",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave’s audited accounts (KPMG, IFRS standards) confirm positive net income for the past three years."
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 0,
+   "value_text": "Interest and fees on input loans (its primary revenue stream)",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Interest and fees on input loans (its primary revenue stream)."
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 1,
+   "value_text": "Marketplace commissions through produce aggregation",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Marketplace commissions through produce aggregation."
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 2,
+   "value_text": "Digital advisory subscriptions and field-agent services",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Digital advisory subscriptions and field-agent services."
+  },
+  {
+   "key": "model.loan_tenor_months",
+   "item": null,
+   "value_text": null,
+   "value_number": 9,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Loan tenors average 9 months, reflecting crop production cycles."
+  },
+  {
+   "key": "model.repayment_mechanism",
+   "item": null,
+   "value_text": "Farmers pay monthly interest on the loan, while the principal is repaid at harvest through AgriWave’s MarketLink system, which aggregates and sells produce to contracted processors.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Farmers pay monthly interest on the loan, while the principal is repaid at harvest through AgriWave’s MarketLink system, which aggregates and sells produce to contracted processors."
+  },
+  {
+   "key": "model.retention_claim",
+   "item": null,
+   "value_text": "This model has enabled high client retention, strong repayment discipline, and steady loan book growth.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "This model has enabled high client retention, strong repayment discipline, and steady loan book growth."
+  },
+  {
+   "key": "model.processor_partners_count",
+   "item": null,
+   "value_text": null,
+   "value_number": 4,
+   "doc": "MEMO",
+   "page": 1,
+   "quote": "Strong partnerships with four major processors underpin produce off-take, creating credit enhancement for the loan book."
+  },
+  {
+   "key": "model.moat_claims",
+   "item": null,
+   "value_text": "AgriWave’s recurring revenue, exclusive processor contracts, and proprietary credit scoring create a defensible competitive moat.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "AgriWave’s recurring revenue, exclusive processor contracts, and proprietary credit scoring create a defensible competitive moat."
+  },
+  {
+   "key": "impact.women_clients_pct",
+   "item": null,
+   "value_text": null,
+   "value_number": 60,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company serves a predominantly female and youth population (60% women, 40% youth), aligning with 2X gender criteria."
+  },
+  {
+   "key": "impact.youth_clients_pct",
+   "item": null,
+   "value_text": null,
+   "value_number": 40,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company serves a predominantly female and youth population (60% women, 40% youth), aligning with 2X gender criteria."
+  },
+  {
+   "key": "impact.women_reached",
+   "item": null,
+   "value_text": null,
+   "value_number": 210000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Over 210,000 women and 140,000 youth reached"
+  },
+  {
+   "key": "impact.youth_reached",
+   "item": null,
+   "value_text": null,
+   "value_number": 140000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Over 210,000 women and 140,000 youth reached"
+  },
+  {
+   "key": "impact.climate_loans_pct",
+   "item": null,
+   "value_text": null,
+   "value_number": 30,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Thirty percent of loans support climate-resilient inputs, such as drought-resistant seed and solar irrigation."
+  },
+  {
+   "key": "impact.climate_examples",
+   "item": null,
+   "value_text": "drought-resistant seed and solar irrigation",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "Thirty percent of loans support climate-resilient inputs, such as drought-resistant seed and solar irrigation."
+  },
+  {
+   "key": "impact.yield_uplift_claim",
+   "item": null,
+   "value_text": "60% of clients report yield increases above 20%",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "60% of clients report yield increases above 20%"
+  },
+  {
+   "key": "impact.income_uplift_claim",
+   "item": null,
+   "value_text": "55% report income growth exceeding 15%",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "55% report income growth exceeding 15%"
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 0,
+   "value_text": "SDG 2 (Zero Hunger)",
+   "value_number": 2,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave’s work advances SDG 2 (Zero Hunger), SDG 5 (Gender Equality), and SDG 13 (Climate Action)."
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 1,
+   "value_text": "SDG 5 (Gender Equality)",
+   "value_number": 5,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave’s work advances SDG 2 (Zero Hunger), SDG 5 (Gender Equality), and SDG 13 (Climate Action)."
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 2,
+   "value_text": "SDG 13 (Climate Action)",
+   "value_number": 13,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave’s work advances SDG 2 (Zero Hunger), SDG 5 (Gender Equality), and SDG 13 (Climate Action)."
+  },
+  {
+   "key": "impact.produce_marketed_tonnes",
+   "item": null,
+   "value_text": null,
+   "value_number": 1200000,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "1.2 million tons of produce marketed through MarketLink in 2024"
+  },
+  {
+   "key": "impact.gender_2x_claim",
+   "item": null,
+   "value_text": "aligning with 2X gender criteria",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company serves a predominantly female and youth population (60% women, 40% youth), aligning with 2X gender criteria."
+  },
+  {
+   "key": "market.addressable_market_claims",
+   "item": 0,
+   "value_text": "Nigeria alone has 38 million smallholders",
+   "value_number": 38000000,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "The market opportunity is substantial: Nigeria alone has 38 million smallholders, with Ghana and Côte d’Ivoire adding another 7 million."
+  },
+  {
+   "key": "market.addressable_market_claims",
+   "item": 1,
+   "value_text": "Ghana and Côte d’Ivoire adding another 7 million",
+   "value_number": 7000000,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "The market opportunity is substantial: Nigeria alone has 38 million smallholders, with Ghana and Côte d’Ivoire adding another 7 million."
+  },
+  {
+   "key": "market.growth_plans",
+   "item": null,
+   "value_text": "is planning to enter Côte d’Ivoire in 2026, leveraging its scalable loan underwriting and produce-collection infrastructure",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "The company expanded to Ghana in 2023 and is planning to enter Côte d’Ivoire in 2026, leveraging its scalable loan underwriting and produce-collection infrastructure."
+  },
+  {
+   "key": "market.pilots",
+   "item": null,
+   "value_text": "weather index insurance",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "The company’s technology stack supports rapid onboarding of new clients and products, including a pilot for weather index insurance."
+  },
+  {
+   "key": "memo_claims.country_tier.country",
+   "item": 0,
+   "value_text": "Nigeria",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "Nigeria is classified as a Tier 1 market for AHL, with Ghana as Tier 2."
+  },
+  {
+   "key": "memo_claims.country_tier.tier",
+   "item": 0,
+   "value_text": "Tier 1",
+   "value_number": 1,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "Nigeria is classified as a Tier 1 market for AHL, with Ghana as Tier 2."
+  },
+  {
+   "key": "memo_claims.country_tier.country",
+   "item": 1,
+   "value_text": "Ghana",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "Nigeria is classified as a Tier 1 market for AHL, with Ghana as Tier 2."
+  },
+  {
+   "key": "memo_claims.country_tier.tier",
+   "item": 1,
+   "value_text": "Tier 2",
+   "value_number": 2,
+   "doc": "MEMO",
+   "page": 4,
+   "quote": "Nigeria is classified as a Tier 1 market for AHL, with Ghana as Tier 2."
+  },
+  {
+   "key": "memo_claims.capital_efficiency_claim",
+   "item": null,
+   "value_text": "The business generates over $320,000 in net margin for every $1 million of capital deployed",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The business generates over $320,000 in net margin for every $1 million of capital deployed, and its gross margin on core products exceeds 40%."
+  },
+  {
+   "key": "memo_claims.gross_margin_claim",
+   "item": null,
+   "value_text": "its gross margin on core products exceeds 40%",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The business generates over $320,000 in net margin for every $1 million of capital deployed, and its gross margin on core products exceeds 40%."
+  },
+  {
+   "key": "memo_claims.leverage_claim",
+   "item": null,
+   "value_text": "The company’s debt-to-equity ratio remains conservative, and asset coverage is strong.",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "The company’s debt-to-equity ratio remains conservative, and asset coverage is strong."
+  },
+  {
+   "key": "memo_claims.fx_rate_claim",
+   "item": null,
+   "value_text": "1 USD = 1,200 NGN as of December 2024",
+   "value_number": 1200,
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "AgriWave prepares its accounts in USD, translating local currency at prevailing rates (1 USD = 1,200 NGN as of December 2024)."
+  },
+  {
+   "key": "memo_claims.net_income_claim",
+   "item": null,
+   "value_text": "confirm positive net income for the past three years",
+   "value_number": null,
+   "doc": "MEMO",
+   "page": 3,
+   "quote": "AgriWave’s audited accounts (KPMG, IFRS standards) confirm positive net income for the past three years."
+  }
+ ],
+ "not_found": [
+  "company.sector",
+  "capital.deal_source"
+ ],
+ "memo_selected_financials": [
+  {
+   "label": "Revenue",
+   "values": [
+    4800,
+    6200,
+    8700,
+    12500,
+    17000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "Selected Financials (USD ‘000s):\nYear Revenue EBITDA Net Profit Gross Margin Total Assets Equity Debt Loan Book Cash & Equiv.\n2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "EBITDA",
+   "values": [
+    500,
+    800,
+    1350,
+    2100,
+    3000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Net Profit",
+   "values": [
+    120,
+    300,
+    600,
+    1200,
+    2000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Gross Margin",
+   "values": [
+    34,
+    36,
+    41,
+    44,
+    45
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Total Assets",
+   "values": [
+    1800,
+    2500,
+    4100,
+    6200,
+    8500
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Equity",
+   "values": [
+    800,
+    1200,
+    2000,
+    3500,
+    5000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Debt",
+   "values": [
+    400,
+    700,
+    1200,
+    2000,
+    3000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Loan Book",
+   "values": [
+    700,
+    1000,
+    2200,
+    3800,
+    6000
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  },
+  {
+   "label": "Cash & Equiv.",
+   "values": [
+    200,
+    350,
+    600,
+    1100,
+    1800
+   ],
+   "doc": "MEMO",
+   "page": 2,
+   "quote": "2021 4,800 500 120 34% 1,800 800 400 700 200"
+  }
+ ],
+ "financials": {
+  "units": {
+   "value": "USD '000",
+   "doc": "FS",
+   "page": 1,
+   "quote": "A. Consolidated Statement of Profit or Loss and Other Comprehensive Income (USD ’000)",
+   "found": true
+  },
+  "years": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025F"
+  ],
+  "income_statement": [
+   {
+    "label": "Revenue",
+    "values": [
+     4800,
+     6200,
+     8700,
+     12500,
+     17000
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Revenue 4,800 6,200 8,700 12,500 17,000"
+   },
+   {
+    "label": "Cost of sales (inputs, logistics, marketplace fees)",
+    "values": [
+     -3168,
+     -3968,
+     -5133,
+     -7000,
+     -9350
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Cost of sales (inputs, logistics, marketplace fees) (3,168) (3,968) (5,133) (7,000) (9,350)"
+   },
+   {
+    "label": "Gross profit",
+    "values": [
+     1632,
+     2232,
+     3567,
+     5500,
+     7650
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Gross profit 1,632 2,232 3,567 5,500 7,650"
+   },
+   {
+    "label": "Other operating income (rebates, service fees)",
+    "values": [
+     30,
+     45,
+     60,
+     80,
+     90
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Other operating income (rebates, service fees) 30 45 60 80 90"
+   },
+   {
+    "label": "Selling & distribution expenses",
+    "values": [
+     -320,
+     -410,
+     -620,
+     -900,
+     -1150
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Selling & distribution expenses (320) (410) (620) (900) (1,150)"
+   },
+   {
+    "label": "General & administrative expenses",
+    "values": [
+     -520,
+     -650,
+     -840,
+     -1300,
+     -1600
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "General & administrative expenses (520) (650) (840) (1,300) (1,600)"
+   },
+   {
+    "label": "Technology & platform costs",
+    "values": [
+     -190,
+     -240,
+     -307,
+     -750,
+     -1200
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Technology & platform costs (190) (240) (307) (750) (1,200)"
+   },
+   {
+    "label": "Expected credit loss (ECL) impairment",
+    "values": [
+     -132,
+     -177,
+     -450,
+     -450,
+     -650
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Expected credit loss (ECL) impairment (132) (177) (450) (450) (650)"
+   },
+   {
+    "label": "EBITDA",
+    "values": [
+     500,
+     800,
+     1350,
+     2100,
+     3000
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "EBITDA 500 800 1,350 2,100 3,000"
+   },
+   {
+    "label": "Depreciation (PPE & ROU)",
+    "values": [
+     -90,
+     -150,
+     -220,
+     -300,
+     -380
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Depreciation (PPE & ROU) (90) (150) (220) (300) (380)"
+   },
+   {
+    "label": "Amortization (software & intangibles)",
+    "values": [
+     -30,
+     -50,
+     -80,
+     -100,
+     -120
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Amortization (software & intangibles) (30) (50) (80) (100) (120)"
+   },
+   {
+    "label": "Operating profit (EBIT)",
+    "values": [
+     380,
+     600,
+     1050,
+     1700,
+     2500
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Operating profit (EBIT) 380 600 1,050 1,700 2,500"
+   },
+   {
+    "label": "Finance income (interest on cash)",
+    "values": [
+     10,
+     10,
+     10,
+     0,
+     0
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Finance income (interest on cash) 10 10 10 0 0"
+   },
+   {
+    "label": "Finance costs (borrowings, leases)",
+    "values": [
+     -100,
+     -150,
+     -250,
+     -300,
+     -350
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Finance costs (borrowings, leases) (100) (150) (250) (300) (350)"
+   },
+   {
+    "label": "Net foreign exchange (loss)/gain",
+    "values": [
+     -10,
+     -10,
+     -10,
+     0,
+     0
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Net foreign exchange (loss)/gain (10) (10) (10) 0 0"
+   },
+   {
+    "label": "Profit before tax",
+    "values": [
+     280,
+     450,
+     800,
+     1400,
+     2150
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Profit before tax 280 450 800 1,400 2,150"
+   },
+   {
+    "label": "Income tax expense",
+    "values": [
+     -160,
+     -150,
+     -200,
+     -200,
+     -150
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Income tax expense (160) (150) (200) (200) (150)"
+   },
+   {
+    "label": "Profit for the year (PAT)",
+    "values": [
+     120,
+     300,
+     600,
+     1200,
+     2000
+    ],
+    "doc": "FS",
+    "page": 1,
+    "quote": "Profit for the year (PAT) 120 300 600 1,200 2,000"
+   },
+   {
+    "label": "Gross margin (%)",
+    "values": [
+     34,
+     36,
+     41,
+     44,
+     45
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Gross margin (%) 34% 36% 41% 44% 45%"
+   }
+  ],
+  "balance_sheet": [
+   {
+    "label": "Property, plant & equipment (net)",
+    "values": [
+     400,
+     420,
+     420,
+     500,
+     80
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Property, plant & equipment (net) 400 420 420 500 80"
+   },
+   {
+    "label": "Right-of-use assets (IFRS 16)",
+    "values": [
+     60,
+     90,
+     100,
+     80,
+     30
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Right-of-use assets (IFRS 16) 60 90 100 80 30"
+   },
+   {
+    "label": "Intangible assets (software)",
+    "values": [
+     60,
+     120,
+     120,
+     70,
+     30
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Intangible assets (software) 60 120 120 70 30"
+   },
+   {
+    "label": "Deferred tax & other non-current assets",
+    "values": [
+     40,
+     70,
+     60,
+     0,
+     10
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Deferred tax & other non-current assets 40 70 60 0 10"
+   },
+   {
+    "label": "Total non-current assets",
+    "values": [
+     560,
+     700,
+     700,
+     650,
+     150
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Total non-current assets 560 700 700 650 150"
+   },
+   {
+    "label": "Cash & cash equivalents",
+    "values": [
+     200,
+     350,
+     600,
+     1100,
+     1800
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Cash & cash equivalents 200 350 600 1,100 1,800"
+   },
+   {
+    "label": "Trade & other receivables",
+    "values": [
+     150,
+     180,
+     220,
+     250,
+     250
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Trade & other receivables 150 180 220 250 250"
+   },
+   {
+    "label": "Loan receivables – current",
+    "values": [
+     500,
+     700,
+     1600,
+     2700,
+     4800
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Loan receivables – current 500 700 1,600 2,700 4,800"
+   },
+   {
+    "label": "Loan receivables – non-current",
+    "values": [
+     200,
+     300,
+     600,
+     1100,
+     1200
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Loan receivables – non-current 200 300 600 1,100 1,200"
+   },
+   {
+    "label": "Inventories",
+    "values": [
+     180,
+     250,
+     320,
+     350,
+     300
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Inventories 180 250 320 350 300"
+   },
+   {
+    "label": "Other current assets (prepaids, VAT)",
+    "values": [
+     10,
+     20,
+     60,
+     50,
+     0
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Other current assets (prepaids, VAT) 10 20 60 50 0"
+   },
+   {
+    "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+    "values": [
+     1040,
+     1500,
+     2800,
+     4250,
+     7150
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Total current assets (incl. non-current loan receivables shown above for variation) 1,040 1,500 2,800 4,250 7,150"
+   },
+   {
+    "label": "Total assets",
+    "values": [
+     1800,
+     2500,
+     4100,
+     6200,
+     8500
+    ],
+    "doc": "FS",
+    "page": 2,
+    "quote": "Total assets 1,800 2,500 4,100 6,200 8,500"
+   },
+   {
+    "label": "Share capital & premium",
+    "values": [
+     650,
+     750,
+     950,
+     1250,
+     1350
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Share capital & premium 650 750 950 1,250 1,350"
+   },
+   {
+    "label": "Retained earnings",
+    "values": [
+     150,
+     450,
+     1050,
+     2250,
+     3650
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Retained earnings 150 450 1,050 2,250 3,650"
+   },
+   {
+    "label": "Total equity",
+    "values": [
+     800,
+     1200,
+     2000,
+     3500,
+     5000
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Total equity 800 1,200 2,000 3,500 5,000"
+   },
+   {
+    "label": "Borrowings – long-term",
+    "values": [
+     250,
+     400,
+     700,
+     1300,
+     1900
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Borrowings – long-term 250 400 700 1,300 1,900"
+   },
+   {
+    "label": "Lease liabilities – long-term",
+    "values": [
+     50,
+     70,
+     80,
+     60,
+     50
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Lease liabilities – long-term 50 70 80 60 50"
+   },
+   {
+    "label": "Deferred income & other non-current",
+    "values": [
+     null,
+     null,
+     null,
+     30,
+     null
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Deferred income & other non-current — — — 30 —"
+   },
+   {
+    "label": "Total non-current liabilities",
+    "values": [
+     300,
+     470,
+     780,
+     1390,
+     1950
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Total non-current liabilities 300 470 780 1,390 1,950"
+   },
+   {
+    "label": "Borrowings – short-term",
+    "values": [
+     150,
+     300,
+     500,
+     700,
+     1100
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Borrowings – short-term 150 300 500 700 1,100"
+   },
+   {
+    "label": "Trade payables & accruals",
+    "values": [
+     370,
+     420,
+     600,
+     450,
+     350
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Trade payables & accruals 370 420 600 450 350"
+   },
+   {
+    "label": "Current tax liabilities",
+    "values": [
+     80,
+     80,
+     120,
+     120,
+     100
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Current tax liabilities 80 80 120 120 100"
+   },
+   {
+    "label": "Lease liabilities – short-term",
+    "values": [
+     null,
+     30,
+     60,
+     40,
+     null
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Lease liabilities – short-term — 30 60 40 —"
+   },
+   {
+    "label": "Other current liabilities (deferred rev., VAT)",
+    "values": [
+     100,
+     null,
+     40,
+     null,
+     null
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Other current liabilities (deferred rev., VAT) 100 — 40 — —"
+   },
+   {
+    "label": "Total current liabilities",
+    "values": [
+     700,
+     830,
+     1320,
+     1310,
+     1650
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Total current liabilities 700 830 1,320 1,310 1,650"
+   },
+   {
+    "label": "Total liabilities",
+    "values": [
+     1000,
+     1300,
+     2100,
+     2700,
+     3600
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Total liabilities 1,000 1,300 2,100 2,700 3,600"
+   },
+   {
+    "label": "Total equity & liabilities",
+    "values": [
+     1800,
+     2500,
+     4100,
+     6200,
+     8600
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Total equity & liabilities 1,800 2,500 4,100 6,200 8,600"
+   }
+  ],
+  "cash_flow": [
+   {
+    "label": "Profit before tax",
+    "values": [
+     280,
+     450,
+     800,
+     1400,
+     2150
+    ],
+    "doc": "FS",
+    "page": 3,
+    "quote": "Profit before tax 280 450 800 1,400 2,150"
+   },
+   {
+    "label": "Depreciation & amortization",
+    "values": [
+     120,
+     200,
+     300,
+     400,
+     500
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Depreciation & amortization 120 200 300 400 500"
+   },
+   {
+    "label": "Net finance costs (paid)",
+    "values": [
+     -90,
+     -140,
+     -240,
+     -300,
+     -350
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net finance costs (paid) (90) (140) (240) (300) (350)"
+   },
+   {
+    "label": "ECL impairment (non-cash)",
+    "values": [
+     132,
+     177,
+     450,
+     450,
+     650
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "ECL impairment (non-cash) 132 177 450 450 650"
+   },
+   {
+    "label": "(Increase)/decrease in trade receivables",
+    "values": [
+     -150,
+     -30,
+     -40,
+     -30,
+     0
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "(Increase)/decrease in trade receivables (150) (30) (40) (30) (0)"
+   },
+   {
+    "label": "(Increase)/decrease in inventories",
+    "values": [
+     -180,
+     -70,
+     -70,
+     -30,
+     -50
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "(Increase)/decrease in inventories (180) (70) (70) (30) (50)"
+   },
+   {
+    "label": "(Increase)/decrease in loan receivables (net)",
+    "values": [
+     -700,
+     -300,
+     -1200,
+     -1600,
+     -2200
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "(Increase)/decrease in loan receivables (net) (700) (300) (1,200) (1,600) (2,200)"
+   },
+   {
+    "label": "Increase/(decrease) in payables & other",
+    "values": [
+     300,
+     50,
+     210,
+     140,
+     250
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Increase/(decrease) in payables & other 300 50 210 140 250"
+   },
+   {
+    "label": "Income taxes paid",
+    "values": [
+     -160,
+     -150,
+     -200,
+     -250,
+     -150
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Income taxes paid (160) (150) (200) (250) (150)"
+   },
+   {
+    "label": "Net cash (used in)/from operating activities",
+    "values": [
+     -48,
+     -263,
+     null,
+     null,
+     null
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net cash (used in)/from operating activities (48) (263) (−) (−) (−)"
+   },
+   {
+    "label": "Purchase of PPE",
+    "values": [
+     -150,
+     -200,
+     -340,
+     -250,
+     -180
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Purchase of PPE (150) (200) (340) (250) (180)"
+   },
+   {
+    "label": "Purchase of intangibles",
+    "values": [
+     null,
+     -20,
+     -60,
+     -40,
+     -60
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Purchase of intangibles — (20) (60) (40) (60)"
+   },
+   {
+    "label": "Net cash used in investing activities",
+    "values": [
+     -150,
+     -220,
+     -400,
+     -290,
+     -240
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net cash used in investing activities (150) (220) (400) (290) (240)"
+   },
+   {
+    "label": "Net proceeds from borrowings",
+    "values": [
+     300,
+     300,
+     500,
+     800,
+     1000
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net proceeds from borrowings 300 300 500 800 1,000"
+   },
+   {
+    "label": "Proceeds from share issues",
+    "values": [
+     null,
+     100,
+     200,
+     300,
+     100
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Proceeds from share issues — 100 200 300 100"
+   },
+   {
+    "label": "Lease payments (principal)",
+    "values": [
+     null,
+     null,
+     null,
+     -10,
+     null
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Lease payments (principal) (—) (—) (—) (10) (—)"
+   },
+   {
+    "label": "Dividends paid",
+    "values": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Dividends paid — — — — —"
+   },
+   {
+    "label": "Net cash from financing activities",
+    "values": [
+     300,
+     400,
+     700,
+     1090,
+     1100
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net cash from financing activities 300 400 700 1,090 1,100"
+   },
+   {
+    "label": "Net increase/(decrease) in cash",
+    "values": [
+     102,
+     null,
+     300,
+     600,
+     860
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Net increase/(decrease) in cash 102 (−) 300 600 860"
+   },
+   {
+    "label": "Cash at beginning of year",
+    "values": [
+     null,
+     200,
+     350,
+     600,
+     1100
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Cash at beginning of year — 200 350 600 1,100"
+   },
+   {
+    "label": "Cash at end of year",
+    "values": [
+     200,
+     350,
+     600,
+     1100,
+     1800
+    ],
+    "doc": "FS",
+    "page": 4,
+    "quote": "Cash at end of year 200 350 600 1,100 1,800"
+   }
+  ],
+  "revenue_mix": [
+   {
+    "stream": {
+     "value": "Interest and fees on the short-term agricultural loan book",
+     "doc": "FS",
+     "page": 5,
+     "quote": "Interest and fees on the short-term agricultural loan book (65–72% of total revenue).",
+     "found": true
+    },
+    "share_low_pct": {
+     "value": 65,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Interest and fees on the short-term agricultural loan book (65–72% of total revenue).",
+     "found": true
+    },
+    "share_high_pct": {
+     "value": 72,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Interest and fees on the short-term agricultural loan book (65–72% of total revenue).",
+     "found": true
+    }
+   },
+   {
+    "stream": {
+     "value": "Marketplace commissions from produce aggregation",
+     "doc": "FS",
+     "page": 5,
+     "quote": "Marketplace commissions from produce aggregation (10–13%).",
+     "found": true
+    },
+    "share_low_pct": {
+     "value": 10,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Marketplace commissions from produce aggregation (10–13%).",
+     "found": true
+    },
+    "share_high_pct": {
+     "value": 13,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Marketplace commissions from produce aggregation (10–13%).",
+     "found": true
+    }
+   },
+   {
+    "stream": {
+     "value": "Advisory & platform services",
+     "doc": "FS",
+     "page": 5,
+     "quote": "Advisory & platform services (18–22%).",
+     "found": true
+    },
+    "share_low_pct": {
+     "value": 18,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Advisory & platform services (18–22%).",
+     "found": true
+    },
+    "share_high_pct": {
+     "value": 22,
+     "doc": "FS",
+     "page": 5,
+     "quote": "Advisory & platform services (18–22%).",
+     "found": true
+    }
+   }
+  ]
+ }
+}

@@ -94,7 +94,7 @@ export interface Health {
   gemini?: { selected: string; probes: string[] };
 }
 
-export interface Me { auth: boolean; user: string | null; demo_mode: boolean }
+export interface Me { auth: boolean; user: string | null; demo_mode: boolean; n8n_url?: string }
 
 export class ApiError extends Error {
   constructor(message: string, public status: number) { super(message); }
@@ -142,5 +142,7 @@ export function startScreening(memo: File, financials: File, onProgress: (fracti
 
 export const downloadUrl = (id: string) => `/runs/${encodeURIComponent(id)}/file`;
 export const exceptionsUrl = (id: string) => `/runs/${encodeURIComponent(id)}/exceptions`;
-export const N8N_URL = "http://localhost:5678";
+/** Where the n8n editor is reachable; the engine reports it in /api/me (N8N_PUBLIC_URL). */
+export let N8N_URL = "http://localhost:5678";
+export function setN8nUrl(url?: string) { if (url) N8N_URL = url; }
 export const WORKFLOW_ID = "ahlTmsScreening1";

@@ -1,0 +1,52 @@
+{
+ "B2": {
+  "value": "No - screened from memo and financials only; management call pending"
+ },
+ "B3": {
+  "value": "AgriWave Ltd is a technology-enabled agricultural finance company providing short-term input loans and market access solutions to smallholder farmers and agri-SMEs in West Africa. Founded in 2017 in Lagos, the company serves over 350,000 farmers across Nigeria and Ghana, supported by an agent network of 1,200 field officers."
+ },
+ "B4": {
+  "value": "Low",
+  "comment": "Provisional. The only public AHL agri investee in Nigeria is Suminter Nigeria (Agriculture (organic produce sourcing and export); Africa Private Equity News; Dealroom). Possible overlap in smallholder sourcing, not in input credit. Confirm against AHL's portfolio list."
+ },
+ "B5": {
+  "value": "AgriWave Ltd"
+ },
+ "B6": {
+  "value": "agricultural finance",
+  "comment": ""
+ },
+ "B7": {
+  "value": "Yes - senior secured facility funding a short-term agri loan book fits AHL's working-capital debt (AHL Africa Credit Fund first-close announcements (AVCA member news; ImpactAlpha)). The $0m equity is outside AHL's products."
+ },
+ "B8": {
+  "value": 6,
+  "comment": "Senior secured debt from use of proceeds (Memo p.3). Other statements: \"$10 million in senior debt\" (Memo p.1); \"$10 million in equity and senior secured debt\" (Memo p.3)."
+ },
+ "B9": {
+  "value": "Yes",
+  "comment": "Outcome metrics tracked annually: yield and income uplift, women and youth reached, produce marketed (Memo p.3). Self-reported; method not described."
+ },
+ "B10": {
+  "value": "Yes, Adaptation",
+  "comment": "30% of loans finance climate-resilient inputs such as drought-resistant seed and solar irrigation (Memo p.3). Mitigation is not claimed; emissions impact of solar irrigation not stated."
+ },
+ "B11": {
+  "value": "Yes",
+  "comment": "2X Criterion 5 (Products & Services): 60% of clients are women (Memo p.3); FIs that on-lend to individual women who are the majority of customers can align (2X Reference Guide, Feb 2024, p.67). Leadership criterion not assessable from documents. Alignment also needs Basic 2X ESG and Governance & Accountability (p.12)."
+ },
+ "B12": {
+  "value": "Nigeria",
+  "comment": "Largest market (Memo p.2). Other markets: Ghana Tier 1, Côte d’Ivoire Tier 1 per AHL's Country Gating Screen; the memo calls Ghana Tier 2 (Memo p.4)."
+ },
+ "B13": {
+  "value": "Maybe",
+  "comment": "Founded in Lagos in 2017 (Memo p.1); memo states the management team is 'fully in-market' (Memo p.4). Founders' nationality and residency are not stated. Confirm on the management call."
+ },
+ "B15": {
+  "value": "Yes"
+ },
+ "C15": {
+  "value": "Security offered: pledge over loan receivables and produce inventory (Memo p.3); collateral said to be realisable within 9 months (Memo p.4). Existing borrowings $2.0m at Dec 2024 from local banks; their security and ranking are not disclosed, so an inter-creditor agreement is needed. Pro forma asset coverage at Dec 2024 with $0m drawn and held in cash: (loan book 3,800 + cash 1,100 + 0) / (debt 2,000 + 0) = 2.45x."
+ }
+}

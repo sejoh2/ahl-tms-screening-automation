@@ -1,0 +1,110 @@
+{
+ "23": {
+  "score": null,
+  "type": "Judgement",
+  "comment": "Blank (no information in the documents). Level not stated: The extraction provides no details on how the deal was sourced. No source cited. Would change: Information on the referral source of the deal.",
+  "unverified_quotes": 0
+ },
+ "24": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: The company is led by a mature professional management team with over three years of tenure, complemented by senior leadership with defined roles. Source: Memo p.2. Would change: Departures within the senior team or lack of defined responsibilities.",
+  "unverified_quotes": 0
+ },
+ "25": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: The management team is fully in-market. Source: Memo p.4. Would change: If any member of the c-suite relocated outside of the market.",
+  "unverified_quotes": 0
+ },
+ "26": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: SLT together 3+ years (> 2 years -> 3). Per memo, unverified (Memo p.2). Would change if any SLT member joined in the last 2 years."
+ },
+ "27": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, reputation is strong with no adverse findings in reviews. Source: Memo p.2. Would change: Negative findings in background or web searches on management or the company.",
+  "unverified_quotes": 0
+ },
+ "28": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: The board includes two independent directors and an investor representative, maintaining a formal charter and documented responsibilities. Source: Memo p.2. Would change: Removal of independent directors or dissolution of the board charter.",
+  "unverified_quotes": 0
+ },
+ "29": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: level 3 needs a large PE fund with significant dry powder; no investor's fund size or dry powder is stated. Model draft: Level 3: The business is supported by GreenFields Capital holding a 25 percent stake as a Series B investor. Source: Memo p.3. Would change: Loss of institutional investor backing or funds reaching end of life.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "32": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: level 3 needs multi-year repeat use or long-term contracts; retention is claimed but not quantified. Model draft: Level 3: Customers repeat purchase through seasonal loans averaging nine months with repayment tied to harvest. Source: Memo p.1. Would change: Shift to one-off purchases with no recurring revenue or customer retention.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "33": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: L3Y average USD revenue growth 37.7% (> 30% -> 3). FS p.1: 2022 29.2%, 2023 40.3%, 2024 43.7%. Accounts are in USD, so growth is in USD terms."
+ },
+ "34": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: audited 2024 PBT $1.4m (between $0.5m and $3m -> 2). FS p.1. Reaches 3 above $3m; the 2025 budget shows $2.15m."
+ },
+ "35": {
+  "score": null,
+  "type": "Rule",
+  "comment": "Blank (no reliable information). Lending is the primary revenue stream, so AHL's NIM test applies, but the implied 2024 loan yield is 271% (check PB-01), so NIM can't be computed reliably. For reference, gross margin 44% (FS p.1-2) would score 3 on the non-financial test. Needs revenue by stream and loan pricing."
+ },
+ "36": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: 2024 PAT / (equity + borrowings) = 21.8% (17.5-30% -> 2). FS p.1-3. The memo's '$320,000 per $1m' (32%) does not tie to the audited figures (check CL-04)."
+ },
+ "37": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: level 3 needs management to track customer satisfaction; no such tracking is stated. Model draft: Level 3: Management clearly describes the customer value proposition with significant yield and income uplifts reported by clients. Source: Memo p.3. Would change: Lack of clear customer value metrics or absence of positive feedback from clients.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "38": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: barriers (exclusive contracts, proprietary scoring) are memo claims, not verified (rubric: unverified -> max 2). Model draft: Level 3: The company relies on exclusive processor contracts and proprietary credit scoring, creating a defensible competitive moat. Source: Memo p.4. Would change: Loss of exclusive contracts or absence of barriers to entry.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "41": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: level 3 needs a fast-growing market; no market growth rate is stated. Model draft: Level 3: Operating in a large addressable market with expansion plans into Côte d'Ivoire. Source: Memo p.4. Would change: Stagnant addressable markets or cancellation of expansion plans.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "42": {
+  "score": 1,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 1: level 3 needs a credible plan to absorb $20m of debt over 3 years; the documents show a $0m debt request. Model draft: Level 3: The company is seeking $10 million in total funding, including $6 million in senior secured debt for loan book expansion. Source: Memo p.3. Would change: Reduction of capital requirements below $5 million.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "43": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: profitable (2024 PAT $1.2m) and debt to equity 0.57x, inside the ~3x level in AHL's key question. Retained earnings grew each audited year (FS p.3). Pro forma with the $6m facility: (2.0 + 6.0) / 3.5 = 2.3x."
+ },
+ "44": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: The business provides essential agricultural financing and operates across multiple countries. Source: Memo p.1. Would change: Restriction of operations to a single country or non-essential product lines.",
+  "unverified_quotes": 0
+ }
+}

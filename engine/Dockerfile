@@ -16,6 +16,8 @@ COPY --from=web /web/dist engine/app_dist
 COPY config config
 COPY template template
 COPY .claude/skills .claude/skills
+# AgriWave results copied into an empty output folder when SEED_RUNS=1 (hosts without a persistent disk)
+COPY seed seed
 ENV TMS_ROOT=/app PYTHONUNBUFFERED=1
 EXPOSE 8000
 HEALTHCHECK --interval=15s --timeout=5s --retries=5 CMD python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"

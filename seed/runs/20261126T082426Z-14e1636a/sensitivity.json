@@ -1,0 +1,29 @@
+{
+ "as_populated": {
+  "sections": {
+   "team": 0.9444,
+   "business": 0.7222,
+   "scale": 0.8333
+  },
+  "score": 0.8167,
+  "band": "Actively cultivate relationship"
+ },
+ "judgement_down_one": {
+  "sections": {
+   "team": 0.6667,
+   "business": 0.5556,
+   "scale": 0.5833
+  },
+  "score": 0.5986,
+  "band": "Monitor passively"
+ },
+ "rule_rows_only": {
+  "sections": {
+   "team": 1.0,
+   "business": 0.7778,
+   "scale": 1.0
+  },
+  "score": 0.8889,
+  "band": "Actively cultivate relationship"
+ }
+}

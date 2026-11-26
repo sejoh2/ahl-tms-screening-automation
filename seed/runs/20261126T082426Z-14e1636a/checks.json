@@ -1,0 +1,1925 @@
+{
+ "results": [
+  {
+   "id": "PL-01",
+   "year": "2021",
+   "expected": 1632,
+   "actual": 1632,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-02",
+   "year": "2021",
+   "expected": 34.0,
+   "actual": 34,
+   "diff": 0.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "PL-03",
+   "year": "2021",
+   "expected": 500,
+   "actual": 500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-04",
+   "year": "2021",
+   "expected": 380,
+   "actual": 380,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-05",
+   "year": "2021",
+   "expected": 280,
+   "actual": 280,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-06",
+   "year": "2021",
+   "expected": 120,
+   "actual": 120,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-01",
+   "year": "2022",
+   "expected": 2232,
+   "actual": 2232,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-02",
+   "year": "2022",
+   "expected": 36.0,
+   "actual": 36,
+   "diff": 0.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "PL-03",
+   "year": "2022",
+   "expected": 800,
+   "actual": 800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-04",
+   "year": "2022",
+   "expected": 600,
+   "actual": 600,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-05",
+   "year": "2022",
+   "expected": 450,
+   "actual": 450,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-06",
+   "year": "2022",
+   "expected": 300,
+   "actual": 300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-01",
+   "year": "2023",
+   "expected": 3567,
+   "actual": 3567,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-02",
+   "year": "2023",
+   "expected": 41.0,
+   "actual": 41,
+   "diff": 0.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "PL-03",
+   "year": "2023",
+   "expected": 1410,
+   "actual": 1350,
+   "diff": -60,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2023 EBITDA: line items sum to 1,410 vs 1,350 reported (-60). The gap equals other operating income (60), so it appears to be left out of reported EBITDA. Template EBITDA is reconciled to the reported figure (row 14). Confirm with the CFO which figure the auditor signed.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-04",
+   "year": "2023",
+   "expected": 1050,
+   "actual": 1050,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-05",
+   "year": "2023",
+   "expected": 800,
+   "actual": 800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-06",
+   "year": "2023",
+   "expected": 600,
+   "actual": 600,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-01",
+   "year": "2024",
+   "expected": 5500,
+   "actual": 5500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-02",
+   "year": "2024",
+   "expected": 44.0,
+   "actual": 44,
+   "diff": 0.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "PL-03",
+   "year": "2024",
+   "expected": 2180,
+   "actual": 2100,
+   "diff": -80,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2024 EBITDA: line items sum to 2,180 vs 2,100 reported (-80). The gap equals other operating income (80), so it appears to be left out of reported EBITDA. Template EBITDA is reconciled to the reported figure (row 14). Confirm with the CFO which figure the auditor signed.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-04",
+   "year": "2024",
+   "expected": 1700,
+   "actual": 1700,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-05",
+   "year": "2024",
+   "expected": 1400,
+   "actual": 1400,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-06",
+   "year": "2024",
+   "expected": 1200,
+   "actual": 1200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-01",
+   "year": "2025F",
+   "expected": 7650,
+   "actual": 7650,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-02",
+   "year": "2025F",
+   "expected": 45.0,
+   "actual": 45,
+   "diff": 0.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "PL-03",
+   "year": "2025F",
+   "expected": 3140,
+   "actual": 3000,
+   "diff": -140,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2025F EBITDA: line items sum to 3,140 vs 3,000 reported (-140). Template EBITDA is reconciled to the reported figure (row 14). Confirm with the CFO which figure the auditor signed.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-04",
+   "year": "2025F",
+   "expected": 2500,
+   "actual": 2500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-05",
+   "year": "2025F",
+   "expected": 2150,
+   "actual": 2150,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PL-06",
+   "year": "2025F",
+   "expected": 2000,
+   "actual": 2000,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "BS-01",
+   "year": "2021",
+   "expected": 560,
+   "actual": 560,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-02",
+   "year": "2021",
+   "expected": 1240,
+   "actual": 1040,
+   "diff": -200,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-03",
+   "year": "2021",
+   "expected": 1800,
+   "actual": 1800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-04",
+   "year": "2021",
+   "expected": 800,
+   "actual": 800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-05",
+   "year": "2021",
+   "expected": 300,
+   "actual": 300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-06",
+   "year": "2021",
+   "expected": 700,
+   "actual": 700,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-07",
+   "year": "2021",
+   "expected": 1000,
+   "actual": 1000,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-08",
+   "year": "2021",
+   "expected": 1800,
+   "actual": 1800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-01",
+   "year": "2022",
+   "expected": 700,
+   "actual": 700,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-02",
+   "year": "2022",
+   "expected": 1800,
+   "actual": 1500,
+   "diff": -300,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-03",
+   "year": "2022",
+   "expected": 2500,
+   "actual": 2500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-04",
+   "year": "2022",
+   "expected": 1200,
+   "actual": 1200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-05",
+   "year": "2022",
+   "expected": 470,
+   "actual": 470,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-06",
+   "year": "2022",
+   "expected": 830,
+   "actual": 830,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-07",
+   "year": "2022",
+   "expected": 1300,
+   "actual": 1300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-08",
+   "year": "2022",
+   "expected": 2500,
+   "actual": 2500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-09",
+   "year": "2022",
+   "expected": 450,
+   "actual": 450,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "BS-10",
+   "year": "2022",
+   "expected": 100,
+   "actual": 100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "BS-11",
+   "year": "2022",
+   "expected": 450,
+   "actual": 420,
+   "diff": -30,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-01",
+   "year": "2023",
+   "expected": 700,
+   "actual": 700,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-02",
+   "year": "2023",
+   "expected": 3400,
+   "actual": 2800,
+   "diff": -600,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-03",
+   "year": "2023",
+   "expected": 4100,
+   "actual": 4100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-04",
+   "year": "2023",
+   "expected": 2000,
+   "actual": 2000,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-05",
+   "year": "2023",
+   "expected": 780,
+   "actual": 780,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-06",
+   "year": "2023",
+   "expected": 1320,
+   "actual": 1320,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-07",
+   "year": "2023",
+   "expected": 2100,
+   "actual": 2100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-08",
+   "year": "2023",
+   "expected": 4100,
+   "actual": 4100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-09",
+   "year": "2023",
+   "expected": 1050,
+   "actual": 1050,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "BS-10",
+   "year": "2023",
+   "expected": 200,
+   "actual": 200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "BS-11",
+   "year": "2023",
+   "expected": 540,
+   "actual": 420,
+   "diff": -120,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-01",
+   "year": "2024",
+   "expected": 650,
+   "actual": 650,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-02",
+   "year": "2024",
+   "expected": 5550,
+   "actual": 4250,
+   "diff": -1300,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2024 'Total current assets' 4,250 matches neither the sum of the lines shown under it (5,550, which include non-current loan receivables) nor the sum excluding them (4,450). Total assets ties to the line items, so the subtotal is the error.",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-03",
+   "year": "2024",
+   "expected": 6200,
+   "actual": 6200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-04",
+   "year": "2024",
+   "expected": 3500,
+   "actual": 3500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-05",
+   "year": "2024",
+   "expected": 1390,
+   "actual": 1390,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-06",
+   "year": "2024",
+   "expected": 1310,
+   "actual": 1310,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-07",
+   "year": "2024",
+   "expected": 2700,
+   "actual": 2700,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-08",
+   "year": "2024",
+   "expected": 6200,
+   "actual": 6200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-09",
+   "year": "2024",
+   "expected": 2250,
+   "actual": 2250,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "BS-10",
+   "year": "2024",
+   "expected": 300,
+   "actual": 300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "BS-11",
+   "year": "2024",
+   "expected": 370,
+   "actual": 500,
+   "diff": 130,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "2024 PPE roll-forward: opening 420 + capex 250 - depreciation 300 = 370 vs 500 closing. Depreciation includes right-of-use assets, so a ±25% band is used. Ask for the fixed-asset register.",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-01",
+   "year": "2025F",
+   "expected": 150,
+   "actual": 150,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-02",
+   "year": "2025F",
+   "expected": 8350,
+   "actual": 7150,
+   "diff": -1200,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-03",
+   "year": "2025F",
+   "expected": 8500,
+   "actual": 8500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "BS-04",
+   "year": "2025F",
+   "expected": 5000,
+   "actual": 5000,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-05",
+   "year": "2025F",
+   "expected": 1950,
+   "actual": 1950,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-06",
+   "year": "2025F",
+   "expected": 1550,
+   "actual": 1650,
+   "diff": 100,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2025F current liabilities: lines sum to 1,550 vs 1,650 subtotal (100). Total liabilities and the balance sheet total carry the subtotal, not the lines.",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-07",
+   "year": "2025F",
+   "expected": 3600,
+   "actual": 3600,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-08",
+   "year": "2025F",
+   "expected": 8500,
+   "actual": 8600,
+   "diff": 100,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2025F printed totals do not balance: total assets 8,500 vs equity + liabilities 8,600 (100). The line items do balance (8,500 = 8,500), so the error is in a printed subtotal (see BS-06). The template sums line items and balances.",
+   "sources": [
+    "FS p.2",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "BS-09",
+   "year": "2025F",
+   "expected": 4250,
+   "actual": 3650,
+   "diff": -600,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2025F retained earnings: opening 2,250 + PAT 2,000 - dividends 0 = 4,250 vs 3,650 closing (-600). No dividends or other reserve movements are disclosed.",
+   "sources": [
+    "FS p.3",
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "BS-10",
+   "year": "2025F",
+   "expected": 100,
+   "actual": 100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "BS-11",
+   "year": "2025F",
+   "expected": 300,
+   "actual": 80,
+   "diff": -220,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "2025F PPE roll-forward: opening 500 + capex 180 - depreciation 380 = 300 vs 80 closing. Depreciation includes right-of-use assets, so a ±25% band is used. Ask for the fixed-asset register.",
+   "sources": [
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-01",
+   "year": "2021",
+   "expected": -448,
+   "actual": -48,
+   "diff": 400,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2021 operating cash flow printed -48 vs -448 from its lines.",
+   "sources": [
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-02",
+   "year": "2021",
+   "expected": 200,
+   "actual": -298,
+   "diff": -498,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2021 cash flow does not reconcile: operating -448 + investing -150 + financing 300 = -298, but balance-sheet cash moved 200 (printed net movement 102). Request the audited cash-flow statement.",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-03",
+   "year": "2021",
+   "expected": 200,
+   "actual": 200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-01",
+   "year": "2022",
+   "expected": 187,
+   "actual": -263,
+   "diff": -450,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2022 operating cash flow printed -263 vs 187 from its lines.",
+   "sources": [
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-02",
+   "year": "2022",
+   "expected": 150,
+   "actual": 367,
+   "diff": 217,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2022 cash flow does not reconcile: operating 187 + investing -220 + financing 400 = 367, but balance-sheet cash moved 150 (printed net movement n/a). Request the audited cash-flow statement.",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-03",
+   "year": "2022",
+   "expected": 350,
+   "actual": 350,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-04",
+   "year": "2022",
+   "expected": 300,
+   "actual": 300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-05",
+   "year": "2022",
+   "expected": -300,
+   "actual": -300,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-06",
+   "year": "2022",
+   "expected": -150,
+   "actual": -150,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-01",
+   "year": "2023",
+   "expected": 10,
+   "actual": null,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Medium",
+   "message": "2023 operating cash flow is not reported (printed as a dash). Rebuilt from its lines: 10.",
+   "sources": [
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-02",
+   "year": "2023",
+   "expected": 250,
+   "actual": 310,
+   "diff": 60,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2023 cash flow does not reconcile: operating 10 + investing -400 + financing 700 = 310, but balance-sheet cash moved 250 (printed net movement 300). Request the audited cash-flow statement.",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-03",
+   "year": "2023",
+   "expected": 600,
+   "actual": 600,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-04",
+   "year": "2023",
+   "expected": 500,
+   "actual": 500,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-05",
+   "year": "2023",
+   "expected": -1200,
+   "actual": -1200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-06",
+   "year": "2023",
+   "expected": -240,
+   "actual": -200,
+   "diff": 40,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "2023 tax paid 200 vs 240 implied by the tax charge and the movement in the tax liability.",
+   "sources": [
+    "FS p.1",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-01",
+   "year": "2024",
+   "expected": 180,
+   "actual": null,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Medium",
+   "message": "2024 operating cash flow is not reported (printed as a dash). Rebuilt from its lines: 180.",
+   "sources": [
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-02",
+   "year": "2024",
+   "expected": 500,
+   "actual": 980,
+   "diff": 480,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2024 cash flow does not reconcile: operating 180 + investing -290 + financing 1,090 = 980, but balance-sheet cash moved 500 (printed net movement 600). Request the audited cash-flow statement.",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-03",
+   "year": "2024",
+   "expected": 1100,
+   "actual": 1100,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-04",
+   "year": "2024",
+   "expected": 800,
+   "actual": 800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-05",
+   "year": "2024",
+   "expected": -1600,
+   "actual": -1600,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-06",
+   "year": "2024",
+   "expected": -200,
+   "actual": -250,
+   "diff": -50,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "2024 tax paid 250 vs 200 implied by the tax charge and the movement in the tax liability.",
+   "sources": [
+    "FS p.1",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-01",
+   "year": "2025F",
+   "expected": 800,
+   "actual": null,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Medium",
+   "message": "2025F operating cash flow is not reported (printed as a dash). Rebuilt from its lines: 800.",
+   "sources": [
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-02",
+   "year": "2025F",
+   "expected": 700,
+   "actual": 1660,
+   "diff": 960,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2025F cash flow does not reconcile: operating 800 + investing -240 + financing 1,100 = 1,660, but balance-sheet cash moved 700 (printed net movement 860). Request the audited cash-flow statement.",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-03",
+   "year": "2025F",
+   "expected": 1800,
+   "actual": 1800,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.4",
+    "FS p.2"
+   ]
+  },
+  {
+   "id": "CF-04",
+   "year": "2025F",
+   "expected": 1000,
+   "actual": 1000,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-05",
+   "year": "2025F",
+   "expected": -2200,
+   "actual": -2200,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.2",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CF-06",
+   "year": "2025F",
+   "expected": -130,
+   "actual": -150,
+   "diff": -20,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "2025F tax paid 150 vs 130 implied by the tax charge and the movement in the tax liability.",
+   "sources": [
+    "FS p.1",
+    "FS p.4"
+   ]
+  },
+  {
+   "id": "CL-01",
+   "year": "all",
+   "expected": 0,
+   "actual": 0,
+   "diff": 0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "Memo p.2-3"
+   ]
+  },
+  {
+   "id": "CL-02",
+   "year": "memo",
+   "expected": 6000000,
+   "actual": 10000000.0,
+   "diff": 4000000.0,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "Funding amount is stated differently: \"$10 million in senior debt\" (Memo p.1); \"$10 million in equity and senior secured debt\" (Memo p.3). Use of proceeds totals $10m, of which $6m senior secured debt and $4m equity. AHL lends, so B8 uses the $6m debt request. Confirm the ask and the instrument with management.",
+   "sources": [
+    "Memo p.1",
+    "Memo p.3"
+   ]
+  },
+  {
+   "id": "CL-03",
+   "year": "Nigeria",
+   "expected": null,
+   "actual": null,
+   "diff": null,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "Memo p.4",
+    "Template: Country Gating Screen"
+   ]
+  },
+  {
+   "id": "CL-03",
+   "year": "Ghana",
+   "expected": null,
+   "actual": null,
+   "diff": null,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "Memo says Ghana is Tier 2 for AHL; AHL's Country Gating Screen lists Ghana as Tier 1.",
+   "sources": [
+    "Memo p.4",
+    "Template: Country Gating Screen"
+   ]
+  },
+  {
+   "id": "CL-04",
+   "year": "2024",
+   "expected": 21.8,
+   "actual": 32.0,
+   "diff": 10.2,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "Memo claims $320,000 net margin per $1m of capital (32.0%). Audited 2024: PAT 1,200 / (equity 3,500 + borrowings 2,000) = 21.8%. This moves the Capital Efficiency score from 3 (>30%) to 2 (17.5-30%).",
+   "sources": [
+    "Memo p.3",
+    "FS p.1",
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "CL-05",
+   "year": "2024",
+   "expected": 40.0,
+   "actual": 44.0,
+   "diff": 4.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "Memo p.3"
+   ]
+  },
+  {
+   "id": "CL-06",
+   "year": "2024",
+   "expected": 3.0,
+   "actual": 0.57,
+   "diff": -2.43,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "CL-07",
+   "year": "2022,2023,2024",
+   "expected": null,
+   "actual": null,
+   "diff": null,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "CL-08",
+   "year": "memo",
+   "expected": null,
+   "actual": null,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "The CFO previously worked at KPMG, which audits the accounts. Ask when the CFO left and whether the audit partner or team overlap (auditor independence).",
+   "sources": [
+    "Memo p.3",
+    "Memo p.2"
+   ]
+  },
+  {
+   "id": "PB-01",
+   "year": "2022",
+   "expected": 100.0,
+   "actual": 474,
+   "diff": 374.0,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2022 implied loan yield 474%: interest and fees at the lowest stated share (65% of revenue 6,200 = 4,030) over an average loan book of 850. No loan pricing is disclosed to support this. Either most revenue is input sales (cost of sales includes inputs, FS Note 3) or the book is understated. Ask for revenue by stream and the loan pricing schedule.",
+   "sources": [
+    "FS p.1",
+    "FS p.5"
+   ]
+  },
+  {
+   "id": "PB-03",
+   "year": "2022",
+   "expected": null,
+   "actual": 20.8,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "2022 cost of risk: ECL charge 177 / average loan book 850 = 20.8%. Compare with PAR30/90 and write-offs in DD.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-01",
+   "year": "2023",
+   "expected": 100.0,
+   "actual": 353,
+   "diff": 253.0,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2023 implied loan yield 353%: interest and fees at the lowest stated share (65% of revenue 8,700 = 5,655) over an average loan book of 1,600. No loan pricing is disclosed to support this. Either most revenue is input sales (cost of sales includes inputs, FS Note 3) or the book is understated. Ask for revenue by stream and the loan pricing schedule.",
+   "sources": [
+    "FS p.1",
+    "FS p.5"
+   ]
+  },
+  {
+   "id": "PB-03",
+   "year": "2023",
+   "expected": null,
+   "actual": 28.1,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "2023 cost of risk: ECL charge 450 / average loan book 1,600 = 28.1%. Compare with PAR30/90 and write-offs in DD.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-01",
+   "year": "2024",
+   "expected": 100.0,
+   "actual": 271,
+   "diff": 171.0,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2024 implied loan yield 271%: interest and fees at the lowest stated share (65% of revenue 12,500 = 8,125) over an average loan book of 3,000. No loan pricing is disclosed to support this. Either most revenue is input sales (cost of sales includes inputs, FS Note 3) or the book is understated. Ask for revenue by stream and the loan pricing schedule.",
+   "sources": [
+    "FS p.1",
+    "FS p.5"
+   ]
+  },
+  {
+   "id": "PB-03",
+   "year": "2024",
+   "expected": null,
+   "actual": 15.0,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "2024 cost of risk: ECL charge 450 / average loan book 3,000 = 15.0%. Compare with PAR30/90 and write-offs in DD.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-01",
+   "year": "2025F",
+   "expected": 100.0,
+   "actual": 226,
+   "diff": 126.0,
+   "status": "FAIL",
+   "severity": "High",
+   "message": "2025F implied loan yield 226%: interest and fees at the lowest stated share (65% of revenue 17,000 = 11,050) over an average loan book of 4,900. No loan pricing is disclosed to support this. Either most revenue is input sales (cost of sales includes inputs, FS Note 3) or the book is understated. Ask for revenue by stream and the loan pricing schedule.",
+   "sources": [
+    "FS p.1",
+    "FS p.5"
+   ]
+  },
+  {
+   "id": "PB-03",
+   "year": "2025F",
+   "expected": null,
+   "actual": 13.3,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "2025F cost of risk: ECL charge 650 / average loan book 4,900 = 13.3%. Compare with PAR30/90 and write-offs in DD.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-02",
+   "year": "2021",
+   "expected": 0,
+   "actual": 200,
+   "diff": 200,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2021 non-current loan receivables 200 although loans are 9-month seasonal loans repaid at harvest. Under IAS 1 these would be current unless repayment is expected after 12 months. Ask for the ageing and any rescheduled loans.",
+   "sources": [
+    "FS p.2",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-02",
+   "year": "2022",
+   "expected": 0,
+   "actual": 300,
+   "diff": 300,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2022 non-current loan receivables 300 although loans are 9-month seasonal loans repaid at harvest. Under IAS 1 these would be current unless repayment is expected after 12 months. Ask for the ageing and any rescheduled loans.",
+   "sources": [
+    "FS p.2",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-02",
+   "year": "2023",
+   "expected": 0,
+   "actual": 600,
+   "diff": 600,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2023 non-current loan receivables 600 although loans are 9-month seasonal loans repaid at harvest. Under IAS 1 these would be current unless repayment is expected after 12 months. Ask for the ageing and any rescheduled loans.",
+   "sources": [
+    "FS p.2",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-02",
+   "year": "2024",
+   "expected": 0,
+   "actual": 1100,
+   "diff": 1100,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2024 non-current loan receivables 1,100 although loans are 9-month seasonal loans repaid at harvest. Under IAS 1 these would be current unless repayment is expected after 12 months. Ask for the ageing and any rescheduled loans.",
+   "sources": [
+    "FS p.2",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-02",
+   "year": "2025F",
+   "expected": 0,
+   "actual": 1200,
+   "diff": 1200,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2025F non-current loan receivables 1,200 although loans are 9-month seasonal loans repaid at harvest. Under IAS 1 these would be current unless repayment is expected after 12 months. Ask for the ageing and any rescheduled loans.",
+   "sources": [
+    "FS p.2",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-04",
+   "year": "2021",
+   "expected": 30.0,
+   "actual": 57.1,
+   "diff": 27.1,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2021 effective tax rate 57% vs Nigeria statutory 30% (Nigeria Tax Act 2025; PwC Worldwide Tax Summaries - Nigeria, Taxes on corporate income). Ask for the tax computation and any incentives or losses used.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-04",
+   "year": "2022",
+   "expected": 30.0,
+   "actual": 33.3,
+   "diff": 3.3,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-04",
+   "year": "2023",
+   "expected": 30.0,
+   "actual": 25.0,
+   "diff": -5.0,
+   "status": "PASS",
+   "severity": null,
+   "message": "",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-04",
+   "year": "2024",
+   "expected": 30.0,
+   "actual": 14.3,
+   "diff": -15.7,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2024 effective tax rate 14% vs Nigeria statutory 30% (Nigeria Tax Act 2025; PwC Worldwide Tax Summaries - Nigeria, Taxes on corporate income). Ask for the tax computation and any incentives or losses used.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-04",
+   "year": "2025F",
+   "expected": 30.0,
+   "actual": 7.0,
+   "diff": -23.0,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "2025F effective tax rate 7% vs Nigeria statutory 30% (Nigeria Tax Act 2025; PwC Worldwide Tax Summaries - Nigeria, Taxes on corporate income). Ask for the tax computation and any incentives or losses used.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-05",
+   "year": "2024",
+   "expected": null,
+   "actual": 3.43,
+   "diff": null,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "MarketLink volume 1,200,000 t / 350,000 farmers = 3.4 t per farmer. Verify with MarketLink sales records and processor invoices.",
+   "sources": [
+    "Memo p.3",
+    "Memo p.1"
+   ]
+  },
+  {
+   "id": "PB-06",
+   "year": "memo",
+   "expected": 350000,
+   "actual": 350000,
+   "diff": 0,
+   "status": "FAIL",
+   "severity": "Low",
+   "message": "Women reached (210,000) + youth reached (140,000) = 350,000, exactly the 350,000 farmers served. That implies no woman client is also a youth client. Ask how the counts are defined.",
+   "sources": [
+    "Memo p.3"
+   ]
+  },
+  {
+   "id": "PB-07",
+   "year": "2024",
+   "expected": 1540,
+   "actual": 1200.0,
+   "diff": -340.0,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "Memo translates at 1 USD = 1,200 NGN (Dec 2024); AHL's Currency Data year-end rate is 1,540 (22% apart). USD figures depend on this rate; ask for the NGN accounts and the rate source.",
+   "sources": [
+    "Memo p.2",
+    "Template: Currency Data"
+   ]
+  },
+  {
+   "id": "PB-08",
+   "year": "2025F",
+   "expected": 6000.0,
+   "actual": 1000,
+   "diff": -5000.0,
+   "status": "FAIL",
+   "severity": "Medium",
+   "message": "The 2025F budget adds 1,000 of borrowings, not the 6,000 requested. Ask for a budget that includes the facility, its interest cost and the loan-book growth it funds.",
+   "sources": [
+    "FS p.3"
+   ]
+  },
+  {
+   "id": "PB-09",
+   "year": "2024",
+   "expected": 307,
+   "actual": 750,
+   "diff": 443,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "Technology & platform rose from 307 to 750 in 2024 (+144%). Ask what drove it.",
+   "sources": [
+    "FS p.1"
+   ]
+  },
+  {
+   "id": "PB-09",
+   "year": "2023",
+   "expected": 177,
+   "actual": 450,
+   "diff": 273,
+   "status": "INFO",
+   "severity": "Low",
+   "message": "ECL charge rose from 177 to 450 in 2023 (+154%). Ask what drove it.",
+   "sources": [
+    "FS p.1"
+   ]
+  }
+ ],
+ "summary": {
+  "pass": 94,
+  "fail": 37,
+  "skipped": 0,
+  "info": 11,
+  "fail_by_severity": {
+   "High": 17,
+   "Medium": 14,
+   "Low": 6
+  }
+ },
+ "metrics": {
+  "capital_efficiency_pct": 21.8,
+  "debt_to_equity": 0.57,
+  "cfo_rebuilt": {
+   "2021": -448,
+   "2022": 187,
+   "2023": 10,
+   "2024": 180,
+   "2025F": 800
+  },
+  "latest_audited": "2024"
+ }
+}

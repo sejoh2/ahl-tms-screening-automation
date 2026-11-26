@@ -1,0 +1,187 @@
+{
+ "rows": [
+  {
+   "row": 23,
+   "score": null,
+   "basis": "Level not stated: The extraction provides no details on how the deal was sourced.",
+   "evidence": [],
+   "would_change": "Information on the referral source of the deal."
+  },
+  {
+   "row": 24,
+   "score": 3,
+   "basis": "Level 3: The company is led by a mature professional management team with over three years of tenure, complemented by senior leadership with defined roles.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "The senior leadership team has worked together for over three years"
+    }
+   ],
+   "would_change": "Departures within the senior team or lack of defined responsibilities."
+  },
+  {
+   "row": 25,
+   "score": 3,
+   "basis": "Level 3: The management team is fully in-market.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "The management team is fully in-market, and the business model is designed for multi-country scalability."
+    }
+   ],
+   "would_change": "If any member of the c-suite relocated outside of the market."
+  },
+  {
+   "row": 27,
+   "score": 3,
+   "basis": "Level 3: Per memo, unverified, reputation is strong with no adverse findings in reviews.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "AgriWave’s reputation is strong, with no adverse findings in recent media or stakeholder reviews."
+    }
+   ],
+   "would_change": "Negative findings in background or web searches on management or the company."
+  },
+  {
+   "row": 28,
+   "score": 3,
+   "basis": "Level 3: The board includes two independent directors and an investor representative, maintaining a formal charter and documented responsibilities.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "board comprising two independent directors, an investor representative from GreenFields Capital, and the founders."
+    },
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "the company maintains a formal charter and documented responsibilities for the senior team."
+    }
+   ],
+   "would_change": "Removal of independent directors or dissolution of the board charter."
+  },
+  {
+   "row": 29,
+   "score": 3,
+   "basis": "Level 3: The business is supported by GreenFields Capital holding a 25 percent stake as a Series B investor.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "GreenFields Capital (25%, Series B)"
+    }
+   ],
+   "would_change": "Loss of institutional investor backing or funds reaching end of life."
+  },
+  {
+   "row": 32,
+   "score": 3,
+   "basis": "Level 3: Customers repeat purchase through seasonal loans averaging nine months with repayment tied to harvest.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "Loan tenors average 9 months, reflecting crop production cycles."
+    },
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "This model has enabled high client retention, strong repayment discipline, and steady loan book growth."
+    }
+   ],
+   "would_change": "Shift to one-off purchases with no recurring revenue or customer retention."
+  },
+  {
+   "row": 37,
+   "score": 3,
+   "basis": "Level 3: Management clearly describes the customer value proposition with significant yield and income uplifts reported by clients.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "60% of clients report yield increases above 20%"
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "55% report income growth exceeding 15%"
+    }
+   ],
+   "would_change": "Lack of clear customer value metrics or absence of positive feedback from clients."
+  },
+  {
+   "row": 38,
+   "score": 3,
+   "basis": "Level 3: The company relies on exclusive processor contracts and proprietary credit scoring, creating a defensible competitive moat.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "AgriWave’s recurring revenue, exclusive processor contracts, and proprietary credit scoring create a defensible competitive moat."
+    }
+   ],
+   "would_change": "Loss of exclusive contracts or absence of barriers to entry."
+  },
+  {
+   "row": 41,
+   "score": 3,
+   "basis": "Level 3: Operating in a large addressable market with expansion plans into Côte d'Ivoire.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "Nigeria alone has 38 million smallholders"
+    },
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "Côte d’Ivoire identified as the next market."
+    }
+   ],
+   "would_change": "Stagnant addressable markets or cancellation of expansion plans."
+  },
+  {
+   "row": 42,
+   "score": 3,
+   "basis": "Level 3: The company is seeking $10 million in total funding, including $6 million in senior secured debt for loan book expansion.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "AgriWave is seeking $10 million in equity and senior secured debt, primarily to expand its"
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural"
+    }
+   ],
+   "would_change": "Reduction of capital requirements below $5 million."
+  },
+  {
+   "row": 44,
+   "score": 3,
+   "basis": "Level 3: The business provides essential agricultural financing and operates across multiple countries.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "AgriWave Ltd is a technology-enabled agricultural finance company providing short-term input loans and market access solutions to smallholder farmers and agri-SMEs in West Africa."
+    },
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "the company now serves more than 350,000 farmers across Nigeria and Ghana"
+    }
+   ],
+   "would_change": "Restriction of operations to a single country or non-essential product lines."
+  }
+ ],
+ "business_description": "AgriWave Ltd is a technology-enabled agricultural finance company providing short-term input loans and market access solutions to smallholder farmers and agri-SMEs in West Africa. Founded in 2017 in Lagos, the company serves over 350,000 farmers across Nigeria and Ghana, supported by an agent network of 1,200 field officers.",
+ "sector": "agricultural finance",
+ "customer_value_proposition": "Providing short-term input loans and market access solutions that increase smallholder farmer yields and incomes."
+}

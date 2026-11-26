@@ -1,0 +1,83 @@
+1
+00:00:05,659 --> 00:00:11,909
+AHL TMS screening: reads an investment memo and audited financials, checks them, and fills AHL's TMS template.
+
+2
+00:00:11,909 --> 00:00:17,956
+Every screening is listed with its status, draft score, High findings and how much was verified against the source.
+
+3
+00:00:17,956 --> 00:00:23,471
+To screen a deal, the analyst uploads two PDFs here: the investment memo and the financial statements.
+
+4
+00:00:23,471 --> 00:00:28,503
+That is all they do. No n8n screens, no terminal. The page lists what happens next.
+
+5
+00:00:28,503 --> 00:00:35,035
+The upload starts this n8n workflow. Gemini reads both PDFs in two calls at once: facts and claims, and financial tables.
+
+6
+00:00:35,035 --> 00:00:41,566
+Each Gemini call retries three times; if it still fails, the engine tries the other models. A failed run can be resumed.
+
+7
+00:00:41,566 --> 00:00:48,144
+A Python engine checks every quote and number against the PDF, runs 142 checks, scores the rule-based rows and writes the template.
+
+8
+00:00:48,160 --> 00:01:00,754
+In the web app, each run shows the same workflow live. This one went end to end in about 2 minutes. Hover a step to see what it did.
+
+9
+00:01:00,754 --> 00:01:06,270
+AgriWave Ltd: draft score 81.7%, 'actively cultivate relationship'.
+
+10
+00:01:06,270 --> 00:01:12,895
+94 of 94 quotes and 360 of 360 numbers were found on the page they cite. Judgement scores are drafts for the analyst.
+
+11
+00:01:12,895 --> 00:01:19,426
+Flagged for review: 17 High findings, and the score falls to 59.9% if every judgement call is one point lower.
+
+12
+00:01:19,426 --> 00:01:26,145
+Audited figures beat the memo: capital efficiency is 21.8%, not the 32% claimed, and reported EBITDA leaves out other income.
+
+13
+00:01:26,145 --> 00:01:33,160
+Cash flow: it does not reconcile to cash in any year. The 2025 budget does not balance, and the funding ask differs between p.1 and p.3.
+
+14
+00:01:33,160 --> 00:01:40,691
+Risk matrix: rule-based rows are scored by code from AHL's thresholds. Judgement rows are drafts, capped when evidence is thin.
+
+15
+00:01:40,691 --> 00:01:47,066
+Template fields: every value written to the TMS sheet, with the reason and the source page.
+
+16
+00:01:47,098 --> 00:01:53,582
+Due diligence: questions for the management call, built from the failed checks.
+
+17
+00:01:53,613 --> 00:02:01,129
+Financials as entered in the template: three audited years and the 2025 budget, hatched.
+
+18
+00:02:01,145 --> 00:02:07,176
+Sources: each extracted fact with its page and quote, and whether the quote was found.
+
+19
+00:02:07,176 --> 00:02:13,989
+Run record: each step's timing, which Gemini model answered, the document hashes and the template check.
+
+20
+00:02:13,989 --> 00:02:19,583
+System: whether the engine, n8n and Gemini are reachable, and which models are configured.
+
+21
+00:02:19,583 --> 00:02:26,114
+Output: AHL's own template, filled without breaking it, plus an Exceptions & Sources sheet. The analyst reviews and confirms.

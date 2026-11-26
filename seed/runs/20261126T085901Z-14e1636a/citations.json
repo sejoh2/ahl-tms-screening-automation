@@ -1,0 +1,3634 @@
+{
+ "facts": [
+  {
+   "key": "company.name",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.legal_form",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.founded_year",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.hq_city",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.description",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.sector",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.countries_operating",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.countries_operating",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.countries_planned",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.farmers_served",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "company.field_officers",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.amount_claims",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.amount_claims",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.debt_amount",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.equity_amount",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.item",
+   "item": 3,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.amount",
+   "item": 3,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.use_of_proceeds.instrument",
+   "item": 3,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.security_offered",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "funding.collateral_liquidation_months",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.name",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.role",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.name",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.role",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.name",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.role",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.years_experience",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.people.prior_employers",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.team_tenure_years",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "team.in_market_statement",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.board_composition",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.independent_directors",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.investor_representatives",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.board_meeting_frequency",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.charter_documented",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "governance.reputation_statement",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.holder",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.pct",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.shareholders.type",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.other_lenders_statement",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.overdue_debt_statement",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "capital.deal_source",
+   "item": null,
+   "status": "NO_QUOTE",
+   "score": 0
+  },
+  {
+   "key": "capital.auditor",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.revenue_streams",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.loan_tenor_months",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.repayment_mechanism",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.retention_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.processor_partners_count",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "model.moat_claims",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.women_clients_pct",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.youth_clients_pct",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.women_reached",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.youth_reached",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.climate_loans_pct",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.climate_examples",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.climate_examples",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.yield_uplift_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.income_uplift_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.sdgs",
+   "item": 2,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.produce_marketed_tonnes",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "impact.gender_2x_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "market.addressable_market_claims",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "market.addressable_market_claims",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "market.growth_plans",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "market.pilots",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.country_tier.country",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.country_tier.tier",
+   "item": 0,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.country_tier.country",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.country_tier.tier",
+   "item": 1,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.capital_efficiency_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.gross_margin_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.leverage_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.fx_rate_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  },
+  {
+   "key": "memo_claims.net_income_claim",
+   "item": null,
+   "status": "PASS",
+   "score": 100
+  }
+ ],
+ "numbers": [
+  {
+   "table": "income_statement",
+   "label": "Revenue",
+   "col": 0,
+   "value": 4800.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Revenue",
+   "col": 1,
+   "value": 6200.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Revenue",
+   "col": 2,
+   "value": 8700.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Revenue",
+   "col": 3,
+   "value": 12500.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Revenue",
+   "col": 4,
+   "value": 17000.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Cost of sales (inputs, logistics, marketplace fees)",
+   "col": 0,
+   "value": -3168.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Cost of sales (inputs, logistics, marketplace fees)",
+   "col": 1,
+   "value": -3968.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Cost of sales (inputs, logistics, marketplace fees)",
+   "col": 2,
+   "value": -5133.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Cost of sales (inputs, logistics, marketplace fees)",
+   "col": 3,
+   "value": -7000.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Cost of sales (inputs, logistics, marketplace fees)",
+   "col": 4,
+   "value": -9350.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Gross profit",
+   "col": 0,
+   "value": 1632.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Gross profit",
+   "col": 1,
+   "value": 2232.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Gross profit",
+   "col": 2,
+   "value": 3567.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Gross profit",
+   "col": 3,
+   "value": 5500.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Gross profit",
+   "col": 4,
+   "value": 7650.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Other operating income (rebates, service fees)",
+   "col": 0,
+   "value": 30.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Other operating income (rebates, service fees)",
+   "col": 1,
+   "value": 45.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Other operating income (rebates, service fees)",
+   "col": 2,
+   "value": 60.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Other operating income (rebates, service fees)",
+   "col": 3,
+   "value": 80.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Other operating income (rebates, service fees)",
+   "col": 4,
+   "value": 90.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Selling & distribution expenses",
+   "col": 0,
+   "value": -320.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Selling & distribution expenses",
+   "col": 1,
+   "value": -410.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Selling & distribution expenses",
+   "col": 2,
+   "value": -620.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Selling & distribution expenses",
+   "col": 3,
+   "value": -900.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Selling & distribution expenses",
+   "col": 4,
+   "value": -1150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "General & administrative expenses",
+   "col": 0,
+   "value": -520.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "General & administrative expenses",
+   "col": 1,
+   "value": -650.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "General & administrative expenses",
+   "col": 2,
+   "value": -840.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "General & administrative expenses",
+   "col": 3,
+   "value": -1300.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "General & administrative expenses",
+   "col": 4,
+   "value": -1600.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Technology & platform costs",
+   "col": 0,
+   "value": -190.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Technology & platform costs",
+   "col": 1,
+   "value": -240.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Technology & platform costs",
+   "col": 2,
+   "value": -307.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Technology & platform costs",
+   "col": 3,
+   "value": -750.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Technology & platform costs",
+   "col": 4,
+   "value": -1200.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Expected credit loss (ECL) impairment",
+   "col": 0,
+   "value": -132.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Expected credit loss (ECL) impairment",
+   "col": 1,
+   "value": -177.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Expected credit loss (ECL) impairment",
+   "col": 2,
+   "value": -450.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Expected credit loss (ECL) impairment",
+   "col": 3,
+   "value": -450.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Expected credit loss (ECL) impairment",
+   "col": 4,
+   "value": -650.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "EBITDA",
+   "col": 0,
+   "value": 500.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "EBITDA",
+   "col": 1,
+   "value": 800.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "EBITDA",
+   "col": 2,
+   "value": 1350.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "EBITDA",
+   "col": 3,
+   "value": 2100.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "EBITDA",
+   "col": 4,
+   "value": 3000.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Depreciation (PPE & ROU)",
+   "col": 0,
+   "value": -90.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Depreciation (PPE & ROU)",
+   "col": 1,
+   "value": -150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Depreciation (PPE & ROU)",
+   "col": 2,
+   "value": -220.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Depreciation (PPE & ROU)",
+   "col": 3,
+   "value": -300.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Depreciation (PPE & ROU)",
+   "col": 4,
+   "value": -380.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Amortization (software & intangibles)",
+   "col": 0,
+   "value": -30.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Amortization (software & intangibles)",
+   "col": 1,
+   "value": -50.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Amortization (software & intangibles)",
+   "col": 2,
+   "value": -80.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Amortization (software & intangibles)",
+   "col": 3,
+   "value": -100.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Amortization (software & intangibles)",
+   "col": 4,
+   "value": -120.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Operating profit (EBIT)",
+   "col": 0,
+   "value": 380.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Operating profit (EBIT)",
+   "col": 1,
+   "value": 600.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Operating profit (EBIT)",
+   "col": 2,
+   "value": 1050.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Operating profit (EBIT)",
+   "col": 3,
+   "value": 1700.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Operating profit (EBIT)",
+   "col": 4,
+   "value": 2500.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance income (interest on cash)",
+   "col": 0,
+   "value": 10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance income (interest on cash)",
+   "col": 1,
+   "value": 10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance income (interest on cash)",
+   "col": 2,
+   "value": 10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance income (interest on cash)",
+   "col": 3,
+   "value": 0.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance income (interest on cash)",
+   "col": 4,
+   "value": 0.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance costs (borrowings, leases)",
+   "col": 0,
+   "value": -100.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance costs (borrowings, leases)",
+   "col": 1,
+   "value": -150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance costs (borrowings, leases)",
+   "col": 2,
+   "value": -250.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance costs (borrowings, leases)",
+   "col": 3,
+   "value": -300.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Finance costs (borrowings, leases)",
+   "col": 4,
+   "value": -350.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Net foreign exchange (loss)/gain",
+   "col": 0,
+   "value": -10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Net foreign exchange (loss)/gain",
+   "col": 1,
+   "value": -10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Net foreign exchange (loss)/gain",
+   "col": 2,
+   "value": -10.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Net foreign exchange (loss)/gain",
+   "col": 3,
+   "value": 0.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Net foreign exchange (loss)/gain",
+   "col": 4,
+   "value": 0.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit before tax",
+   "col": 0,
+   "value": 280.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit before tax",
+   "col": 1,
+   "value": 450.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit before tax",
+   "col": 2,
+   "value": 800.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit before tax",
+   "col": 3,
+   "value": 1400.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit before tax",
+   "col": 4,
+   "value": 2150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Income tax expense",
+   "col": 0,
+   "value": -160.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Income tax expense",
+   "col": 1,
+   "value": -150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Income tax expense",
+   "col": 2,
+   "value": -200.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Income tax expense",
+   "col": 3,
+   "value": -200.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Income tax expense",
+   "col": 4,
+   "value": -150.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit for the year (PAT)",
+   "col": 0,
+   "value": 120.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit for the year (PAT)",
+   "col": 1,
+   "value": 300.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit for the year (PAT)",
+   "col": 2,
+   "value": 600.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit for the year (PAT)",
+   "col": 3,
+   "value": 1200.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "income_statement",
+   "label": "Profit for the year (PAT)",
+   "col": 4,
+   "value": 2000.0,
+   "page": 1,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Property, plant & equipment (net)",
+   "col": 0,
+   "value": 400.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Property, plant & equipment (net)",
+   "col": 1,
+   "value": 420.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Property, plant & equipment (net)",
+   "col": 2,
+   "value": 420.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Property, plant & equipment (net)",
+   "col": 3,
+   "value": 500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Property, plant & equipment (net)",
+   "col": 4,
+   "value": 80.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Right-of-use assets (IFRS 16)",
+   "col": 0,
+   "value": 60.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Right-of-use assets (IFRS 16)",
+   "col": 1,
+   "value": 90.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Right-of-use assets (IFRS 16)",
+   "col": 2,
+   "value": 100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Right-of-use assets (IFRS 16)",
+   "col": 3,
+   "value": 80.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Right-of-use assets (IFRS 16)",
+   "col": 4,
+   "value": 30.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Intangible assets (software)",
+   "col": 0,
+   "value": 60.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Intangible assets (software)",
+   "col": 1,
+   "value": 120.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Intangible assets (software)",
+   "col": 2,
+   "value": 120.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Intangible assets (software)",
+   "col": 3,
+   "value": 70.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Intangible assets (software)",
+   "col": 4,
+   "value": 30.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred tax & other non-current assets",
+   "col": 0,
+   "value": 40.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred tax & other non-current assets",
+   "col": 1,
+   "value": 70.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred tax & other non-current assets",
+   "col": 2,
+   "value": 60.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred tax & other non-current assets",
+   "col": 3,
+   "value": 0.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred tax & other non-current assets",
+   "col": 4,
+   "value": 10.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current assets",
+   "col": 0,
+   "value": 560.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current assets",
+   "col": 1,
+   "value": 700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current assets",
+   "col": 2,
+   "value": 700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current assets",
+   "col": 3,
+   "value": 650.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current assets",
+   "col": 4,
+   "value": 150.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Cash & cash equivalents",
+   "col": 0,
+   "value": 200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Cash & cash equivalents",
+   "col": 1,
+   "value": 350.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Cash & cash equivalents",
+   "col": 2,
+   "value": 600.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Cash & cash equivalents",
+   "col": 3,
+   "value": 1100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Cash & cash equivalents",
+   "col": 4,
+   "value": 1800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade & other receivables",
+   "col": 0,
+   "value": 150.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade & other receivables",
+   "col": 1,
+   "value": 180.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade & other receivables",
+   "col": 2,
+   "value": 220.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade & other receivables",
+   "col": 3,
+   "value": 250.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade & other receivables",
+   "col": 4,
+   "value": 250.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – current",
+   "col": 0,
+   "value": 500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – current",
+   "col": 1,
+   "value": 700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – current",
+   "col": 2,
+   "value": 1600.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – current",
+   "col": 3,
+   "value": 2700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – current",
+   "col": 4,
+   "value": 4800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – non-current",
+   "col": 0,
+   "value": 200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – non-current",
+   "col": 1,
+   "value": 300.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – non-current",
+   "col": 2,
+   "value": 600.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – non-current",
+   "col": 3,
+   "value": 1100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Loan receivables – non-current",
+   "col": 4,
+   "value": 1200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Inventories",
+   "col": 0,
+   "value": 180.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Inventories",
+   "col": 1,
+   "value": 250.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Inventories",
+   "col": 2,
+   "value": 320.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Inventories",
+   "col": 3,
+   "value": 350.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Inventories",
+   "col": 4,
+   "value": 300.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current assets (prepaids, VAT)",
+   "col": 0,
+   "value": 10.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current assets (prepaids, VAT)",
+   "col": 1,
+   "value": 20.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current assets (prepaids, VAT)",
+   "col": 2,
+   "value": 60.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current assets (prepaids, VAT)",
+   "col": 3,
+   "value": 50.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current assets (prepaids, VAT)",
+   "col": 4,
+   "value": 0.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+   "col": 0,
+   "value": 1040.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+   "col": 1,
+   "value": 1500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+   "col": 2,
+   "value": 2800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+   "col": 3,
+   "value": 4250.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current assets (incl. non-current loan receivables shown above for variation)",
+   "col": 4,
+   "value": 7150.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total assets",
+   "col": 0,
+   "value": 1800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total assets",
+   "col": 1,
+   "value": 2500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total assets",
+   "col": 2,
+   "value": 4100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total assets",
+   "col": 3,
+   "value": 6200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total assets",
+   "col": 4,
+   "value": 8500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Share capital & premium",
+   "col": 0,
+   "value": 650.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Share capital & premium",
+   "col": 1,
+   "value": 750.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Share capital & premium",
+   "col": 2,
+   "value": 950.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Share capital & premium",
+   "col": 3,
+   "value": 1250.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Share capital & premium",
+   "col": 4,
+   "value": 1350.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Retained earnings",
+   "col": 0,
+   "value": 150.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Retained earnings",
+   "col": 1,
+   "value": 450.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Retained earnings",
+   "col": 2,
+   "value": 1050.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Retained earnings",
+   "col": 3,
+   "value": 2250.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Retained earnings",
+   "col": 4,
+   "value": 3650.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity",
+   "col": 0,
+   "value": 800.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity",
+   "col": 1,
+   "value": 1200.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity",
+   "col": 2,
+   "value": 2000.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity",
+   "col": 3,
+   "value": 3500.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity",
+   "col": 4,
+   "value": 5000.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – long-term",
+   "col": 0,
+   "value": 250.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – long-term",
+   "col": 1,
+   "value": 400.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – long-term",
+   "col": 2,
+   "value": 700.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – long-term",
+   "col": 3,
+   "value": 1300.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – long-term",
+   "col": 4,
+   "value": 1900.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – long-term",
+   "col": 0,
+   "value": 50.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – long-term",
+   "col": 1,
+   "value": 70.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – long-term",
+   "col": 2,
+   "value": 80.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – long-term",
+   "col": 3,
+   "value": 60.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – long-term",
+   "col": 4,
+   "value": 50.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred income & other non-current",
+   "col": 0,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred income & other non-current",
+   "col": 1,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred income & other non-current",
+   "col": 2,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred income & other non-current",
+   "col": 3,
+   "value": 30.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Deferred income & other non-current",
+   "col": 4,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current liabilities",
+   "col": 0,
+   "value": 300.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current liabilities",
+   "col": 1,
+   "value": 470.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current liabilities",
+   "col": 2,
+   "value": 780.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current liabilities",
+   "col": 3,
+   "value": 1390.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total non-current liabilities",
+   "col": 4,
+   "value": 1950.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – short-term",
+   "col": 0,
+   "value": 150.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – short-term",
+   "col": 1,
+   "value": 300.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – short-term",
+   "col": 2,
+   "value": 500.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – short-term",
+   "col": 3,
+   "value": 700.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Borrowings – short-term",
+   "col": 4,
+   "value": 1100.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade payables & accruals",
+   "col": 0,
+   "value": 370.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade payables & accruals",
+   "col": 1,
+   "value": 420.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade payables & accruals",
+   "col": 2,
+   "value": 600.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade payables & accruals",
+   "col": 3,
+   "value": 450.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Trade payables & accruals",
+   "col": 4,
+   "value": 350.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Current tax liabilities",
+   "col": 0,
+   "value": 80.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Current tax liabilities",
+   "col": 1,
+   "value": 80.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Current tax liabilities",
+   "col": 2,
+   "value": 120.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Current tax liabilities",
+   "col": 3,
+   "value": 120.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Current tax liabilities",
+   "col": 4,
+   "value": 100.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – short-term",
+   "col": 0,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – short-term",
+   "col": 1,
+   "value": 30.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – short-term",
+   "col": 2,
+   "value": 60.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – short-term",
+   "col": 3,
+   "value": 40.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Lease liabilities – short-term",
+   "col": 4,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current liabilities (deferred rev., VAT)",
+   "col": 0,
+   "value": 100.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current liabilities (deferred rev., VAT)",
+   "col": 1,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current liabilities (deferred rev., VAT)",
+   "col": 2,
+   "value": 40.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current liabilities (deferred rev., VAT)",
+   "col": 3,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Other current liabilities (deferred rev., VAT)",
+   "col": 4,
+   "value": null,
+   "page": 3,
+   "status": "NULL"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current liabilities",
+   "col": 0,
+   "value": 700.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current liabilities",
+   "col": 1,
+   "value": 830.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current liabilities",
+   "col": 2,
+   "value": 1320.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current liabilities",
+   "col": 3,
+   "value": 1310.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total current liabilities",
+   "col": 4,
+   "value": 1650.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total liabilities",
+   "col": 0,
+   "value": 1000.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total liabilities",
+   "col": 1,
+   "value": 1300.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total liabilities",
+   "col": 2,
+   "value": 2100.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total liabilities",
+   "col": 3,
+   "value": 2700.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total liabilities",
+   "col": 4,
+   "value": 3600.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity & liabilities",
+   "col": 0,
+   "value": 1800.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity & liabilities",
+   "col": 1,
+   "value": 2500.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity & liabilities",
+   "col": 2,
+   "value": 4100.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity & liabilities",
+   "col": 3,
+   "value": 6200.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "balance_sheet",
+   "label": "Total equity & liabilities",
+   "col": 4,
+   "value": 8600.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Profit before tax",
+   "col": 0,
+   "value": 280.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Profit before tax",
+   "col": 1,
+   "value": 450.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Profit before tax",
+   "col": 2,
+   "value": 800.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Profit before tax",
+   "col": 3,
+   "value": 1400.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Profit before tax",
+   "col": 4,
+   "value": 2150.0,
+   "page": 3,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Depreciation & amortization",
+   "col": 0,
+   "value": 120.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Depreciation & amortization",
+   "col": 1,
+   "value": 200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Depreciation & amortization",
+   "col": 2,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Depreciation & amortization",
+   "col": 3,
+   "value": 400.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Depreciation & amortization",
+   "col": 4,
+   "value": 500.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net finance costs (paid)",
+   "col": 0,
+   "value": -90.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net finance costs (paid)",
+   "col": 1,
+   "value": -140.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net finance costs (paid)",
+   "col": 2,
+   "value": -240.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net finance costs (paid)",
+   "col": 3,
+   "value": -300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net finance costs (paid)",
+   "col": 4,
+   "value": -350.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "ECL impairment (non-cash)",
+   "col": 0,
+   "value": 132.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "ECL impairment (non-cash)",
+   "col": 1,
+   "value": 177.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "ECL impairment (non-cash)",
+   "col": 2,
+   "value": 450.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "ECL impairment (non-cash)",
+   "col": 3,
+   "value": 450.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "ECL impairment (non-cash)",
+   "col": 4,
+   "value": 650.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in trade receivables",
+   "col": 0,
+   "value": -150.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in trade receivables",
+   "col": 1,
+   "value": -30.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in trade receivables",
+   "col": 2,
+   "value": -40.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in trade receivables",
+   "col": 3,
+   "value": -30.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in trade receivables",
+   "col": 4,
+   "value": 0.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in inventories",
+   "col": 0,
+   "value": -180.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in inventories",
+   "col": 1,
+   "value": -70.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in inventories",
+   "col": 2,
+   "value": -70.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in inventories",
+   "col": 3,
+   "value": -30.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in inventories",
+   "col": 4,
+   "value": -50.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in loan receivables (net)",
+   "col": 0,
+   "value": -700.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in loan receivables (net)",
+   "col": 1,
+   "value": -300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in loan receivables (net)",
+   "col": 2,
+   "value": -1200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in loan receivables (net)",
+   "col": 3,
+   "value": -1600.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "(Increase)/decrease in loan receivables (net)",
+   "col": 4,
+   "value": -2200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Increase/(decrease) in payables & other",
+   "col": 0,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Increase/(decrease) in payables & other",
+   "col": 1,
+   "value": 50.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Increase/(decrease) in payables & other",
+   "col": 2,
+   "value": 210.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Increase/(decrease) in payables & other",
+   "col": 3,
+   "value": 140.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Increase/(decrease) in payables & other",
+   "col": 4,
+   "value": 250.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Income taxes paid",
+   "col": 0,
+   "value": -160.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Income taxes paid",
+   "col": 1,
+   "value": -150.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Income taxes paid",
+   "col": 2,
+   "value": -200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Income taxes paid",
+   "col": 3,
+   "value": -250.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Income taxes paid",
+   "col": 4,
+   "value": -150.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash (used in)/from operating activities",
+   "col": 0,
+   "value": -48.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash (used in)/from operating activities",
+   "col": 1,
+   "value": -263.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash (used in)/from operating activities",
+   "col": 2,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash (used in)/from operating activities",
+   "col": 3,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash (used in)/from operating activities",
+   "col": 4,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of PPE",
+   "col": 0,
+   "value": -150.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of PPE",
+   "col": 1,
+   "value": -200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of PPE",
+   "col": 2,
+   "value": -340.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of PPE",
+   "col": 3,
+   "value": -250.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of PPE",
+   "col": 4,
+   "value": -180.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of intangibles",
+   "col": 0,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of intangibles",
+   "col": 1,
+   "value": -20.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of intangibles",
+   "col": 2,
+   "value": -60.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of intangibles",
+   "col": 3,
+   "value": -40.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Purchase of intangibles",
+   "col": 4,
+   "value": -60.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash used in investing activities",
+   "col": 0,
+   "value": -150.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash used in investing activities",
+   "col": 1,
+   "value": -220.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash used in investing activities",
+   "col": 2,
+   "value": -400.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash used in investing activities",
+   "col": 3,
+   "value": -290.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash used in investing activities",
+   "col": 4,
+   "value": -240.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net proceeds from borrowings",
+   "col": 0,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net proceeds from borrowings",
+   "col": 1,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net proceeds from borrowings",
+   "col": 2,
+   "value": 500.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net proceeds from borrowings",
+   "col": 3,
+   "value": 800.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net proceeds from borrowings",
+   "col": 4,
+   "value": 1000.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Proceeds from share issues",
+   "col": 0,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Proceeds from share issues",
+   "col": 1,
+   "value": 100.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Proceeds from share issues",
+   "col": 2,
+   "value": 200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Proceeds from share issues",
+   "col": 3,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Proceeds from share issues",
+   "col": 4,
+   "value": 100.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Lease payments (principal)",
+   "col": 0,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Lease payments (principal)",
+   "col": 1,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Lease payments (principal)",
+   "col": 2,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Lease payments (principal)",
+   "col": 3,
+   "value": -10.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Lease payments (principal)",
+   "col": 4,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Dividends paid",
+   "col": 0,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Dividends paid",
+   "col": 1,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Dividends paid",
+   "col": 2,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Dividends paid",
+   "col": 3,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Dividends paid",
+   "col": 4,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash from financing activities",
+   "col": 0,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash from financing activities",
+   "col": 1,
+   "value": 400.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash from financing activities",
+   "col": 2,
+   "value": 700.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash from financing activities",
+   "col": 3,
+   "value": 1090.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net cash from financing activities",
+   "col": 4,
+   "value": 1100.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net increase/(decrease) in cash",
+   "col": 0,
+   "value": 102.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net increase/(decrease) in cash",
+   "col": 1,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net increase/(decrease) in cash",
+   "col": 2,
+   "value": 300.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net increase/(decrease) in cash",
+   "col": 3,
+   "value": 600.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Net increase/(decrease) in cash",
+   "col": 4,
+   "value": 860.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at beginning of year",
+   "col": 0,
+   "value": null,
+   "page": 4,
+   "status": "NULL"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at beginning of year",
+   "col": 1,
+   "value": 200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at beginning of year",
+   "col": 2,
+   "value": 350.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at beginning of year",
+   "col": 3,
+   "value": 600.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at beginning of year",
+   "col": 4,
+   "value": 1100.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at end of year",
+   "col": 0,
+   "value": 200.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at end of year",
+   "col": 1,
+   "value": 350.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at end of year",
+   "col": 2,
+   "value": 600.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at end of year",
+   "col": 3,
+   "value": 1100.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "cash_flow",
+   "label": "Cash at end of year",
+   "col": 4,
+   "value": 1800.0,
+   "page": 4,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Revenue",
+   "col": 0,
+   "value": 4800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Revenue",
+   "col": 1,
+   "value": 6200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Revenue",
+   "col": 2,
+   "value": 8700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Revenue",
+   "col": 3,
+   "value": 12500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Revenue",
+   "col": 4,
+   "value": 17000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "EBITDA",
+   "col": 0,
+   "value": 500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "EBITDA",
+   "col": 1,
+   "value": 800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "EBITDA",
+   "col": 2,
+   "value": 1350.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "EBITDA",
+   "col": 3,
+   "value": 2100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "EBITDA",
+   "col": 4,
+   "value": 3000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Net Profit",
+   "col": 0,
+   "value": 120.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Net Profit",
+   "col": 1,
+   "value": 300.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Net Profit",
+   "col": 2,
+   "value": 600.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Net Profit",
+   "col": 3,
+   "value": 1200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Net Profit",
+   "col": 4,
+   "value": 2000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Gross Margin",
+   "col": 0,
+   "value": 34.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Gross Margin",
+   "col": 1,
+   "value": 36.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Gross Margin",
+   "col": 2,
+   "value": 41.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Gross Margin",
+   "col": 3,
+   "value": 44.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Gross Margin",
+   "col": 4,
+   "value": 45.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Total Assets",
+   "col": 0,
+   "value": 1800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Total Assets",
+   "col": 1,
+   "value": 2500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Total Assets",
+   "col": 2,
+   "value": 4100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Total Assets",
+   "col": 3,
+   "value": 6200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Total Assets",
+   "col": 4,
+   "value": 8500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Equity",
+   "col": 0,
+   "value": 800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Equity",
+   "col": 1,
+   "value": 1200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Equity",
+   "col": 2,
+   "value": 2000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Equity",
+   "col": 3,
+   "value": 3500.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Equity",
+   "col": 4,
+   "value": 5000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Debt",
+   "col": 0,
+   "value": 400.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Debt",
+   "col": 1,
+   "value": 700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Debt",
+   "col": 2,
+   "value": 1200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Debt",
+   "col": 3,
+   "value": 2000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Debt",
+   "col": 4,
+   "value": 3000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Loan Book",
+   "col": 0,
+   "value": 700.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Loan Book",
+   "col": 1,
+   "value": 1000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Loan Book",
+   "col": 2,
+   "value": 2200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Loan Book",
+   "col": 3,
+   "value": 3800.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Loan Book",
+   "col": 4,
+   "value": 6000.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Cash & Equiv.",
+   "col": 0,
+   "value": 200.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Cash & Equiv.",
+   "col": 1,
+   "value": 350.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Cash & Equiv.",
+   "col": 2,
+   "value": 600.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Cash & Equiv.",
+   "col": 3,
+   "value": 1100.0,
+   "page": 2,
+   "status": "PASS"
+  },
+  {
+   "table": "memo_selected_financials",
+   "label": "Cash & Equiv.",
+   "col": 4,
+   "value": 1800.0,
+   "page": 2,
+   "status": "PASS"
+  }
+ ],
+ "summary": {
+  "quotes_total": 97,
+  "quotes_verified": 96,
+  "numbers_total": 355,
+  "numbers_verified": 355
+ }
+}

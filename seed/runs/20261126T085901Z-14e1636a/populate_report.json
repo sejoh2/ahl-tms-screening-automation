@@ -1,0 +1,47 @@
+{
+ "cells_written": 257,
+ "template_fixes": [
+  [
+   "Financial Overview",
+   "C93, D93, E93, F93",
+   "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+  ],
+  [
+   "Financial Overview",
+   "C94, D94, E94, F94",
+   "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+  ],
+  [
+   "Currency Data",
+   "F16, F34",
+   "USD/USD = 1 for 2025 so the widened lookup resolves; other currencies' 2025 rates left blank"
+  ],
+  [
+   "Financial Overview",
+   "F7",
+   "F7 compared 2026 with 2024 (=F6/D6); corrected to prior year"
+  ],
+  [
+   "TMS Assessment",
+   "D41:D44 D23:D29 D32:D38",
+   "Score list (1,2,3) also covered comment columns E:F, which blocks typing comments"
+  ],
+  [
+   "Workbook",
+   "calcPr",
+   "Full recalculation on open; stale calcChain removed"
+  ],
+  [
+   "Financial Overview",
+   "C121:F121 (CAC block, rows 120-122)",
+   "Not populated: Marketing spend is not disclosed (selling & distribution is broader). Row 122 shows #DIV/0! until it is provided"
+  ]
+ ],
+ "integrity": {
+  "parts_missing": [],
+  "key_parts_present": true,
+  "country_dropdown_B12": true,
+  "conditional_formatting": true,
+  "ok": true
+ }
+}

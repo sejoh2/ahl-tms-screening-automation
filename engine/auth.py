@@ -128,4 +128,5 @@ def install(app: FastAPI) -> None:
 
     @app.get("/api/me")
     def me(request: Request):
-        return {"auth": enabled(), "user": check_token(request.cookies.get(COOKIE)) if enabled() else None, "demo_mode": demo_mode()}
+        return {"auth": enabled(), "user": check_token(request.cookies.get(COOKIE)) if enabled() else None, "demo_mode": demo_mode(),
+                "n8n_url": os.environ.get("N8N_PUBLIC_URL", "http://localhost:5678").rstrip("/")}

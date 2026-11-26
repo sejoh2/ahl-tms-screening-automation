@@ -1,0 +1,105 @@
+{
+ "23": {
+  "score": null,
+  "type": "Judgement",
+  "comment": "Blank (no information in the documents). No information provided in the documents regarding deal origination or referral source. No source cited. Would change: Information specifying the deal referral source or origination channel would allow scoring.",
+  "unverified_quotes": 0
+ },
+ "24": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, mature management team (CEO, COO, CFO), incentivised via 15% staff/ESOP, with documented scope of responsibilities and more than one founder. Source: Memo p.2, Memo p.3. Would change: Independent verification of SLT responsibilities and incentivisation structures.",
+  "unverified_quotes": 0
+ },
+ "25": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, senior management team is fully in-market. Source: Memo p.4. Would change: Evidence that any C-suite member operates outside the target market.",
+  "unverified_quotes": 0
+ },
+ "26": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: SLT together 3+ years (> 2 years -> 3). Per memo, unverified (Memo p.2). Would change if any SLT member joined in the last 2 years."
+ },
+ "27": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, there are no adverse findings in recent media or stakeholder reviews regarding reputation. Source: Memo p.2. Would change: Adverse web search findings or character concerns regarding management or company.",
+  "unverified_quotes": 0
+ },
+ "28": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, board includes two independent directors and investor representative, meets quarterly with formal charter and documented SLT responsibilities. Source: Memo p.2. Would change: Evidence of informal board operations or lack of documented governance structures.",
+  "unverified_quotes": 0
+ },
+ "29": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Level 2: Per memo, unverified, reputable co-investor GreenFields Capital holds 25% equity, but fund size and dry powder details are not stated. Source: Memo p.3. Would change: Confirmation of investor dry powder and fund capacity would move score to 3.",
+  "unverified_quotes": 0
+ },
+ "32": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Level 2: Per memo, unverified, company claims high client retention and 9-month crop cycles, but multi-year contract durations are not detailed. Source: Memo p.1. Would change: Audited data showing multi-year repeat purchase rates or long-term contracts would score 3.",
+  "unverified_quotes": 0
+ },
+ "33": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: L3Y average USD revenue growth 37.7% (> 30% -> 3). FS p.1: 2022 29.2%, 2023 40.3%, 2024 43.7%. Accounts are in USD, so growth is in USD terms."
+ },
+ "34": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: audited 2024 PBT $1.4m (between $0.5m and $3m -> 2). FS p.1. Reaches 3 above $3m; the 2025 budget shows $2.15m."
+ },
+ "35": {
+  "score": null,
+  "type": "Rule",
+  "comment": "Blank (no reliable information). Lending is the primary revenue stream, so AHL's NIM test applies, but the implied 2024 loan yield is 271% (check PB-01), so NIM can't be computed reliably. For reference, gross margin 44% (FS p.1-2) would score 3 on the non-financial test. Needs revenue by stream and loan pricing."
+ },
+ "36": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: 2024 PAT / (equity + borrowings) = 21.8% (17.5-30% -> 2). FS p.1-3. The memo's '$320,000 per $1m' (32%) does not tie to the audited figures (check CL-04)."
+ },
+ "37": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Level 2: Per memo, unverified, management clearly describes customer value proposition with yield and income uplifts, but SLT customer time tracking is not detailed. Source: Memo p.1, Memo p.3. Would change: Details on SLT time spent with customers and formal customer satisfaction tracking.",
+  "unverified_quotes": 0
+ },
+ "38": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Capped 3 -> 2: barriers (exclusive contracts, proprietary scoring) are memo claims, not verified (rubric: unverified -> max 2). Model draft: Level 3: Per memo, unverified, defensible moat built on proprietary credit scoring, exclusive processor contracts, and a network of 1,200 field officers. Source: Memo p.4, Memo p.1. Would change: Evidence that core technology or agent model is easily replicated by competitors.",
+  "unverified_quotes": 0,
+  "capped_from": 3
+ },
+ "41": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Level 2: Per memo, unverified, company has expansion plans to Côte d'Ivoire and weather insurance pilots, but market growth rates are not stated. Source: Memo p.2, Memo p.4. Would change: Data confirming high market growth rate and entry barriers would score 3.",
+  "unverified_quotes": 0
+ },
+ "42": {
+  "score": 2,
+  "type": "Judgement",
+  "comment": "Level 2: Per memo, unverified, planned capital raise is $10 million ($6 million debt, $4 million equity), which falls between $5 million and $20 million. Source: Memo p.3. Would change: Credible plans to absorb over $20 million in debt capital over 3 years.",
+  "unverified_quotes": 0
+ },
+ "43": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: profitable (2024 PAT $1.2m) and debt to equity 0.57x, inside the ~3x level in AHL's key question. Retained earnings grew each audited year (FS p.3). Pro forma with the $6m facility: (2.0 + 6.0) / 3.5 = 2.3x."
+ },
+ "44": {
+  "score": 3,
+  "type": "Judgement",
+  "comment": "Level 3: Per memo, unverified, essential agricultural finance services operating in multiple countries (Nigeria and Ghana), with expansion planned for Côte d'Ivoire. Source: Memo p.1. Would change: Restriction of operations to non-essential services or a single country.",
+  "unverified_quotes": 0
+ }
+}

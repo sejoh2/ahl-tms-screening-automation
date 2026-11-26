@@ -64,7 +64,7 @@ export default function RunPage({ demo }: { demo: boolean }) {
       {isLive(s.status) && <p className="note ok">Running now. This page updates on its own; you can leave it and come back.</p>}
 
       {d.sensitivity && <Verdict d={d} onRow={() => setTab("matrix")} />}
-      <WorkflowMap d={d} />
+      <WorkflowMap d={d} demo={demo} />
 
       {(d.checks || d.facts) && (
         <>

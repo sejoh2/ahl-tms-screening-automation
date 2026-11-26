@@ -1,0 +1,1815 @@
+[
+ {
+  "sheet": "Financial Overview",
+  "cell": "B5",
+  "old": "17",
+  "new": "USD",
+  "note": "Accounts prepared in USD (Memo p.2)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C5",
+  "old": "2023",
+  "new": 2022,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D5",
+  "old": "2024",
+  "new": 2023,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E5",
+  "old": "2025",
+  "new": 2024,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F5",
+  "old": "2026",
+  "new": 2025,
+  "note": "Year (numeric, used by FX lookup); budget"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C66",
+  "old": "2023",
+  "new": 2022,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D66",
+  "old": "2024",
+  "new": 2023,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E66",
+  "old": "2025",
+  "new": 2024,
+  "note": "Year (numeric, used by FX lookup)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F66",
+  "old": "2026",
+  "new": 2025,
+  "note": "Year (numeric, used by FX lookup); budget"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "I28",
+  "old": "44620",
+  "new": "2022-12-31",
+  "note": "Financial year end 31 December"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "J28",
+  "old": "44985",
+  "new": "2023-12-31",
+  "note": "Financial year end 31 December"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "K28",
+  "old": "45351",
+  "new": "2024-12-31",
+  "note": "Financial year end 31 December"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "L28",
+  "old": "45535",
+  "new": "2025-12-31",
+  "note": "Financial year end 31 December"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C6",
+  "old": null,
+  "new": 6200.0,
+  "note": "revenue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D6",
+  "old": null,
+  "new": 8700.0,
+  "note": "revenue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E6",
+  "old": null,
+  "new": 12500.0,
+  "note": "revenue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F6",
+  "old": null,
+  "new": 17000.0,
+  "note": "revenue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C8",
+  "old": null,
+  "new": -3968.0,
+  "note": "cost_of_sales"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D8",
+  "old": null,
+  "new": -5133.0,
+  "note": "cost_of_sales"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E8",
+  "old": null,
+  "new": -7000.0,
+  "note": "cost_of_sales"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F8",
+  "old": null,
+  "new": -9350.0,
+  "note": "cost_of_sales"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C11",
+  "old": null,
+  "new": 45.0,
+  "note": "other_income"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D11",
+  "old": null,
+  "new": 60.0,
+  "note": "other_income"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E11",
+  "old": null,
+  "new": 80.0,
+  "note": "other_income"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F11",
+  "old": null,
+  "new": 90.0,
+  "note": "other_income"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C12",
+  "old": null,
+  "new": -177.0,
+  "note": "ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D12",
+  "old": null,
+  "new": -450.0,
+  "note": "ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E12",
+  "old": null,
+  "new": -450.0,
+  "note": "ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F12",
+  "old": null,
+  "new": -650.0,
+  "note": "ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C14",
+  "old": null,
+  "new": -1300.0,
+  "note": "Includes reconciling item so template EBITDA = reported EBITDA (see Exceptions PL-03)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D14",
+  "old": null,
+  "new": -1827.0,
+  "note": "Includes reconciling item so template EBITDA = reported EBITDA (see Exceptions PL-03)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E14",
+  "old": null,
+  "new": -3030.0,
+  "note": "Includes reconciling item so template EBITDA = reported EBITDA (see Exceptions PL-03)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F14",
+  "old": null,
+  "new": -4090.0,
+  "note": "Includes reconciling item so template EBITDA = reported EBITDA (see Exceptions PL-03)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C15",
+  "old": null,
+  "new": 0.0,
+  "note": "0"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D15",
+  "old": null,
+  "new": 0.0,
+  "note": "0"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E15",
+  "old": null,
+  "new": 0.0,
+  "note": "0"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F15",
+  "old": null,
+  "new": 0.0,
+  "note": "0"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C18",
+  "old": null,
+  "new": -200.0,
+  "note": "depreciation + amortisation"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D18",
+  "old": null,
+  "new": -300.0,
+  "note": "depreciation + amortisation"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E18",
+  "old": null,
+  "new": -400.0,
+  "note": "depreciation + amortisation"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F18",
+  "old": null,
+  "new": -500.0,
+  "note": "depreciation + amortisation"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C20",
+  "old": null,
+  "new": -140.0,
+  "note": "Finance costs net of finance income (interest on cash)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D20",
+  "old": null,
+  "new": -240.0,
+  "note": "Finance costs net of finance income (interest on cash)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E20",
+  "old": null,
+  "new": -300.0,
+  "note": "Finance costs net of finance income (interest on cash)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F20",
+  "old": null,
+  "new": -350.0,
+  "note": "Finance costs net of finance income (interest on cash)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C21",
+  "old": null,
+  "new": -10.0,
+  "note": "fx"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D21",
+  "old": null,
+  "new": -10.0,
+  "note": "fx"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E21",
+  "old": null,
+  "new": 0.0,
+  "note": "fx"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F21",
+  "old": null,
+  "new": 0.0,
+  "note": "fx"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C23",
+  "old": "41",
+  "new": -150.0,
+  "note": "tax"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D23",
+  "old": null,
+  "new": -200.0,
+  "note": "tax"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E23",
+  "old": null,
+  "new": -200.0,
+  "note": "tax"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F23",
+  "old": null,
+  "new": -150.0,
+  "note": "tax"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C30",
+  "old": null,
+  "new": 420.0,
+  "note": "ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D30",
+  "old": null,
+  "new": 420.0,
+  "note": "ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E30",
+  "old": null,
+  "new": 500.0,
+  "note": "ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F30",
+  "old": null,
+  "new": 80.0,
+  "note": "ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C31",
+  "old": null,
+  "new": 90.0,
+  "note": "rou"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D31",
+  "old": null,
+  "new": 100.0,
+  "note": "rou"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E31",
+  "old": null,
+  "new": 80.0,
+  "note": "rou"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F31",
+  "old": null,
+  "new": 30.0,
+  "note": "rou"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C32",
+  "old": null,
+  "new": 0.0,
+  "note": "No related-party loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D32",
+  "old": null,
+  "new": 0.0,
+  "note": "No related-party loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E32",
+  "old": null,
+  "new": 0.0,
+  "note": "No related-party loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F32",
+  "old": null,
+  "new": 0.0,
+  "note": "No related-party loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C33",
+  "old": null,
+  "new": 120.0,
+  "note": "intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D33",
+  "old": null,
+  "new": 120.0,
+  "note": "intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E33",
+  "old": null,
+  "new": 70.0,
+  "note": "intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F33",
+  "old": null,
+  "new": 30.0,
+  "note": "intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C34",
+  "old": null,
+  "new": 70.0,
+  "note": "deferred_tax_other"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D34",
+  "old": null,
+  "new": 60.0,
+  "note": "deferred_tax_other"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E34",
+  "old": null,
+  "new": 0.0,
+  "note": "deferred_tax_other"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F34",
+  "old": null,
+  "new": 10.0,
+  "note": "deferred_tax_other"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C36",
+  "old": null,
+  "new": 350.0,
+  "note": "cash"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D36",
+  "old": null,
+  "new": 600.0,
+  "note": "cash"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E36",
+  "old": null,
+  "new": 1100.0,
+  "note": "cash"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F36",
+  "old": null,
+  "new": 1800.0,
+  "note": "cash"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C37",
+  "old": null,
+  "new": 250.0,
+  "note": "inventories"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D37",
+  "old": null,
+  "new": 320.0,
+  "note": "inventories"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E37",
+  "old": null,
+  "new": 350.0,
+  "note": "inventories"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F37",
+  "old": null,
+  "new": 300.0,
+  "note": "inventories"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C38",
+  "old": null,
+  "new": 1000.0,
+  "note": "Full loan book (current + non-current) so asset coverage and RLC use it"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D38",
+  "old": null,
+  "new": 2200.0,
+  "note": "Full loan book (current + non-current) so asset coverage and RLC use it"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E38",
+  "old": null,
+  "new": 3800.0,
+  "note": "Full loan book (current + non-current) so asset coverage and RLC use it"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F38",
+  "old": null,
+  "new": 6000.0,
+  "note": "Full loan book (current + non-current) so asset coverage and RLC use it"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C39",
+  "old": null,
+  "new": 200.0,
+  "note": "trade_receivables + other_ca"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D39",
+  "old": null,
+  "new": 280.0,
+  "note": "trade_receivables + other_ca"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E39",
+  "old": null,
+  "new": 300.0,
+  "note": "trade_receivables + other_ca"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F39",
+  "old": null,
+  "new": 250.0,
+  "note": "trade_receivables + other_ca"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C43",
+  "old": null,
+  "new": 300.0,
+  "note": "st_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D43",
+  "old": null,
+  "new": 500.0,
+  "note": "st_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E43",
+  "old": null,
+  "new": 700.0,
+  "note": "st_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F43",
+  "old": null,
+  "new": 1100.0,
+  "note": "st_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C44",
+  "old": null,
+  "new": 420.0,
+  "note": "payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D44",
+  "old": null,
+  "new": 600.0,
+  "note": "payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E44",
+  "old": null,
+  "new": 450.0,
+  "note": "payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F44",
+  "old": null,
+  "new": 350.0,
+  "note": "payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C45",
+  "old": null,
+  "new": 80.0,
+  "note": "tax_liability"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D45",
+  "old": null,
+  "new": 120.0,
+  "note": "tax_liability"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E45",
+  "old": null,
+  "new": 120.0,
+  "note": "tax_liability"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F45",
+  "old": null,
+  "new": 100.0,
+  "note": "tax_liability"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C46",
+  "old": null,
+  "new": 30.0,
+  "note": "st_lease + other_cl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D46",
+  "old": null,
+  "new": 100.0,
+  "note": "st_lease + other_cl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E46",
+  "old": null,
+  "new": 40.0,
+  "note": "st_lease + other_cl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F46",
+  "old": null,
+  "new": 0.0,
+  "note": "st_lease + other_cl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C48",
+  "old": null,
+  "new": 400.0,
+  "note": "lt_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D48",
+  "old": null,
+  "new": 700.0,
+  "note": "lt_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E48",
+  "old": null,
+  "new": 1300.0,
+  "note": "lt_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F48",
+  "old": null,
+  "new": 1900.0,
+  "note": "lt_borrowings"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C49",
+  "old": null,
+  "new": 70.0,
+  "note": "lt_lease + other_ncl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D49",
+  "old": null,
+  "new": 80.0,
+  "note": "lt_lease + other_ncl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E49",
+  "old": null,
+  "new": 90.0,
+  "note": "lt_lease + other_ncl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F49",
+  "old": null,
+  "new": 50.0,
+  "note": "lt_lease + other_ncl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C53",
+  "old": null,
+  "new": 150.0,
+  "note": "Brought-forward retained earnings (closing less current-year PAT)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D53",
+  "old": null,
+  "new": 450.0,
+  "note": "Brought-forward retained earnings (closing less current-year PAT)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E53",
+  "old": null,
+  "new": 1050.0,
+  "note": "Brought-forward retained earnings (closing less current-year PAT)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F53",
+  "old": null,
+  "new": 1650.0,
+  "note": "Brought-forward retained earnings (closing less current-year PAT)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C54",
+  "old": null,
+  "new": 300.0,
+  "note": "pat"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D54",
+  "old": null,
+  "new": 600.0,
+  "note": "pat"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E54",
+  "old": null,
+  "new": 1200.0,
+  "note": "pat"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F54",
+  "old": null,
+  "new": 2000.0,
+  "note": "pat"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C55",
+  "old": null,
+  "new": 750.0,
+  "note": "share_capital"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D55",
+  "old": null,
+  "new": 950.0,
+  "note": "share_capital"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E55",
+  "old": null,
+  "new": 1250.0,
+  "note": "share_capital"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F55",
+  "old": null,
+  "new": 1350.0,
+  "note": "share_capital"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C63",
+  "old": null,
+  "new": 0.0,
+  "note": "No shareholder loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D63",
+  "old": null,
+  "new": 0.0,
+  "note": "No shareholder loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E63",
+  "old": null,
+  "new": 0.0,
+  "note": "No shareholder loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F63",
+  "old": null,
+  "new": 0.0,
+  "note": "No shareholder loans reported"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C68",
+  "old": null,
+  "new": 450.0,
+  "note": "cf_pbt"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D68",
+  "old": null,
+  "new": 800.0,
+  "note": "cf_pbt"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E68",
+  "old": null,
+  "new": 1400.0,
+  "note": "cf_pbt"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F68",
+  "old": null,
+  "new": 2150.0,
+  "note": "cf_pbt"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C69",
+  "old": null,
+  "new": 200.0,
+  "note": "cf_da"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D69",
+  "old": null,
+  "new": 300.0,
+  "note": "cf_da"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E69",
+  "old": null,
+  "new": 400.0,
+  "note": "cf_da"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F69",
+  "old": null,
+  "new": 500.0,
+  "note": "cf_da"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C70",
+  "old": null,
+  "new": 177.0,
+  "note": "cf_ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D70",
+  "old": null,
+  "new": 450.0,
+  "note": "cf_ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E70",
+  "old": null,
+  "new": 450.0,
+  "note": "cf_ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F70",
+  "old": null,
+  "new": 650.0,
+  "note": "cf_ecl"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C71",
+  "old": null,
+  "new": -290.0,
+  "note": "Template has no line for finance costs and tax paid; held here"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D71",
+  "old": null,
+  "new": -440.0,
+  "note": "Template has no line for finance costs and tax paid; held here"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E71",
+  "old": null,
+  "new": -550.0,
+  "note": "Template has no line for finance costs and tax paid; held here"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F71",
+  "old": null,
+  "new": -500.0,
+  "note": "Template has no line for finance costs and tax paid; held here"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C72",
+  "old": null,
+  "new": -350.0,
+  "note": "cf_trade + cf_inventory + cf_loans + cf_payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D72",
+  "old": null,
+  "new": -1100.0,
+  "note": "cf_trade + cf_inventory + cf_loans + cf_payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E72",
+  "old": null,
+  "new": -1520.0,
+  "note": "cf_trade + cf_inventory + cf_loans + cf_payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F72",
+  "old": null,
+  "new": -2000.0,
+  "note": "cf_trade + cf_inventory + cf_loans + cf_payables"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C74",
+  "old": null,
+  "new": -200.0,
+  "note": "capex_ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D74",
+  "old": null,
+  "new": -340.0,
+  "note": "capex_ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E74",
+  "old": null,
+  "new": -250.0,
+  "note": "capex_ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F74",
+  "old": null,
+  "new": -180.0,
+  "note": "capex_ppe"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C75",
+  "old": null,
+  "new": -20.0,
+  "note": "capex_intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D75",
+  "old": null,
+  "new": -60.0,
+  "note": "capex_intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E75",
+  "old": null,
+  "new": -40.0,
+  "note": "capex_intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F75",
+  "old": null,
+  "new": -60.0,
+  "note": "capex_intangibles"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C77",
+  "old": null,
+  "new": 100.0,
+  "note": "share_issue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D77",
+  "old": null,
+  "new": 200.0,
+  "note": "share_issue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E77",
+  "old": null,
+  "new": 300.0,
+  "note": "share_issue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F77",
+  "old": null,
+  "new": 100.0,
+  "note": "share_issue"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C78",
+  "old": null,
+  "new": 300.0,
+  "note": "borrowings_net"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D78",
+  "old": null,
+  "new": 500.0,
+  "note": "borrowings_net"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E78",
+  "old": null,
+  "new": 800.0,
+  "note": "borrowings_net"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F78",
+  "old": null,
+  "new": 1000.0,
+  "note": "borrowings_net"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C79",
+  "old": null,
+  "new": 0.0,
+  "note": "lease_principal"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D79",
+  "old": null,
+  "new": 0.0,
+  "note": "lease_principal"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E79",
+  "old": null,
+  "new": -10.0,
+  "note": "lease_principal"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F79",
+  "old": null,
+  "new": 0.0,
+  "note": "lease_principal"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C82",
+  "old": null,
+  "new": 200,
+  "note": "Opening cash 2022 = closing cash 2021 (FS p.3-4)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "L99",
+  "old": "107",
+  "new": 6000.0,
+  "note": "AHL loan amount, USD '000 (template input 'Insert AHL Loan Amount'; L102 follows)"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C93",
+  "old": "=INDEX('Currency Data'!$C$22:$E$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!C$5, 'Currency Data'!$C$21:$E$21, 0))",
+  "new": "=INDEX('Currency Data'!$C$22:$F$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!C$5, 'Currency Data'!$C$21:$F$21, 0))",
+  "note": "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D93",
+  "old": "=INDEX('Currency Data'!$C$22:$E$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!D$5, 'Currency Data'!$C$21:$E$21, 0))",
+  "new": "=INDEX('Currency Data'!$C$22:$F$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!D$5, 'Currency Data'!$C$21:$F$21, 0))",
+  "note": "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E93",
+  "old": "=INDEX('Currency Data'!$C$22:$E$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!E$5, 'Currency Data'!$C$21:$E$21, 0))",
+  "new": "=INDEX('Currency Data'!$C$22:$F$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!E$5, 'Currency Data'!$C$21:$F$21, 0))",
+  "note": "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F93",
+  "old": "=INDEX('Currency Data'!$C$22:$E$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!F$5, 'Currency Data'!$C$21:$E$21, 0))",
+  "new": "=INDEX('Currency Data'!$C$22:$F$35, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$22:$B$35, 0), MATCH('Financial Overview'!F$5, 'Currency Data'!$C$21:$F$21, 0))",
+  "note": "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "C94",
+  "old": "=INDEX('Currency Data'!$C$4:$E$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!C$5, 'Currency Data'!$C$3:$E$3, 0))",
+  "new": "=INDEX('Currency Data'!$C$4:$F$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!C$5, 'Currency Data'!$C$3:$F$3, 0))",
+  "note": "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "D94",
+  "old": "=INDEX('Currency Data'!$C$4:$E$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!D$5, 'Currency Data'!$C$3:$E$3, 0))",
+  "new": "=INDEX('Currency Data'!$C$4:$F$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!D$5, 'Currency Data'!$C$3:$F$3, 0))",
+  "note": "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "E94",
+  "old": "=INDEX('Currency Data'!$C$4:$E$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!E$5, 'Currency Data'!$C$3:$E$3, 0))",
+  "new": "=INDEX('Currency Data'!$C$4:$F$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!E$5, 'Currency Data'!$C$3:$F$3, 0))",
+  "note": "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F94",
+  "old": "=INDEX('Currency Data'!$C$4:$E$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!F$5, 'Currency Data'!$C$3:$E$3, 0))",
+  "new": "=INDEX('Currency Data'!$C$4:$F$17, MATCH('Financial Overview'!$B$5, 'Currency Data'!$B$4:$B$17, 0), MATCH('Financial Overview'!F$5, 'Currency Data'!$C$3:$F$3, 0))",
+  "note": "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+ },
+ {
+  "sheet": "Currency Data",
+  "cell": "F16",
+  "old": null,
+  "new": 1,
+  "note": "USD/USD = 1 for 2025 so the widened lookup resolves; other currencies' 2025 rates left blank"
+ },
+ {
+  "sheet": "Currency Data",
+  "cell": "F34",
+  "old": null,
+  "new": 1,
+  "note": "USD/USD = 1 for 2025 so the widened lookup resolves; other currencies' 2025 rates left blank"
+ },
+ {
+  "sheet": "Financial Overview",
+  "cell": "F7",
+  "old": "=IFERROR(F6/D6-1,\"n/a\")",
+  "new": "=IFERROR(F6/E6-1,\"n/a\")",
+  "note": "F7 compared 2026 with 2024 (=F6/D6); corrected to prior year"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B2",
+  "old": null,
+  "new": "No - screened from memo and financials only; management call pending",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B3",
+  "old": null,
+  "new": "AgriWave Ltd, founded in Lagos in 2017, is a technology-enabled agricultural finance company. It provides short-term input loans, agronomic advisory, and market access solutions to over 350,000 smallholder farmers and agri-SMEs in Nigeria and Ghana, supported by 1,200 field officers.",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B4",
+  "old": null,
+  "new": "Low",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C4",
+  "old": null,
+  "new": "Provisional. The only public AHL agri investee in Nigeria is Suminter Nigeria (Agriculture (organic produce sourcing and export); Africa Private Equity News; Dealroom). Possible overlap in smallholder sourcing, not in input credit. Confirm against AHL's portfolio list.",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B5",
+  "old": "131",
+  "new": "AgriWave Ltd",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B6",
+  "old": null,
+  "new": "Agricultural finance",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C6",
+  "old": null,
+  "new": "Sector not stated as such; taken from the company's own description (Memo p.1).",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B7",
+  "old": null,
+  "new": "Yes - senior secured facility funding a short-term agri loan book fits AHL's working-capital debt (AHL Africa Credit Fund first-close announcements (AVCA member news; ImpactAlpha)). The $4m equity is outside AHL's products.",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B8",
+  "old": null,
+  "new": 6000000,
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C8",
+  "old": null,
+  "new": "Senior secured debt from use of proceeds (Memo p.3). Other statements: \"$10 million in senior debt\" (Memo p.1); \"$10 million in equity and senior secured debt\" (Memo p.3).",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B9",
+  "old": null,
+  "new": "Yes",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C9",
+  "old": "147",
+  "new": "Outcome metrics tracked annually: yield and income uplift, women and youth reached, produce marketed (Memo p.3). Self-reported; method not described.",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B10",
+  "old": null,
+  "new": "Yes, Adaptation",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C10",
+  "old": "150",
+  "new": "30% of loans finance climate-resilient inputs such as drought-resistant seed and solar irrigation (Memo p.3). Mitigation is not claimed; emissions impact of solar irrigation not stated.",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B11",
+  "old": null,
+  "new": "Yes",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C11",
+  "old": "153",
+  "new": "2X Criterion 5 (Products & Services): 60% of clients are women (Memo p.3); FIs that on-lend to individual women who are the majority of customers can align (2X Reference Guide, Feb 2024, p.67). Leadership criterion not assessable from documents. Alignment also needs Basic 2X ESG and Governance & Accountability (p.12).",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B12",
+  "old": null,
+  "new": "Nigeria",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C12",
+  "old": "147",
+  "new": "Largest market (Memo p.2). Other markets: Ghana Tier 1, Côte d’Ivoire Tier 1 per AHL's Country Gating Screen; the memo calls Ghana Tier 2 (Memo p.4).",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B13",
+  "old": null,
+  "new": "Maybe",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C13",
+  "old": "147",
+  "new": "Founded in Lagos in 2017 (Memo p.1); memo states the management team is 'fully in-market' (Memo p.4). Founders' nationality and residency are not stated. Confirm on the management call.",
+  "note": "comment"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "B15",
+  "old": null,
+  "new": "Yes",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "C15",
+  "old": "161",
+  "new": "Security offered: pledge over loan receivables and produce inventory (Memo p.3); collateral said to be realisable within 9 months (Memo p.4). Existing borrowings $2.0m at Dec 2024 from local banks; their security and ranking are not disclosed, so an inter-creditor agreement is needed. Pro forma asset coverage at Dec 2024 with $6m drawn and held in cash: (loan book 3,800 + cash 1,100 + 6,000) / (debt 2,000 + 6,000) = 1.36x.",
+  "note": "header field"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D23",
+  "old": null,
+  "new": null,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E23",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Blank (no information in the documents). No information provided in the documents regarding deal origination or referral source. No source cited. Would change: Information specifying the deal referral source or origination channel would allow scoring.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D24",
+  "old": null,
+  "new": 3,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E24",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 3: Per memo, unverified, mature management team (CEO, COO, CFO), incentivised via 15% staff/ESOP, with documented scope of responsibilities and more than one founder. Source: Memo p.2, Memo p.3. Would change: Independent verification of SLT responsibilities and incentivisation structures.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D25",
+  "old": null,
+  "new": 3,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E25",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 3: Per memo, unverified, senior management team is fully in-market. Source: Memo p.4. Would change: Evidence that any C-suite member operates outside the target market.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D26",
+  "old": null,
+  "new": 3,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E26",
+  "old": null,
+  "new": "Rule: SLT together 3+ years (> 2 years -> 3). Per memo, unverified (Memo p.2). Would change if any SLT member joined in the last 2 years.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D27",
+  "old": null,
+  "new": 3,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E27",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 3: Per memo, unverified, there are no adverse findings in recent media or stakeholder reviews regarding reputation. Source: Memo p.2. Would change: Adverse web search findings or character concerns regarding management or company.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D28",
+  "old": null,
+  "new": 3,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E28",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 3: Per memo, unverified, board includes two independent directors and investor representative, meets quarterly with formal charter and documented SLT responsibilities. Source: Memo p.2. Would change: Evidence of informal board operations or lack of documented governance structures.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D29",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E29",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 2: Per memo, unverified, reputable co-investor GreenFields Capital holds 25% equity, but fund size and dry powder details are not stated. Source: Memo p.3. Would change: Confirmation of investor dry powder and fund capacity would move score to 3.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D32",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E32",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 2: Per memo, unverified, company claims high client retention and 9-month crop cycles, but multi-year contract durations are not detailed. Source: Memo p.1. Would change: Audited data showing multi-year repeat purchase rates or long-term contracts would score 3.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D33",
+  "old": null,
+  "new": 3,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E33",
+  "old": null,
+  "new": "Rule: L3Y average USD revenue growth 37.7% (> 30% -> 3). FS p.1: 2022 29.2%, 2023 40.3%, 2024 43.7%. Accounts are in USD, so growth is in USD terms.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D34",
+  "old": null,
+  "new": 2,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E34",
+  "old": null,
+  "new": "Rule: audited 2024 PBT $1.4m (between $0.5m and $3m -> 2). FS p.1. Reaches 3 above $3m; the 2025 budget shows $2.15m.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D35",
+  "old": null,
+  "new": null,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E35",
+  "old": null,
+  "new": "Blank (no reliable information). Lending is the primary revenue stream, so AHL's NIM test applies, but the implied 2024 loan yield is 271% (check PB-01), so NIM can't be computed reliably. For reference, gross margin 44% (FS p.1-2) would score 3 on the non-financial test. Needs revenue by stream and loan pricing.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D36",
+  "old": null,
+  "new": 2,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E36",
+  "old": null,
+  "new": "Rule: 2024 PAT / (equity + borrowings) = 21.8% (17.5-30% -> 2). FS p.1-3. The memo's '$320,000 per $1m' (32%) does not tie to the audited figures (check CL-04).",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D37",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E37",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 2: Per memo, unverified, management clearly describes customer value proposition with yield and income uplifts, but SLT customer time tracking is not detailed. Source: Memo p.1, Memo p.3. Would change: Details on SLT time spent with customers and formal customer satisfaction tracking.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D38",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E38",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Capped 3 -> 2: barriers (exclusive contracts, proprietary scoring) are memo claims, not verified (rubric: unverified -> max 2). Model draft: Level 3: Per memo, unverified, defensible moat built on proprietary credit scoring, exclusive processor contracts, and a network of 1,200 field officers. Source: Memo p.4, Memo p.1. Would change: Evidence that core technology or agent model is easily replicated by competitors.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D41",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E41",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 2: Per memo, unverified, company has expansion plans to Côte d'Ivoire and weather insurance pilots, but market growth rates are not stated. Source: Memo p.2, Memo p.4. Would change: Data confirming high market growth rate and entry barriers would score 3.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D42",
+  "old": null,
+  "new": 2,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E42",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 2: Per memo, unverified, planned capital raise is $10 million ($6 million debt, $4 million equity), which falls between $5 million and $20 million. Source: Memo p.3. Would change: Credible plans to absorb over $20 million in debt capital over 3 years.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D43",
+  "old": null,
+  "new": 3,
+  "note": "Rule score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E43",
+  "old": null,
+  "new": "Rule: profitable (2024 PAT $1.2m) and debt to equity 0.57x, inside the ~3x level in AHL's key question. Retained earnings grew each audited year (FS p.3). Pro forma with the $6m facility: (2.0 + 6.0) / 3.5 = 2.3x.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "D44",
+  "old": null,
+  "new": 3,
+  "note": "Judgement score"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "E44",
+  "old": null,
+  "new": "DRAFT (analyst to confirm). Level 3: Per memo, unverified, essential agricultural finance services operating in multiple countries (Nigeria and Ghana), with expansion planned for Côte d'Ivoire. Source: Memo p.1. Would change: Restriction of operations to non-essential services or a single country.",
+  "note": "evidence"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A49",
+  "old": null,
+  "new": "KEY DD AREAS (generated from failed checks; see 'Exceptions & Sources')",
+  "note": "DD header"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A50",
+  "old": null,
+  "new": "1. Revenue by stream and loan pricing (rate, fees, tenor), to recompute yield and NIM on the loan book. (check PB-01)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A51",
+  "old": null,
+  "new": "2. Which EBITDA figure the auditor signed, and a reconciliation of reported EBITDA to the line items. (check PL-03)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A52",
+  "old": null,
+  "new": "3. Corrected forecast balance sheet (balance, subtotals and retained-earnings roll-forward). (check BS-08)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A53",
+  "old": null,
+  "new": "4. Movements in retained earnings not explained by profit (dividends, reserves, restatements). (check BS-09)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A54",
+  "old": null,
+  "new": "5. Audited cash-flow statements that reconcile to balance-sheet cash, with operating cash flow reported. (check CF-02)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A55",
+  "old": null,
+  "new": "6. Loan-book ageing, PAR30/90, restructured loans and write-offs; reason for non-current balances on short-tenor loans. (check PB-02)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A56",
+  "old": null,
+  "new": "7. Basis of the memo's capital-efficiency figure, which does not tie to the audited accounts. (check CL-04)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A57",
+  "old": null,
+  "new": "8. Confirmed funding ask: amount, instrument, tenor, currency and drawdown schedule. (check CL-02)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A58",
+  "old": null,
+  "new": "9. Forecast that includes the requested facility: drawdown, interest cost, loan-book growth and covenant headroom. (check PB-08)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A59",
+  "old": null,
+  "new": "10. Local-currency accounts and the translation rate used; currency of the loans and of the requested facility. (check PB-07)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A60",
+  "old": null,
+  "new": "11. Tax computations and any incentives or losses explaining the gap to the statutory rate. (check PB-04)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A61",
+  "old": null,
+  "new": "12. Auditor independence where a senior manager previously worked at the audit firm. (check CL-08)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A62",
+  "old": null,
+  "new": "13. Evidence for marketed volumes (sales records, processor invoices) and the terms of offtake contracts. (check PB-05)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A63",
+  "old": null,
+  "new": "14. Loan book by country and the plan for new markets. (check CL-03)",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A64",
+  "old": null,
+  "new": "15. Security: perfection of pledges over farmer-level receivables and produce inventory in Nigeria and Ghana; existing lenders' security and inter-creditor terms.",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A65",
+  "old": null,
+  "new": "16. Independent background and media checks on the company, founders and SLT (memo states none found; not independently verified).",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A66",
+  "old": null,
+  "new": "17. 2X: Basic 2X ESG (E&S management system incl. GBVH) and Governance & Accountability evidence; women in senior management and on the board.",
+  "note": "DD item"
+ },
+ {
+  "sheet": "TMS Assessment",
+  "cell": "A67",
+  "old": null,
+  "new": "18. Row 23: information needed to score",
+  "note": "DD item"
+ }
+]

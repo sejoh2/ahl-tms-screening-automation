@@ -85,5 +85,5 @@ def test_auth_is_off_by_default(monkeypatch):
     monkeypatch.delenv("AUTH_ENABLED", raising=False)
     c = TestClient(app)
     assert c.get("/api/runs").status_code == 200
-    assert c.get("/api/me").json() == {"auth": False, "user": None, "demo_mode": False}
+    assert c.get("/api/me").json() == {"auth": False, "user": None, "demo_mode": False, "n8n_url": "http://localhost:5678"}
     assert c.get("/login", follow_redirects=False).status_code in (302, 307)

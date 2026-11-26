@@ -1,0 +1,32 @@
+{
+ "26": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: SLT together 3+ years (> 2 years -> 3). Per memo, unverified (Memo p.2). Would change if any SLT member joined in the last 2 years."
+ },
+ "33": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: L3Y average USD revenue growth 37.7% (> 30% -> 3). FS p.1: 2022 29.2%, 2023 40.3%, 2024 43.7%. Accounts are in USD, so growth is in USD terms."
+ },
+ "34": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: audited 2024 PBT $1.4m (between $0.5m and $3m -> 2). FS p.1. Reaches 3 above $3m; the 2025 budget shows $2.15m."
+ },
+ "35": {
+  "score": null,
+  "type": "Rule",
+  "comment": "Blank (no reliable information). Lending is the primary revenue stream, so AHL's NIM test applies, but the implied 2024 loan yield is 271% (check PB-01), so NIM can't be computed reliably. For reference, gross margin 44% (FS p.1-2) would score 3 on the non-financial test. Needs revenue by stream and loan pricing."
+ },
+ "36": {
+  "score": 2,
+  "type": "Rule",
+  "comment": "Rule: 2024 PAT / (equity + borrowings) = 21.8% (17.5-30% -> 2). FS p.1-3. The memo's '$320,000 per $1m' (32%) does not tie to the audited figures (check CL-04)."
+ },
+ "43": {
+  "score": 3,
+  "type": "Rule",
+  "comment": "Rule: profitable (2024 PAT $1.2m) and debt to equity 0.57x, inside the ~3x level in AHL's key question. Retained earnings grew each audited year (FS p.3). Pro forma with the $6m facility: (2.0 + 6.0) / 3.5 = 2.3x."
+ }
+}

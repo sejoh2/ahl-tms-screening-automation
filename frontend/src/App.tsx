@@ -1,6 +1,6 @@
 import { NavLink, Route, Routes } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { api, N8N_URL, WORKFLOW_ID } from "./lib/api";
+import { api, N8N_URL, setN8nUrl, WORKFLOW_ID } from "./lib/api";
 import ScreeningsPage from "./pages/ScreeningsPage";
 import NewScreeningPage from "./pages/NewScreeningPage";
 import RunPage from "./pages/RunPage";
@@ -9,6 +9,7 @@ import { useState } from "react";
 
 export default function App() {
   const me = useQuery({ queryKey: ["me"], queryFn: api.me, staleTime: Infinity });
+  setN8nUrl(me.data?.n8n_url);
   const health = useQuery({ queryKey: ["health"], queryFn: () => api.health(), refetchInterval: 30_000 });
   const [menu, setMenu] = useState(false);
   const demo = me.data?.demo_mode;
@@ -28,7 +29,7 @@ export default function App() {
           <NavLink to="/system">System{running > 0 && <span className="count live" title="Running now">{running}</span>}</NavLink>
         </nav>
         <div className="side-foot">
-          <a href={`${N8N_URL}/workflow/${WORKFLOW_ID}`} target="_blank" rel="noopener">Workflow in n8n</a>
+          {!demo && <a href={`${N8N_URL}/workflow/${WORKFLOW_ID}`} target="_blank" rel="noopener">Workflow in n8n</a>}
           <span className="engine-state">
             <i className={health.data?.engine.ok ? "up" : health.isError ? "down" : ""} />
             {health.isError ? "Engine unreachable" : `Engine ${health.data?.engine.version ?? ""}`}

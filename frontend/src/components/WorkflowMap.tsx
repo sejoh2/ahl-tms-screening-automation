@@ -73,7 +73,7 @@ function output(id: string, d: RunDetail): string {
   }
 }
 
-export default function WorkflowMap({ d }: { d: RunDetail }) {
+export default function WorkflowMap({ d, demo = false }: { d: RunDetail; demo?: boolean }) {
   const st = states(d);
   const [sel, setSel] = useState<string>(() => Object.entries(st).find(([, v]) => v.state === "work" || v.state === "fail")?.[0] ?? "gate");
   const [hover, setHover] = useState<string | null>(null);
@@ -89,8 +89,9 @@ export default function WorkflowMap({ d }: { d: RunDetail }) {
       <header className="panel-head">
         <h2>How this run moved through the workflow</h2>
         <div className="actions">
+          {demo ? <span className="quiet">n8n runs on the full system, not in this read-only copy</span> : <>
           <a href={`${N8N_URL}/workflow/${WORKFLOW_ID}`} target="_blank" rel="noopener">Open the workflow in n8n</a>
-          {exec && <a href={`${N8N_URL}/workflow/${WORKFLOW_ID}/executions/${exec}`} target="_blank" rel="noopener">Open this run in n8n</a>}
+          {exec && <a href={`${N8N_URL}/workflow/${WORKFLOW_ID}/executions/${exec}`} target="_blank" rel="noopener">Open this run in n8n</a>}</>}
         </div>
       </header>
       <div className="wf-canvas">
