@@ -1,10 +1,14 @@
 """Record the demo video (no audio, burned-in subtitles) with Playwright.
 
-Usage: python scripts/record_demo.py
-Needs the stack running (docker compose up -d) and the deliverable run in output/runs.
+Usage, local stack (docker compose up -d):
+    python scripts/record_demo.py
+Usage, hosted copy on Render:
+    DEMO_APP_URL=https://ahl-tms-engine.onrender.com DEMO_N8N_URL=https://ahl-tms-n8n.onrender.com
+    DEMO_LIVE_RUN=<run id> DEMO_LIVE_TEXT="..." python scripts/record_demo.py
 Writes docs/video/AHL_TMS_demo.mp4 and AHL_TMS_demo.srt. Page loads are cut out of the video.
 n8n is signed in before recording starts (login read from .env), so the sign-in page is never filmed.
 """
+import os
 import re
 import shutil
 import subprocess
@@ -15,10 +19,11 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "video"
-APP = "http://localhost:8000"
-N8N = "http://localhost:5678"
+APP = os.environ.get("DEMO_APP_URL", "http://localhost:8000").rstrip("/")
+N8N = os.environ.get("DEMO_N8N_URL", "http://localhost:5678").rstrip("/")
 RUN = "20261126T082426Z-14e1636a"
-LIVE_RUN = "20261126T085901Z-14e1636a"
+LIVE_RUN = os.environ.get("DEMO_LIVE_RUN", "20261126T085901Z-14e1636a")
+LIVE_TEXT = os.environ.get("DEMO_LIVE_TEXT", "This one went end to end in about 2 minutes.")
 W, H = 1440, 900
 FPS = 25
 
@@ -182,7 +187,7 @@ def main():
 
         r.goto(f"{APP}/runs/{LIVE_RUN}")
         jump_to(page, ".wf-node", 260)
-        r.say("In the web app, each run shows the same workflow live. This one went end to end in about 2 minutes. Hover a step to see what it did.")
+        r.say(f"In the web app, each run shows the same workflow live. {LIVE_TEXT} Hover a step to see what it did.")
         nodes = page.locator(".wf-node")
         for i in [0, 2, 4, 6, 8]:
             if nodes.count() > i:

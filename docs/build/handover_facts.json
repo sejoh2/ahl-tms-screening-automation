@@ -1,7 +1,7 @@
 {
  "repo_url": "https://github.com/sejoh2/ahl-tms-screening-automation",
  "checks_total": "142",
- "tests": "31",
+ "tests": "35",
  "quotes": "94/94",
  "numbers": "360/360",
  "checks_line": "142 checks: 94 passed, 37 failed (High 17, Medium 14, Low 6), 11 for information",

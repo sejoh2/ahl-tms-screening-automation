@@ -98,7 +98,7 @@ def mount(app: FastAPI) -> None:
         runs = [_summary(m) for m in _all_meta()]
         out = {
             "engine": {"ok": True, "version": __version__},
-            "n8n": {"ok": n8n_ok, "url": "http://localhost:5678", "detail": n8n_detail},
+            "n8n": {"ok": n8n_ok, "url": os.environ.get("N8N_PUBLIC_URL", "http://localhost:5678").rstrip("/"), "detail": n8n_detail},
             "template": {"sha256": config.field_map()["template"]["sha256"][:12], "file": config.field_map()["template"]["file"]},
             "models": gemini.models(),
             "runs": {"total": len(runs), "failed": sum(r["status"] == "FAILED" for r in runs),
@@ -167,7 +167,7 @@ def mount(app: FastAPI) -> None:
         except urllib.error.HTTPError as e:
             raise HTTPException(502, f"n8n returned HTTP {e.code}. Is the workflow published?") from e
         except Exception as e:  # noqa: BLE001
-            raise HTTPException(503, f"n8n is not reachable ({type(e).__name__}). Start it with docker compose up -d.") from e
+            raise HTTPException(503, f"n8n is not reachable ({type(e).__name__}). If it was asleep it is starting now; try again in a minute. Locally: docker compose up -d.") from e
         if not resp.get("run_id"):
             raise HTTPException(502, f"n8n did not return a run id: {str(resp)[:200]}")
         return {"run_id": resp["run_id"]}

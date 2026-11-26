@@ -1,9 +1,11 @@
 # Screen recording script (3 minutes)
 
+The submitted video, [docs/video/AHL_TMS_demo.mp4](video/AHL_TMS_demo.mp4), was recorded from the hosted copy with `scripts/record_demo.py`: about 2.5 minutes, subtitles burned in, no audio. This script is for recording the same walk-through by hand, with voice.
+
 ## Before recording
 
 - Run `docker compose up -d`. Open three browser tabs:
-  1. the web app at http://localhost:8000 (signed in);
+  1. the web app at http://localhost:8000 (no login);
   2. the n8n workflow at http://localhost:5678 (open "AHL TMS screening");
   3. the GitHub repo or VS Code at `.claude/skills/`.
 - In the web app, open the finished AgriWave run so it is one click away.

@@ -27,7 +27,7 @@ export default function SystemPage({ demo }: { demo: boolean }) {
             <tbody>
               {row("Engine", "Checks, scoring, the template writer and this app", h.engine.ok, `Version ${h.engine.version}.`)}
               {!demo && row("n8n workflow", "Runs each screening step by step", h.n8n.ok, h.n8n.ok
-                ? <a href={h.n8n.url} target="_blank" rel="noopener">Open n8n</a> : <>Can't be reached. Start it with <code>docker compose up -d</code>.</>)}
+                ? <a href={h.n8n.url} target="_blank" rel="noopener">Open n8n</a> : <>Not answering. On the hosted copy it may be waking up (about a minute; this check wakes it). Locally: <code>docker compose up -d</code>.</>)}
               {row("AHL template", "The TMS workbook that gets filled in", true, `${h.template.file}, fingerprint ${h.template.sha256}.`)}
               {row("Gemini", "Reads the documents and drafts judgement scores", h.gemini ? h.gemini.probes.some((p) => / ok /.test(p)) : null,
                 h.gemini ? `Using ${h.gemini.selected}. ${h.gemini.probes.join("; ")}.` : `Tried in this order: ${h.models.join(", ")}.`)}

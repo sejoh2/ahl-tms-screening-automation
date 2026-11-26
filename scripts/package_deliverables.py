@@ -27,6 +27,8 @@ files = {
     ROOT / "docs" / "Handover_Note.docx": "Handover_Note.docx",
     ROOT / "docs" / "Handover_Note.pdf": "Handover_Note.pdf",
     ROOT / "docs" / "recording_script.md": "Recording_script.md",
+    ROOT / "docs" / "video" / "AHL_TMS_demo.mp4": "AHL_TMS_demo.mp4",
+    ROOT / "docs" / "video" / "AHL_TMS_demo.srt": "AHL_TMS_demo.srt",
 }
 summary = {k: meta.get(k) for k in ("run_id", "status", "started_utc", "finished_utc", "timings_ms", "metrics", "model_probe")}
 summary["llm_calls"] = [{k: c.get(k) for k in ("call", "model", "via", "tokens", "duration_ms")} for c in meta.get("llm_calls", [])]
@@ -57,6 +59,8 @@ what = {
     "Handover_Note.docx": "Handover note, 2 pages (Word)",
     "Handover_Note.pdf": "Handover note, 2 pages (PDF)",
     "Recording_script.md": "Script for the 3-minute screen recording",
+    "AHL_TMS_demo.mp4": "Screen recording, about 2.5 minutes, subtitles burned in, no audio (recorded from the hosted copy on Render)",
+    "AHL_TMS_demo.srt": "Subtitles for the recording, as a separate file",
     "run_summary.json": "Models used, timings and quality metrics for this run",
 }
 for name, h in rows:

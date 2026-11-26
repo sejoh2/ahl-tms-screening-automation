@@ -48,16 +48,20 @@ flowchart TB
 
 ## Hosting
 
-The full system runs locally with Docker Compose. For reviewers, a **read-only demo** of the web app can be hosted on Render's free tier (`DEMO_MODE=1`). It has AgriWave's results pre-loaded, accepts no uploads, and makes no Gemini calls.
+The full system runs locally with Docker Compose, and the same system is hosted on Render's free tier as two web services, deployed by `scripts/render_deploy.py` through the Render API:
 
-The full system, with n8n, is not hosted on Render free, because ([Render free tier](https://render.com/articles/platforms-with-a-real-free-tier-for-developers-in-2026)):
+| Service | Image | What it runs |
+|---|---|---|
+| `ahl-tms-engine` | `engine/Dockerfile` | Web app and engine. Starts with the AgriWave results (`SEED_RUNS=1`) |
+| `ahl-tms-n8n` | `n8n/render/Dockerfile` | n8n 2.46.6 with both workflows built in |
 
-- free services have no persistent disk, so n8n would lose its workflows, credentials and history whenever Render restarts the service;
-- free Postgres is deleted after 30 days, and 512 MB of RAM is tight for n8n;
-- free services sleep after 15 minutes idle, so the first visit takes about a minute;
-- a public upload page would let anyone spend the Gemini quota. Demo mode removes uploads.
+The free tier shaped three choices ([Render free tier](https://render.com/docs/free)):
 
-Running the full system online needs a paid Render plan (or similar) with a persistent disk, plus a paid Gemini project.
+- **No persistent disk.** n8n would lose its credential, workflows and owner login on every restart, so its start script (`n8n/render/start.sh`) imports the Gemini credential from an environment variable, imports and publishes both workflows, and creates the owner login each time it boots. Runs made on the hosted copy and n8n's execution history are lost when Render restarts a service; the AgriWave results come back because they are seeded.
+- **512 MB of RAM.** n8n used 760 MB with default settings. With task runners off (the workflows have no Code nodes) and Node's heap capped at 320 MB it settled at about 375 MB under a 512 MB limit in a local test.
+- **Services sleep after 15 minutes idle.** The first visit takes about a minute. Opening the web app checks n8n's health, which wakes n8n before a screening is started.
+
+The two services call each other over their public HTTPS addresses. There is no login (`AUTH_ENABLED=0`, a choice for this test case), so anyone with the address can start a screening and use the Gemini quota. For real deal data: switch the login on, use a paid Gemini project (free-tier prompts may be used by Google), and move to a plan with a persistent disk.
 
 ## What it found on AgriWave
 

@@ -62,3 +62,16 @@
 1. Create a new key in Google AI Studio (or the Cloud console for a paid project).
 2. Update `.env`, then `docker compose up -d tms-engine` and `python scripts/setup_n8n.py` (re-imports the credential).
 3. Revoke the old key.
+4. Hosted copy: run `python scripts/render_deploy.py` again; it copies the new key to both Render services and redeploys.
+
+## 8. Hosted copy on Render
+
+| | |
+|---|---|
+| Web app | https://ahl-tms-engine.onrender.com |
+| n8n | https://ahl-tms-n8n.onrender.com (login in `.env`: `N8N_OWNER_EMAIL` / `N8N_OWNER_PASSWORD`) |
+
+- Deploy or update: put `RENDER_API_KEY` in `.env`, push to `main`, then `python scripts/render_deploy.py`. It finds both services by name, sets their environment variables from `.env` (secrets are never printed) and waits until both deploys are live.
+- After 15 idle minutes both services sleep. Open the web app first and wait for "Engine" to show in the sidebar; that also wakes n8n.
+- A restart clears runs made on the hosted copy and n8n's execution history (no persistent disk on the free plan). The AgriWave results are seeded back on start. Download any workbook you want to keep.
+- Logs: Render dashboard, service, Logs. n8n prints "n8n owner account ready" once its start script has finished.
