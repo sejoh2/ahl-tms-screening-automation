@@ -116,11 +116,13 @@ def main():
     set_env(n8n, {
         "PORT": "5678",
         "N8N_PORT": "5678",
-        "GEMINI_API_KEY": E["GEMINI_API_KEY"],
+        # The image holds the credential with a placeholder; n8n applies the real key from this at run time.
+        "CREDENTIALS_OVERWRITE_DATA": json.dumps({"httpHeaderAuth": {"name": "x-goog-api-key", "value": E["GEMINI_API_KEY"]}}),
         "N8N_OWNER_EMAIL": E["N8N_OWNER_EMAIL"],
         "N8N_OWNER_PASSWORD": E["N8N_OWNER_PASSWORD"],
         "TMS_ENGINE_URL": engine_url,
         "WEBHOOK_URL": n8n_url + "/",
+        "N8N_WEBHOOK_URL": n8n_url + "/",
         "N8N_EDITOR_BASE_URL": n8n_url + "/",
         "N8N_PROXY_HOPS": "1",
         "N8N_BLOCK_ENV_ACCESS_IN_NODE": "false",
