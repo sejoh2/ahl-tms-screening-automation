@@ -8,11 +8,11 @@
 | 2 | `cp .env.example .env` and set `GEMINI_API_KEY` (paid project for real data, see [data-handling](data-handling.md)) | — |
 | 3 | `docker compose up -d --build` | `curl localhost:8000/health` returns `"ok": true` |
 | 4 | `python scripts/setup_n8n.py` | Prints the n8n and web app URLs. The local login is in `.env` (`N8N_OWNER_EMAIL`, `N8N_OWNER_PASSWORD`) |
-| 5 | Open http://localhost:5678, log in, open "AHL TMS screening" | 14 nodes; the workflow shows as published |
+| 5 | Open http://localhost:5678, log in, open "AHL TMS screening" | 17 nodes; the workflow shows as published. Only needed to inspect the workflow; the web app starts it |
 
 ## 2. Screening a deal
 
-1. Open **http://localhost:8000** and sign in (`APP_USERNAME` / `APP_PASSWORD` in `.env`).
+1. Open **http://localhost:8000**. There is no login (`AUTH_ENABLED=0`; set it to 1 to require `APP_USERNAME` / `APP_PASSWORD`).
 2. Choose **New screening**, add the memo PDF and the financial statements PDF, then press **Start screening**.
 3. The run page shows each stage as it happens (2–4 minutes; longer when Gemini is busy). If a stage fails, press **Resume run**: it continues from the last saved step.
 4. Read the **Exceptions** tab first (High items), then **Risk matrix**, **Sources** and **DD areas**. Download the workbook from the run page; the same exceptions are on its **Exceptions & Sources** sheet. Work through the High items first. Each one names the source page and the next step.

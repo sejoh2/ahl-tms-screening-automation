@@ -12,7 +12,7 @@ The documents are deliberately inconsistent. The memo's claims disagree with the
 
 ```mermaid
 flowchart TB
-  U[Analyst in a browser] -->|login, upload two PDFs| W[Web app<br/>localhost:8000]
+  U[Analyst in a browser] -->|upload two PDFs| W[Web app<br/>localhost:8000]
   W -->|start screening: webhook| N[n8n workflow<br/>localhost:5678]
   N -->|1. PDFs| E1[Engine: create run, read page text]
   N -->|2. two calls in parallel| G[Gemini API]
@@ -25,7 +25,7 @@ flowchart TB
   N -.->|any failure| H[n8n error workflow] -.-> X
 ```
 
-- **The web app** is what analysts use. It handles login, upload, live progress, results, downloads, resuming failed runs, and system health.
+- **The web app** is what analysts use. It handles upload, live progress, results, downloads, resuming failed runs, and system health.
 - **n8n** runs the process: it calls Gemini (with retries and a fallback branch), calls the engine at each step, routes on the result, and logs failures through an error workflow.
 - **Gemini** reads the PDFs and drafts judgement scores. It never computes a ratio or a score that goes into the template.
 - **The engine** (Python) does everything that involves a number. It verifies each quote and number against the PDF text, runs the checks, scores the rows AHL defines numerically, caps judgement scores the documents don't support, and writes AHL's template without breaking it.
@@ -42,13 +42,13 @@ flowchart TB
 | Web app | **React 18 + TypeScript + Vite**, TanStack Query, React Router; built to static files the engine serves | The standard way to build a maintainable web app: typed API client, routing with real URLs, cached data fetching with polling while a run is live, loading, empty and error states, toasts, a confirm dialog and an upload with progress. A multi-stage Docker build compiles it, so there is still one container to run |
 | Login | **Optional** signed session cookie (HMAC-SHA256), off by default (`AUTH_ENABLED=0`) | The case study uses fictitious data, so no login is needed. The code is kept so a login can be switched on before real deal data is used, with no code change |
 | Recalculation check | **LibreOffice** (headless, Docker) | There was no Excel on the build machine. LibreOffice opens the filled template, recalculates every formula and proves none returns an error |
-| Tests | **pytest** (31 tests) with recorded model output | Tests run offline and give the same result every time. They cover extraction mapping, citation checks, every tie-out, scoring, caps, template integrity, resume and the API |
+| Tests | **pytest** (35 tests) with recorded model output | Tests run offline and give the same result every time. They cover extraction mapping, citation checks, every tie-out, scoring, caps, template integrity, resume and the API |
 | Packaging | **Docker Compose** | One command starts n8n and the engine with the same versions everywhere |
 | Source control | **GitHub**, private repository | The template is AHL's and the data is a test case, so the repo stays private until access is granted |
 
 ## Hosting
 
-The full system runs locally with Docker Compose. For reviewers, a **read-only demo** of the web app can be hosted on Render's free tier (`DEMO_MODE=1`). It has AgriWave's results pre-loaded, sits behind a login, and makes no Gemini calls.
+The full system runs locally with Docker Compose. For reviewers, a **read-only demo** of the web app can be hosted on Render's free tier (`DEMO_MODE=1`). It has AgriWave's results pre-loaded, accepts no uploads, and makes no Gemini calls.
 
 The full system, with n8n, is not hosted on Render free, because ([Render free tier](https://render.com/articles/platforms-with-a-real-free-tier-for-developers-in-2026)):
 

@@ -4,7 +4,7 @@
 
 | Component | Runs as | Responsibility |
 |---|---|---|
-| Web app | Served by the engine, `localhost:8000` | Login, upload, live progress, results (score, exceptions, risk matrix, TMS fields, DD areas, financials, sources, run log), downloads, resume, system health |
+| Web app | Served by the engine, `localhost:8000` | Upload, live progress, results (score, exceptions, risk matrix, TMS fields, DD areas, financials, sources, run log), downloads, resume, system health |
 | n8n 2.46.6 | Docker, `localhost:5678` | Webhook started by the web app, calls to Gemini (visible, with retries and an engine fallback branch), routing on status, error workflow |
 | tms-engine 1.0.0 | Docker (Python 3.12, FastAPI), `localhost:8000` | Builds Gemini requests, verifies answers, runs checks and rule-based scores, writes the template, logs runs |
 | Gemini API | Google | `gemini-3.8-flash` (fallbacks: `gemini-3.6-flash`, `gemini-flash-latest`, `gemini-3.5-flash`) |

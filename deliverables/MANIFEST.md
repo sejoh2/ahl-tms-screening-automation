@@ -9,7 +9,7 @@ Score 81.7% (Actively cultivate relationship); quotes 94/94, numbers 360/360; fa
 | AgriWave_exceptions.csv | Failed and informational checks, High first, with sources | `81517128b66590db` |
 | n8n_AHL_TMS_Screening.workflow.json | Exported n8n workflow (import via Workflows > Import from file) | `d2c21d5bafa7dc0e` |
 | n8n_AHL_TMS_Screening_Error_Handler.workflow.json | Exported n8n error workflow (logs failed runs) | `5227f97d66856054` |
-| Handover_Note.docx | Handover note, 2 pages (Word) | `81e35a0a8e2611e4` |
-| Handover_Note.pdf | Handover note, 2 pages (PDF) | `131cc81c8472bc58` |
+| Handover_Note.docx | Handover note, 2 pages (Word) | `16717c441654f16f` |
+| Handover_Note.pdf | Handover note, 2 pages (PDF) | `5f339e923c7e7a2b` |
 | Recording_script.md | Script for the 3-minute screen recording | `6f2b861922776532` |
 | run_summary.json | Models used, timings and quality metrics for this run | `f67333c04b228380` |

@@ -18,7 +18,7 @@ Built for the AHL Data & Automation Analyst case study (AgriWave Ltd, fictitious
 
 ```mermaid
 flowchart LR
-  W[Web app with login<br/>upload memo + financials] --> N[n8n webhook] --> B[Engine: intake<br/>hash, page text]
+  W[Web app<br/>upload memo + financials] --> N[n8n webhook] --> B[Engine: intake<br/>hash, page text]
   B --> C1[Gemini: facts<br/>value + page + quote]
   B --> C2[Gemini: financial tables]
   C1 --> D[Engine: verify<br/>citations, 142 checks,<br/>rule-based scores]
@@ -45,7 +45,7 @@ docker compose up -d --build         # engine :8000, n8n :5678
 python scripts/setup_n8n.py          # owner login, Gemini credential, imports and publishes workflows
 ```
 
-Open **http://localhost:8000**, sign in (`APP_USERNAME` / `APP_PASSWORD` from `.env`), choose **New screening** and upload the two PDFs. The run page shows each stage live; when it finishes you get the score, exceptions, risk matrix, financials, sources and the workbook download. n8n (http://localhost:5678) does the orchestration behind the web app.
+Open **http://localhost:8000** (no login), choose **Start a screening** and upload the two PDFs. The run page shows each stage live; when it finishes you get the score, exceptions, risk matrix, financials, sources and the workbook download. n8n (http://localhost:5678) does the orchestration behind the web app.
 
 The web app's source is in `frontend/` (React + TypeScript + Vite). For UI work: `cd frontend && npm ci && npm run dev` (proxies the API to the engine on :8000); `npm run build` writes the static app the engine serves.
 
