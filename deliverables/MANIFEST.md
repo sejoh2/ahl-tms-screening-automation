@@ -12,6 +12,6 @@ Score 81.7% (Actively cultivate relationship); quotes 94/94, numbers 360/360; fa
 | Handover_Note.docx | Handover note, 2 pages (Word) | `4a91c3d6575786ce` |
 | Handover_Note.pdf | Handover note, 2 pages (PDF) | `4c3ce2db5fe1f480` |
 | Recording_script.md | Script for the 3-minute screen recording | `396e9dc4e1961a35` |
-| AHL_TMS_demo.mp4 | Screen recording, about 2.5 minutes, subtitles burned in, no audio (recorded from the hosted copy on Render) | `422d970639017c08` |
-| AHL_TMS_demo.srt | Subtitles for the recording, as a separate file | `fb47621de0377a4c` |
+| AHL_TMS_demo.mp4 | Screen recording, about 2.5 minutes, subtitles burned in, no audio (recorded from the hosted copy on Render) | `08b8c6c4ddf0c768` |
+| AHL_TMS_demo.srt | Subtitles for the recording, as a separate file | `c6cd7e1cfdd66641` |
 | run_summary.json | Models used, timings and quality metrics for this run | `f67333c04b228380` |
