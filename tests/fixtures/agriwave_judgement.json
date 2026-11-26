@@ -1,0 +1,212 @@
+{
+ "rows": [
+  {
+   "row": 23,
+   "score": null,
+   "basis": "0 information provided in the documents regarding deal origination or referral source.",
+   "evidence": [],
+   "would_change": "Information detailing the referral source or origination channel."
+  },
+  {
+   "row": 24,
+   "score": 3,
+   "basis": "3 senior leaders with 12 to 15 years experience, staff ESOP incentive pool, and documented responsibilities, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "AgriWave is led by CEO Amina Njoroge, whose 15 years in agri-finance (including a decade at Equity Bank) have shaped the company’s strategic direction."
+    },
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "COO Samuel Otieno brings 12 years of agri-tech experience, while CFO Fatima Said, formerly of KPMG, oversees financial discipline and reporting."
+    },
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "Quarterly board meetings are held, and the company maintains a formal charter and documented responsibilities for the senior team."
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "AgriWave is structured as a private limited company, with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+    }
+   ],
+   "would_change": "Identification of key management competency gaps, unincentivised leadership, or undocumented responsibilities."
+  },
+  {
+   "row": 25,
+   "score": 3,
+   "basis": "3 senior management team members are fully in-market, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "The management team is fully in-market, and the business model is designed for multi-country scalability."
+    }
+   ],
+   "would_change": "Evidence that any c-suite executive is based outside operating markets."
+  },
+  {
+   "row": 27,
+   "score": 3,
+   "basis": "0 adverse findings reported in recent media or stakeholder reviews, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "AgriWave’s reputation is strong, with no adverse findings in recent media or stakeholder reviews."
+    }
+   ],
+   "would_change": "Public records or web searches revealing integrity or reputational issues."
+  },
+  {
+   "row": 28,
+   "score": 3,
+   "basis": "3 non-executives on the board, including 2 independents and 1 institutional investor, with quarterly meetings and documented charter, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "with a board comprising two independent directors, an investor representative from GreenFields Capital, and the founders."
+    },
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "Quarterly board meetings are held, and the company maintains a formal charter and documented responsibilities for the senior team."
+    }
+   ],
+   "would_change": "Evidence of an informal board, missing charters, or lack of independent directors."
+  },
+  {
+   "row": 29,
+   "score": 2,
+   "basis": "2 institutional stakeholders present, including 25% Series B shareholder GreenFields Capital and local banks, but investor dry powder is unstated, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "AgriWave is structured as a private limited company, with ownership split between the founding team (60%), GreenFields Capital (25%, Series B), and staff/ESOP (15%)."
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "The company has no overdue debt and maintains relationships with reputable local banks."
+    }
+   ],
+   "would_change": "Confirmation of investor dry powder scale or fund end-of-life status."
+  },
+  {
+   "row": 32,
+   "score": 2,
+   "basis": "2 seasonal cycles per year with 9-month loans and claimed high retention, but multi-year repeat purchase data is unquantified, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "Loan tenors average 9 months, reflecting crop production cycles."
+    },
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "This model has enabled high client retention, strong repayment discipline, and steady loan book growth."
+    }
+   ],
+   "would_change": "Data demonstrating multi-year client retention rates or high borrower churn."
+  },
+  {
+   "row": 37,
+   "score": 2,
+   "basis": "2 reported impact metrics show 60% of clients increase yields and 55% increase incomes, but SLT customer time is unstated, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "60% of clients report yield increases above 20%"
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "55% report income growth exceeding 15%"
+    }
+   ],
+   "would_change": "Documented tracking of customer satisfaction and time spent by SLT with customers."
+  },
+  {
+   "row": 38,
+   "score": 2,
+   "basis": "2 key differentiators cited, including 4 processor off-take contracts and 1,200 field officers, but regulatory barriers are absent, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "The business is supported by an agent network of 1,200 field officers who originate loans, perform due diligence, and assist with produce collection."
+    },
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "AgriWave’s recurring revenue, exclusive processor contracts, and proprietary credit scoring create a defensible competitive moat."
+    }
+   ],
+   "would_change": "Evidence of regulatory exclusivity, high capital barriers, or easily replicated operating model."
+  },
+  {
+   "row": 41,
+   "score": 2,
+   "basis": "2 expansion targets identified, entering Cote d'Ivoire and piloting weather insurance across 45 million smallholders, but market growth rate is unevidenced, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 2,
+     "quote": "The company expanded to Ghana in 2023 and is planning to enter Côte d’Ivoire in 2026, leveraging its scalable loan underwriting and produce-collection infrastructure."
+    },
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "The market opportunity is substantial: Nigeria alone has 38 million smallholders, with Ghana and Côte d’Ivoire adding another 7 million."
+    }
+   ],
+   "would_change": "Independent research verifying market growth rates and structural entry barriers."
+  },
+  {
+   "row": 42,
+   "score": 2,
+   "basis": "10 million dollars in total capital sought, comprising 6 million dollars in debt and 4 million dollars in equity, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "AgriWave is seeking $10 million in equity and senior secured debt, primarily to expand its short-term agricultural loan book."
+    },
+    {
+     "doc": "MEMO",
+     "page": 3,
+     "quote": "Senior secured debt -- $6 million for loan book expansion (seasonal agricultural credit)"
+    }
+   ],
+   "would_change": "Documented plans to absorb 20 million dollars or more in debt capital."
+  },
+  {
+   "row": 44,
+   "score": 3,
+   "basis": "2 countries of operation in essential food and agriculture inputs and produce offtake, with 45 million addressable smallholders, per memo, unverified.",
+   "evidence": [
+    {
+     "doc": "MEMO",
+     "page": 1,
+     "quote": "serves more than 350,000 farmers across Nigeria and Ghana through a model that integrates digital credit, agronomic advisory, and produce offtake."
+    },
+    {
+     "doc": "MEMO",
+     "page": 4,
+     "quote": "The market opportunity is substantial: Nigeria alone has 38 million smallholders, with Ghana and Côte d’Ivoire adding another 7 million."
+    }
+   ],
+   "would_change": "Restriction of business operations to non-essential goods or a single country."
+  }
+ ],
+ "business_description": "AgriWave Ltd is a technology-enabled agricultural finance company founded in Lagos in 2017. It provides short-term input loans, agronomic advisory, and produce offtake solutions to over 350,000 smallholder farmers and agri-SMEs across Nigeria and Ghana, supported by a network of 1,200 field officers.",
+ "sector": "technology-enabled agricultural finance",
+ "customer_value_proposition": "A model that integrates digital credit, agronomic advisory, and produce offtake, providing short-term input loans and market access solutions."
+}

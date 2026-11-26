@@ -1,0 +1,318 @@
+{
+ "type": "object",
+ "properties": {
+  "memo_selected_financials": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string"
+     },
+     "values": {
+      "type": "array",
+      "items": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "doc": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "label",
+     "values",
+     "doc",
+     "page",
+     "quote"
+    ]
+   }
+  },
+  "financials": {
+   "type": "object",
+   "properties": {
+    "units": {
+     "type": "object",
+     "properties": {
+      "value": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "doc": {
+       "type": "string"
+      },
+      "page": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "quote": {
+       "type": "string"
+      },
+      "found": {
+       "type": "boolean"
+      }
+     },
+     "required": [
+      "value",
+      "doc",
+      "page",
+      "quote",
+      "found"
+     ]
+    },
+    "years": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Column headings as printed, e.g. 2021 ... 2025F"
+    },
+    "income_statement": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "values": {
+        "type": "array",
+        "items": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "doc": {
+        "type": "string"
+       },
+       "page": {
+        "type": "integer"
+       },
+       "quote": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "label",
+       "values",
+       "doc",
+       "page",
+       "quote"
+      ]
+     }
+    },
+    "balance_sheet": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "values": {
+        "type": "array",
+        "items": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "doc": {
+        "type": "string"
+       },
+       "page": {
+        "type": "integer"
+       },
+       "quote": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "label",
+       "values",
+       "doc",
+       "page",
+       "quote"
+      ]
+     }
+    },
+    "cash_flow": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "values": {
+        "type": "array",
+        "items": {
+         "type": [
+          "number",
+          "null"
+         ]
+        }
+       },
+       "doc": {
+        "type": "string"
+       },
+       "page": {
+        "type": "integer"
+       },
+       "quote": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "label",
+       "values",
+       "doc",
+       "page",
+       "quote"
+      ]
+     }
+    },
+    "revenue_mix": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "stream": {
+        "type": "object",
+        "properties": {
+         "value": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "doc": {
+          "type": "string"
+         },
+         "page": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "quote": {
+          "type": "string"
+         },
+         "found": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "value",
+         "doc",
+         "page",
+         "quote",
+         "found"
+        ]
+       },
+       "share_low_pct": {
+        "type": "object",
+        "properties": {
+         "value": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "doc": {
+          "type": "string"
+         },
+         "page": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "quote": {
+          "type": "string"
+         },
+         "found": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "value",
+         "doc",
+         "page",
+         "quote",
+         "found"
+        ]
+       },
+       "share_high_pct": {
+        "type": "object",
+        "properties": {
+         "value": {
+          "type": [
+           "number",
+           "null"
+          ]
+         },
+         "doc": {
+          "type": "string"
+         },
+         "page": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "quote": {
+          "type": "string"
+         },
+         "found": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "value",
+         "doc",
+         "page",
+         "quote",
+         "found"
+        ]
+       }
+      },
+      "required": [
+       "stream",
+       "share_low_pct",
+       "share_high_pct"
+      ]
+     }
+    }
+   },
+   "required": [
+    "units",
+    "years",
+    "income_statement",
+    "balance_sheet",
+    "cash_flow",
+    "revenue_mix"
+   ]
+  }
+ },
+ "required": [
+  "memo_selected_financials",
+  "financials"
+ ]
+}

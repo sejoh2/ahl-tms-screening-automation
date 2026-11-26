@@ -1,0 +1,56 @@
+{
+  "id": "ahlTmsErrorFlow1",
+  "name": "AHL TMS screening - error handler",
+  "active": false,
+  "nodes": [
+    {
+      "id": "on-workflow-error",
+      "name": "On workflow error",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "log-failure-engine",
+      "name": "Log failure (engine)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        260,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/n8n-exec-{{ $json.execution.id }}/fail",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ stage: $json.execution.lastNodeExecuted, error: ($json.execution.error || {}).message || 'unknown' }) }}",
+        "options": {}
+      },
+      "notes": "Writes the failure to logs/runs.jsonl so it shows in `engine.cli runs`",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "On workflow error": {
+      "main": [
+        [
+          {
+            "node": "Log failure (engine)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}

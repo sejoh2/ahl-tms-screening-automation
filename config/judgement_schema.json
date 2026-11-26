@@ -1,0 +1,97 @@
+{
+ "type": "object",
+ "properties": {
+  "rows": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "row": {
+      "type": "integer",
+      "enum": [
+       23,
+       24,
+       25,
+       27,
+       28,
+       29,
+       32,
+       37,
+       38,
+       41,
+       42,
+       44
+      ]
+     },
+     "score": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": 1,
+      "maximum": 3,
+      "description": "null when the documents give no information"
+     },
+     "basis": {
+      "type": "string",
+      "description": "Which level of AHL's guide is met and why, max 40 words"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "doc": {
+         "type": "string",
+         "enum": [
+          "MEMO",
+          "FS"
+         ]
+        },
+        "page": {
+         "type": "integer"
+        },
+        "quote": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "doc",
+        "page",
+        "quote"
+       ]
+      }
+     },
+     "would_change": {
+      "type": "string",
+      "description": "What information would change the score, max 25 words"
+     }
+    },
+    "required": [
+     "row",
+     "score",
+     "basis",
+     "evidence",
+     "would_change"
+    ]
+   }
+  },
+  "business_description": {
+   "type": "string",
+   "description": "Max 60 words, facts only, from the documents"
+  },
+  "sector": {
+   "type": "string",
+   "description": "Sector in the company's own words, max 10 words"
+  },
+  "customer_value_proposition": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "rows",
+  "business_description",
+  "sector",
+  "customer_value_proposition"
+ ]
+}

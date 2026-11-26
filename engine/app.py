@@ -1,0 +1,117 @@
+"""HTTP API used by the n8n workflow. n8n calls Gemini itself; this service builds the requests,
+verifies the answers and writes the workbook.
+
+  GET  /health                         liveness + config summary
+  POST /runs                           multipart memo + financials -> run_id and the two Gemini request bodies
+  POST /runs/{id}/extraction           both Gemini responses -> checks summary + judgement request body
+  POST /runs/{id}/judgement            Gemini response -> populated workbook, status and metrics
+  GET  /runs/{id}/file                 download the workbook
+  GET  /runs/{id}/exceptions           exceptions.csv
+  POST /runs/{id}/fail                 record a failed run (n8n error workflow)
+  GET  /runs                           recent runs (monitoring)
+"""
+from __future__ import annotations
+
+import json
+
+from fastapi import Body, FastAPI, File, HTTPException, UploadFile
+from fastapi.responses import FileResponse
+
+from engine import __version__, config, gemini, pipeline
+
+app = FastAPI(title="AHL TMS screening engine", version=__version__)
+config.load_env()
+
+
+@app.get("/health")
+def health():
+    return {"ok": True, "version": __version__, "models": gemini.models(),
+            "template_sha256": config.field_map()["template"]["sha256"][:12]}
+
+
+@app.post("/runs")
+async def create_run(memo: UploadFile = File(...), financials: UploadFile = File(...)):
+    m, f = await memo.read(), await financials.read()
+    if not m.startswith(b"%PDF") or not f.startswith(b"%PDF"):
+        raise HTTPException(400, "Both uploads must be PDF files")
+    meta = pipeline.intake(m, f)
+    reqs = pipeline.extraction_requests(meta["run_id"])
+    model, probes = gemini.pick_model()
+    pipeline.note(meta["run_id"], "model_probe", probes)
+    return {"run_id": meta["run_id"], "inputs": meta["inputs"], "warnings": meta.get("warnings", []),
+            "model": model, "model_probe": probes, "requests": reqs}
+
+
+def _parse(resp: dict, call: str) -> tuple[dict, dict]:
+    try:
+        data, meta = gemini.parse_response(resp)
+    except (ValueError, json.JSONDecodeError, KeyError) as e:
+        raise HTTPException(422, f"{call}: Gemini response not usable: {e}") from e
+    return data, dict(meta, call=call)
+
+
+@app.post("/runs/{run_id}/extraction")
+def post_extraction(run_id: str, payload: dict = Body(...)):
+    f_data, f_meta = _parse(payload["facts"], "extract_facts")
+    n_data, n_meta = _parse(payload["financials"], "extract_financials")
+    for m in (f_meta, n_meta):
+        m["model"] = payload.get("model", m.get("model_version"))
+    pipeline.save_extraction(run_id, f_data, n_data, [f_meta, n_meta])
+    summary = pipeline.verify(run_id)
+    return {"run_id": run_id, "summary": summary, "judgement_request": pipeline.judgement_request(run_id)}
+
+
+@app.post("/runs/{run_id}/judgement")
+def post_judgement(run_id: str, payload: dict = Body(...)):
+    data, meta = _parse(payload["response"], "judgement")
+    meta["model"] = payload.get("model", meta.get("model_version"))
+    pipeline.save_judgement(run_id, data, meta)
+    try:
+        result = pipeline.finish(run_id)
+    except Exception as e:
+        pipeline.fail(run_id, "populate", f"{type(e).__name__}: {e}")
+        raise HTTPException(500, str(e)) from e
+    return {**result, "download": f"/runs/{run_id}/file"}
+
+
+@app.post("/runs/{run_id}/gemini/{part}")
+def gemini_fallback(run_id: str, part: str, body: dict = Body(...)):
+    """Fallback used by n8n when its direct Gemini call fails after retries: the engine retries with backoff
+    across every model in the chain and returns the raw Gemini response, so the workflow continues unchanged."""
+    if part not in ("facts", "financials", "judgement"):
+        raise HTTPException(404, "unknown part")
+    try:
+        raw, meta = gemini.call_raw(body)
+    except RuntimeError as e:
+        pipeline.fail(run_id, f"gemini_{part}", str(e))
+        raise HTTPException(502, str(e)) from e
+    pipeline.note(run_id, f"fallback_{part}", {k: meta.get(k) for k in ("model", "attempt", "errors", "duration_ms")})
+    raw["modelVersion"] = raw.get("modelVersion") or meta["model"]
+    return raw
+
+
+@app.get("/runs/{run_id}/file")
+def download(run_id: str):
+    meta = json.loads((pipeline.run_dir(run_id) / "run.json").read_text(encoding="utf-8"))
+    if not meta.get("output"):
+        raise HTTPException(404, "No workbook for this run")
+    return FileResponse(pipeline.run_dir(run_id) / meta["output"], filename=meta["output"],
+                        media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+
+
+@app.get("/runs/{run_id}/exceptions")
+def exceptions(run_id: str):
+    return FileResponse(pipeline.run_dir(run_id) / "exceptions.csv", filename=f"{run_id}_exceptions.csv", media_type="text/csv")
+
+
+@app.post("/runs/{run_id}/fail")
+def record_failure(run_id: str, payload: dict = Body(...)):
+    pipeline.fail(run_id, payload.get("stage", "unknown"), payload.get("error", ""))
+    return {"recorded": True}
+
+
+@app.get("/runs")
+def runs(limit: int = 20):
+    log = config.LOGS / "runs.jsonl"
+    lines = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
+    return [json.loads(x) for x in lines[-limit:]][::-1]

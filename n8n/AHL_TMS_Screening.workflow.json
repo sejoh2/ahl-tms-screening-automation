@@ -1,0 +1,634 @@
+{
+  "id": "ahlTmsScreening1",
+  "name": "AHL TMS screening",
+  "active": false,
+  "nodes": [
+    {
+      "id": "upload-memo-and-financials",
+      "name": "Upload memo and financials",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.6,
+      "position": [
+        0,
+        300
+      ],
+      "parameters": {
+        "formTitle": "AHL deal screening",
+        "formDescription": "Upload the investment memo and the financial statements (PDF). The workflow extracts the data, checks it against the audited figures and returns the completed TMS screening template.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Investment memo (PDF)",
+              "fieldName": "memo",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".pdf",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Financial statements and budget (PDF)",
+              "fieldName": "financials",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".pdf",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "path": "ahl-screening",
+          "buttonLabel": "Screen this deal"
+        }
+      },
+      "webhookId": "5c1f6a52-9e1d-4c4e-a7f0-a41b7c7e2b10"
+    },
+    {
+      "id": "create-run-engine",
+      "name": "Create run (engine)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "memo",
+              "inputDataFieldName": "memo"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "financials",
+              "inputDataFieldName": "financials"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "notes": "Hashes the PDFs, reads page text, builds the two Gemini requests",
+      "notesInFlow": true
+    },
+    {
+      "id": "gemini-extract-facts",
+      "name": "Gemini: extract facts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        500,
+        160
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $('Create run (engine)').item.json.model }}:generateContent",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Create run (engine)').item.json.requests.facts) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "geminiHeaderKey1",
+          "name": "Gemini API key"
+        }
+      },
+      "notes": "Facts and claims, each with page + quote",
+      "notesInFlow": true,
+      "onError": "continueErrorOutput",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "gemini-extract-financials",
+      "name": "Gemini: extract financials",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        500,
+        440
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $('Create run (engine)').item.json.model }}:generateContent",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Create run (engine)').item.json.requests.financials) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "geminiHeaderKey1",
+          "name": "Gemini API key"
+        }
+      },
+      "notes": "P&L, balance sheet, cash flow, memo table",
+      "notesInFlow": true,
+      "onError": "continueErrorOutput",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "engine-fallback-facts",
+      "name": "Engine fallback: facts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        620,
+        20
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/{{ $('Create run (engine)').item.json.run_id }}/gemini/facts",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Create run (engine)').item.json.requests.facts) }}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "notes": "Fallback: engine retries all models",
+      "notesInFlow": true
+    },
+    {
+      "id": "engine-fallback-financials",
+      "name": "Engine fallback: financials",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        620,
+        580
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/{{ $('Create run (engine)').item.json.run_id }}/gemini/financials",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Create run (engine)').item.json.requests.financials) }}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "notes": "Fallback: engine retries all models",
+      "notesInFlow": true
+    },
+    {
+      "id": "tag-facts",
+      "name": "Tag facts",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        740,
+        180
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ { facts: $json } }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "tag-financials",
+      "name": "Tag financials",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        740,
+        420
+      ],
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ { financials: $json } }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "merge-extraction",
+      "name": "Merge extraction",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        960,
+        300
+      ],
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      }
+    },
+    {
+      "id": "verify-engine",
+      "name": "Verify (engine)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1180,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/{{ $('Create run (engine)').item.json.run_id }}/extraction",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ facts: $json.facts, financials: $json.financials, model: $('Create run (engine)').item.json.model }) }}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "notes": "Citation checks, tie-outs, claim checks, rule-based scores",
+      "notesInFlow": true
+    },
+    {
+      "id": "gemini-draft-judgement-scores",
+      "name": "Gemini: draft judgement scores",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1400,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "=https://generativelanguage.googleapis.com/v1beta/models/{{ $('Create run (engine)').item.json.model }}:generateContent",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Verify (engine)').item.json.judgement_request) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "geminiHeaderKey1",
+          "name": "Gemini API key"
+        }
+      },
+      "notes": "Draft scores for judgement rows, with evidence",
+      "notesInFlow": true,
+      "onError": "continueErrorOutput",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "engine-fallback-judgement",
+      "name": "Engine fallback: judgement",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1500,
+        480
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/{{ $('Create run (engine)').item.json.run_id }}/gemini/judgement",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Verify (engine)').item.json.judgement_request) }}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "notes": "Fallback: engine retries all models",
+      "notesInFlow": true
+    },
+    {
+      "id": "populate-template-engine",
+      "name": "Populate template (engine)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1620,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.TMS_ENGINE_URL }}/runs/{{ $('Create run (engine)').item.json.run_id }}/judgement",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ response: $json, model: $json.modelVersion || $('Create run (engine)').item.json.model }) }}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "notes": "Writes AHL's template + Exceptions sheet; logs the run",
+      "notesInFlow": true
+    },
+    {
+      "id": "download-workbook",
+      "name": "Download workbook",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1840,
+        300
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.TMS_ENGINE_URL }}{{ $json.download }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file",
+              "outputPropertyName": "workbook"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ready-or-needs-review?",
+      "name": "Ready or needs review?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        2060,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "status-ready",
+              "leftValue": "={{ $('Populate template (engine)').item.json.status }}",
+              "rightValue": "READY",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "show-result-ready",
+      "name": "Show result: ready",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.5,
+      "position": [
+        2300,
+        180
+      ],
+      "parameters": {
+        "operation": "completion",
+        "respondWith": "returnBinary",
+        "inputDataFieldName": "workbook",
+        "completionTitle": "Screening complete",
+        "completionMessage": "={{ 'Score ' + ($('Populate template (engine)').item.json.metrics.overall_score * 100).toFixed(1) + '% (' + $('Populate template (engine)').item.json.metrics.band + '). ' + 'Quotes verified ' + $('Populate template (engine)').item.json.metrics.quotes_verified + ', numbers ' + $('Populate template (engine)').item.json.metrics.numbers_verified + '. ' + 'Failed checks: High ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.High + ', Medium ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Medium + ', Low ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Low + '. See the Exceptions & Sources sheet. Run ' + $('Populate template (engine)').item.json.run_id }}"
+      }
+    },
+    {
+      "id": "show-result-needs-review",
+      "name": "Show result: needs review",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.5,
+      "position": [
+        2300,
+        420
+      ],
+      "parameters": {
+        "operation": "completion",
+        "respondWith": "returnBinary",
+        "inputDataFieldName": "workbook",
+        "completionTitle": "Screening complete - analyst review needed",
+        "completionMessage": "={{ 'Score ' + ($('Populate template (engine)').item.json.metrics.overall_score * 100).toFixed(1) + '% (' + $('Populate template (engine)').item.json.metrics.band + '). ' + 'Quotes verified ' + $('Populate template (engine)').item.json.metrics.quotes_verified + ', numbers ' + $('Populate template (engine)').item.json.metrics.numbers_verified + '. ' + 'Failed checks: High ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.High + ', Medium ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Medium + ', Low ' + $('Populate template (engine)').item.json.metrics.checks.fail_by_severity.Low + '. See the Exceptions & Sources sheet. Run ' + $('Populate template (engine)').item.json.run_id }}"
+      }
+    }
+  ],
+  "connections": {
+    "Upload memo and financials": {
+      "main": [
+        [
+          {
+            "node": "Create run (engine)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create run (engine)": {
+      "main": [
+        [
+          {
+            "node": "Gemini: extract facts",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Gemini: extract financials",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini: extract facts": {
+      "main": [
+        [
+          {
+            "node": "Tag facts",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Engine fallback: facts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Engine fallback: facts": {
+      "main": [
+        [
+          {
+            "node": "Tag facts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini: extract financials": {
+      "main": [
+        [
+          {
+            "node": "Tag financials",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Engine fallback: financials",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Engine fallback: financials": {
+      "main": [
+        [
+          {
+            "node": "Tag financials",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag facts": {
+      "main": [
+        [
+          {
+            "node": "Merge extraction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag financials": {
+      "main": [
+        [
+          {
+            "node": "Merge extraction",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge extraction": {
+      "main": [
+        [
+          {
+            "node": "Verify (engine)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verify (engine)": {
+      "main": [
+        [
+          {
+            "node": "Gemini: draft judgement scores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini: draft judgement scores": {
+      "main": [
+        [
+          {
+            "node": "Populate template (engine)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Engine fallback: judgement",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Engine fallback: judgement": {
+      "main": [
+        [
+          {
+            "node": "Populate template (engine)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Populate template (engine)": {
+      "main": [
+        [
+          {
+            "node": "Download workbook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download workbook": {
+      "main": [
+        [
+          {
+            "node": "Ready or needs review?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ready or needs review?": {
+      "main": [
+        [
+          {
+            "node": "Show result: ready",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Show result: needs review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "ahlTmsErrorFlow1",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all"
+  },
+  "pinData": {},
+  "tags": []
+}

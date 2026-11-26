@@ -1,0 +1,65 @@
+{
+ "type": "object",
+ "properties": {
+  "facts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "key": {
+      "type": "string"
+     },
+     "item": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "value_text": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "value_number": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "doc": {
+      "type": "string"
+     },
+     "page": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "key",
+     "item",
+     "value_text",
+     "value_number",
+     "doc",
+     "page",
+     "quote"
+    ]
+   }
+  },
+  "not_found": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "facts",
+  "not_found"
+ ]
+}

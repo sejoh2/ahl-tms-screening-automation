@@ -1,0 +1,35 @@
+# Local stack: n8n (workflow) + tms-engine (verification and template writing).
+# Start: docker compose up -d   ->  n8n http://localhost:5678   engine http://localhost:8000/docs
+services:
+  tms-engine:
+    build: {context: ., dockerfile: engine/Dockerfile}
+    image: ahl-tms-engine:1.0.0
+    env_file: .env
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - ./output:/app/output      # run artefacts and workbooks
+      - ./logs:/app/logs          # runs.jsonl (monitoring)
+    restart: unless-stopped
+
+  n8n:
+    image: n8nio/n8n:2.46.6
+    ports: ["127.0.0.1:5678:5678"]
+    environment:
+      - GENERIC_TIMEZONE=Africa/Nairobi
+      - TZ=Africa/Nairobi
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - N8N_PERSONALIZATION_ENABLED=false
+      - N8N_RUNNERS_ENABLED=true
+      - N8N_SECURE_COOKIE=false            # localhost only
+      - N8N_PAYLOAD_SIZE_MAX=64            # MB; requests carry two base64 PDFs
+      - TMS_ENGINE_URL=http://tms-engine:8000
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./n8n:/workflows:ro
+    depends_on:
+      tms-engine: {condition: service_healthy}
+    restart: unless-stopped
+
+volumes:
+  n8n_data:

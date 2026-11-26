@@ -1,0 +1,21 @@
+# Decision log
+
+| # | Decision | Alternatives considered | Reason |
+|---|---|---|---|
+| 1 | **n8n (self-hosted, Docker)** for the visible workflow | Power Automate, Zapier, Make, n8n Cloud trial | No Microsoft 365 licence or Excel on the build machine. n8n Community Edition is free with no time limit and exports as JSON. The Cloud trial (14 days) can't reach a local engine without a public tunnel |
+| 2 | **Gemini API** for extraction | Claude, OpenRouter | Key available; native PDF input; JSON Schema output (`responseJsonSchema`), verified against the live API |
+| 3 | **Model reads, code decides** | Ask the model for ratios and scores | Models misread or invent numbers. Ratios, tie-outs, tiers and rule-based scores are deterministic in Python and tested |
+| 4 | **Quote + page for every value**, then verify against PDF text | Trust the model output | Catches invented text and wrong pages (tests prove both). AgriWave: 94/94 quotes, 360/360 numbers verified |
+| 5 | **Two extraction calls** (facts, tables) | One call | One schema exceeded Gemini's complexity limit (HTTP 400). The calls run in parallel |
+| 6 | **Patch sheet XML** to write the template | openpyxl | openpyxl drops the image, threaded comment and x14 country dropdown. The XML patch keeps every other part byte for byte |
+| 7 | **Audited figures over memo claims** | Use the memo's Selected Financials | The memo's capital-efficiency and tier claims do not match the audited accounts or AHL's own country list |
+| 8 | **B8 = $6m** (debt only) | $10m total | AHL lends. The memo's $10m includes $4m equity; both statements are recorded on the Exceptions sheet |
+| 9 | **Template EBITDA reconciled to reported** (row 14 holds the gap) | Leave line items unreconciled | Keeps template PBT and PAT equal to the audited figures; the gap (other operating income left out) is a High exception |
+| 10 | **Loan book (current + non-current) in row 38** | Trade receivables in row 38 | Rows 97 and 109 (asset coverage, RLC) read row 38 as "loan receivables" |
+| 11 | **AHL loan amount in L99**, as the template asks | Pro forma in the 2024 column | The template's own input says "Insert AHL Loan Amount" and L102 = L99. The 2024 pro forma (1.36x) is in the security comment |
+| 12 | **Blank, not guessed**, when information is missing | Model's best guess | AHL's rubric says "No information - blank". Deal origination and NIM are blank, with the reason |
+| 13 | **No inference from names** | Infer gender from first names | Gender, nationality and ethnicity are only used when stated. 2X leadership is "not assessable" |
+| 14 | **Template fixes are applied and listed**, not hidden | Leave the bugs | FX lookups returned #N/A for 2025, F7 used the wrong year, and the score dropdown blocked comments. Each fix is listed on the Exceptions sheet |
+| 15 | **Model health probe** at run start | Fixed model | In a live run gemini-3.8-flash hung while gemini-3.6-flash answered in 2 s. n8n now receives a model that has just answered |
+| 16 | **Prompts live in the skills** | Prompts in code | One source of truth for analysts and the engine; `prompt_version` is recorded per run |
+| 17 | **Thresholds split into sourced vs policy** | Mixed | Sourced values carry a citation (tax rates, 2X, AHL products). Policy values sit in `config/policy.yaml` for AHL to set |

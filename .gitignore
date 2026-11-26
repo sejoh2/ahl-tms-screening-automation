@@ -1,0 +1,13 @@
+# secrets
+.env
+*.key
+# runtime data
+logs/
+output/runs/
+n8n_data/
+__pycache__/
+*.pyc
+.pytest_cache/
+~$*.xlsx
+output/
+!deliverables/

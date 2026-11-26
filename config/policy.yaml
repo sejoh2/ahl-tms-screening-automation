@@ -1,0 +1,31 @@
+# Screening policy settings.
+# These are AHL's choices, not facts. Defaults are proposals for AHL to confirm.
+# Every output that uses one of these values names it as "policy".
+
+tolerance:
+  amount_abs: 1          # USD '000 - rounding in published statements
+  pct_points: 0.5
+
+claims:
+  material_relative_gap: 0.10   # memo claim vs computed value: >10% -> High
+
+plausibility:
+  max_implied_loan_yield: 1.00  # PB-01: >100% p.a. -> High
+  fx_gap: 0.10                  # PB-07
+  cost_jump: 1.00               # PB-09: line more than doubles
+  etr_gap_pp: 10                # PB-04: effective vs statutory, percentage points
+
+# Sourced reference data (not policy) - citation kept next to the value
+reference:
+  statutory_cit:
+    Nigeria: {rate: 0.30, source: "Nigeria Tax Act 2025; PwC Worldwide Tax Summaries - Nigeria, Taxes on corporate income"}
+    Ghana:   {rate: 0.25, source: "PwC Worldwide Tax Summaries - Ghana, Taxes on corporate income"}
+  ahl_products:
+    text: "Working capital, bridge loans and mezzanine debt; focus on financial inclusion, climate and agriculture"
+    source: "AHL Africa Credit Fund first-close announcements (AVCA member news; ImpactAlpha)"
+  ahl_portfolio_public:
+    - {name: "Suminter Nigeria", sector: "Agriculture (organic produce sourcing and export)", source: "Africa Private Equity News; Dealroom"}
+  two_x:
+    source: "2X Criteria Reference Guide, February 2024"
+    fi_leadership_threshold: 0.30            # p.13 simplified FI thresholds: 30% [40%]
+    fi_products_services_rule: "On-lend to individual women who are the majority of customers (p.67, fn 1)"

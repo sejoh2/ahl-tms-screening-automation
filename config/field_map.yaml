@@ -1,0 +1,176 @@
+# Mapping from extracted, canonical financial lines to AHL TMS template cells.
+# Analysts can edit this file without touching code. Run `pytest tests/test_populate.py` after any change.
+
+template:
+  file: template/TMS_Screening_Template.xlsx
+  sha256: d4217684f2474ad1e5be1f199be6263253166097918b2b418b48eaa9bb773aaf   # populate refuses a different file
+  sheets:                 # sheet name -> part inside the xlsx (verified from xl/workbook.xml + rels)
+    Financial Overview: xl/worksheets/sheet2.xml
+    TMS Assessment: xl/worksheets/sheet3.xml
+    Currency Data: xl/worksheets/sheet5.xml
+
+units: "USD '000"        # Financial Overview figures are entered as printed in the FS
+currency_cell: {sheet: Financial Overview, cell: B5, value: USD}
+
+# Template column -> FS year. Four input columns; 2021 goes to the Source Extract sheet only.
+years:
+  C: "2022"
+  D: "2023"
+  E: "2024"
+  F: "2025F"
+year_header_cells: [C5, D5, E5, F5, C66, D66, E66, F66]   # numeric year needed by the FX MATCH formulas
+year_end_date_cells: {I28: "2022", J28: "2023", K28: "2024", L28: "2025F"}
+
+# Canonical line -> (statement, label regex). Regexes are matched case-insensitively against the printed label.
+lines:
+  income_statement:
+    revenue: '^revenue$'
+    cost_of_sales: '^cost of sales'
+    gross_profit: '^gross profit$'
+    other_income: '^other operating income'
+    selling: '^selling'
+    gna: '^general'
+    tech: '^technology'
+    ecl: '^expected credit loss'
+    ebitda: '^ebitda$'
+    depreciation: '^depreciation'
+    amortisation: '^amorti'
+    ebit: '^operating profit'
+    finance_income: '^finance income'
+    finance_costs: '^finance costs'
+    fx: '^net foreign exchange'
+    pbt: '^profit before tax'
+    tax: '^income tax'
+    pat: '^profit for the year'
+    gross_margin_pct: '^gross margin'
+  balance_sheet:
+    ppe: '^property'
+    rou: '^right-of-use'
+    intangibles: '^intangible'
+    deferred_tax_other: '^deferred tax'
+    total_nca: '^total non-current assets'
+    cash: '^cash'
+    trade_receivables: '^trade & other receivables|^trade and other receivables'
+    loans_current: '^loan receivables\W+current'
+    loans_noncurrent: '^loan receivables\W+non-current'
+    inventories: '^inventor'
+    other_ca: '^other current assets'
+    total_ca: '^total current assets'
+    total_assets: '^total assets'
+    share_capital: '^share capital'
+    retained_earnings: '^retained'
+    total_equity: '^total equity$'
+    lt_borrowings: '^borrowings\W+long'
+    lt_lease: '^lease liabilities\W+long'
+    other_ncl: '^deferred income'
+    total_ncl: '^total non-current liabilities'
+    st_borrowings: '^borrowings\W+short'
+    payables: '^trade payables'
+    tax_liability: '^current tax'
+    st_lease: '^lease liabilities\W+short'
+    other_cl: '^other current liabilities'
+    total_cl: '^total current liabilities'
+    total_liabilities: '^total liabilities$'
+    total_equity_liabilities: '^total equity (&|and) liabilities'
+  cash_flow:
+    cf_pbt: '^profit before tax'
+    cf_da: '^depreciation'
+    cf_finance_paid: '^net finance costs'
+    cf_ecl: '^ecl'
+    cf_trade: 'trade receivables'
+    cf_inventory: 'inventories'
+    cf_loans: 'loan receivables'
+    cf_payables: 'payables'
+    cf_tax_paid: '^income taxes paid'
+    cfo: '^net cash.*operating'
+    capex_ppe: '^purchase of ppe'
+    capex_intangibles: '^purchase of intangibles'
+    cfi: '^net cash used in investing'
+    borrowings_net: '^net proceeds from borrowings'
+    share_issue: '^proceeds from share'
+    lease_principal: '^lease payments'
+    dividends: '^dividends'
+    cff: '^net cash from financing'
+    net_change: '^net increase'
+    cash_open: '^cash at beginning'
+    cash_close: '^cash at end'
+
+# Financial Overview input rows. `expr` is evaluated per year over canonical lines (missing -> 0, reported).
+# Sign convention follows the template: costs negative (GP = SUM(row6,row8)). The FS prints costs in brackets,
+# which extraction returns as negatives, so no sign flip is needed.
+financial_overview:
+  - {row: 6,  expr: revenue,                        label: "Revenue (total; interest + fees 65-72% per FS Note 1)"}
+  - {row: 8,  expr: cost_of_sales}
+  - {row: 11, expr: other_income}
+  - {row: 12, expr: ecl}
+  - {row: 14, expr: "selling + gna + tech + ebitda_reconciling_item", note: "Includes reconciling item so template EBITDA = reported EBITDA (see Exceptions PL-03)"}
+  - {row: 15, expr: "0"}
+  - {row: 18, expr: "depreciation + amortisation"}
+  - {row: 20, expr: "finance_costs + finance_income", note: "Finance costs net of finance income (interest on cash)"}
+  - {row: 21, expr: fx}
+  - {row: 23, expr: tax}
+  - {row: 30, expr: ppe}
+  - {row: 31, expr: rou}
+  - {row: 32, expr: "0", note: "No related-party loans reported"}
+  - {row: 33, expr: intangibles}
+  - {row: 34, expr: deferred_tax_other}
+  - {row: 36, expr: cash}
+  - {row: 37, expr: inventories}
+  - {row: 38, expr: "loans_current + loans_noncurrent", note: "Full loan book (current + non-current) so asset coverage and RLC use it"}
+  - {row: 39, expr: "trade_receivables + other_ca"}
+  - {row: 43, expr: st_borrowings}
+  - {row: 44, expr: payables}
+  - {row: 45, expr: tax_liability}
+  - {row: 46, expr: "st_lease + other_cl"}
+  - {row: 48, expr: lt_borrowings}
+  - {row: 49, expr: "lt_lease + other_ncl"}
+  - {row: 53, expr: "retained_earnings - pat", note: "Brought-forward retained earnings (closing less current-year PAT)"}
+  - {row: 54, expr: pat}
+  - {row: 55, expr: share_capital}
+  - {row: 63, expr: "0", note: "No shareholder loans reported"}
+  - {row: 68, expr: cf_pbt}
+  - {row: 69, expr: cf_da}
+  - {row: 70, expr: cf_ecl}
+  - {row: 71, expr: "cf_finance_paid + cf_tax_paid", note: "Template has no line for finance costs and tax paid; held here"}
+  - {row: 72, expr: "cf_trade + cf_inventory + cf_loans + cf_payables"}
+  - {row: 74, expr: capex_ppe}
+  - {row: 75, expr: capex_intangibles}
+  - {row: 77, expr: share_issue}
+  - {row: 78, expr: borrowings_net}
+  - {row: 79, expr: lease_principal}
+
+opening_cash: {cell: C82, line: cash_open, year: "2022"}
+
+# AHL facility for the asset-coverage block (USD '000). The template's own input cell is L99
+# ("Insert AHL Loan Amount"); L102 is =L99, so only L99 is written. L <-> F (2025 budget column).
+ahl_facility:
+  cell: L99
+
+# Input cells deliberately left empty because the documents do not contain the data.
+not_populated:
+  - sheet: Financial Overview
+    cells: "C121:F121 (CAC block, rows 120-122)"
+    reason: "Marketing spend is not disclosed (selling & distribution is broader). Row 122 shows #DIV/0! until it is provided"
+
+# Template fixes. Each is applied, then listed on the Exceptions sheet under "Template".
+template_fixes:
+  - sheet: Financial Overview
+    cells: [C93, D93, E93, F93]
+    find: "$E$"
+    replace: "$F$"
+    reason: "Average FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+  - sheet: Financial Overview
+    cells: [C94, D94, E94, F94]
+    find: "$E$"
+    replace: "$F$"
+    reason: "Year-end FX lookup covered 2022-2024 only; 2025 column returned #N/A"
+  - sheet: Currency Data
+    values: {F16: 1, F34: 1}
+    reason: "USD/USD = 1 for 2025 so the widened lookup resolves; other currencies' 2025 rates left blank"
+  - sheet: Financial Overview
+    cells: [F7]
+    formula: "IFERROR(F6/E6-1,\"n/a\")"
+    reason: "F7 compared 2026 with 2024 (=F6/D6); corrected to prior year"
+  - sheet: TMS Assessment
+    data_validation_sqref: {from: "D41:F44 D23:F29 D32:F38", to: "D41:D44 D23:D29 D32:D38"}
+    reason: "Score list (1,2,3) also covered comment columns E:F, which blocks typing comments"
